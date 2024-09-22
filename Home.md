@@ -1,4 +1,4 @@
-## [Installation Guide](x)
+## [Installation Guide](https://github.com/ndriqimlahu/moonlight-tizen/wiki/Installation-Guide)
 
 ## [Compatibility Status](x)
 
