@@ -7,3 +7,5 @@
 ## [Input Setup](x)
 
 ## [Frequently Asked Questions](x)
+
+## [Troubleshooting](x)
