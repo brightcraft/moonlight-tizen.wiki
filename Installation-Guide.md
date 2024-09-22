@@ -1,4 +1,6 @@
-## Installation using the pre-built Docker image (recommended)
+# Tizen TV
+
+## Installation using Docker image (recommended)
 
 The following method is suggested for most users.
 
@@ -48,4 +50,26 @@ The following method is suggested for most users.
 	 ```
  	> Note: At the end you can enter the `exit` command to close the `Windows PowerShell` window.
 
+## Installation using Tizen Studio
 
+The following method is not suggested for most users.
+
+### Installing Samsung TV SDK
+
+The Samsung TV SDK is a set of tools for developing applications for Samsung TV, using Tizen. To work with the Samsung TV SDK, you must install the `Tizen Studio IDE`, `Samsung TV Extensions` and `Samsung Certificate Extension`. Follow the [Installing TV SDK](https://developer.samsung.com/smarttv/develop/getting-started/setting-up-sdk/installing-tv-sdk.html) guide to download and install the tool.
+
+### Creating Certificate Profile
+
+To run your application on a Samsung TV, you'll need to create and sign certificates. This step is essential for signing the app for development and distribution. Follow the [Creating Certificates](https://developer.samsung.com/smarttv/develop/getting-started/setting-up-sdk/creating-certificates.html) guide to create and sign the certificate.
+
+### Importing Moonlight app to the SDK
+
+After creating the necessary certificates, you can now import the Moonlight app by selecting the `.wgt` archive file into the SDK. Follow the [Importing Web Applications](https://developer.samsung.com/smarttv/develop/getting-started/creating-tv-applications/importing-tv-applications.html) guide to learn how to import the Moonlight app.
+
+### Enabling Developer Mode and Connecting the TV to the SDK
+
+Once you completed the previous steps, then you need to enable Developer mode and connect your Samsung TV with your computer by using the SDK. This allows you to run and install the app on a TV device for development. Follow the [TV Device](https://developer.samsung.com/smarttv/develop/getting-started/using-sdk/tv-device.html) guide to learn how to connect your TV with SDK.
+
+### Installing Moonlight app on TV
+
+You can launch the Moonlight application on the target device by right-clicking the project in the `Project Explorer` view, and select `Run As` and `Tizen Web Application` as launch mode to run the Moonlight application on the connected device.
