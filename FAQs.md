@@ -1,5 +1,3 @@
-# FAQs
-
 ## How can I add the Moonlight app to the home screen for easy access?
 - Once you install the Moonlight app, hover over the app icon and long press the "OK" button on your TV remote. Then select `Add to Home`. Use the cursor to move the icon where you want it to be in the app launcher row on the home screen.
 
