@@ -6,6 +6,6 @@
 
 ## [Input Setup](x)
 
-## [Frequently Asked Questions](x)
+## [Frequently Asked Questions](https://github.com/ndriqimlahu/moonlight-tizen/wiki/Frequently-Asked-Questions)
 
 ## [Troubleshooting](x)
