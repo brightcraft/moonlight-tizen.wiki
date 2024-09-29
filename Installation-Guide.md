@@ -46,7 +46,7 @@ If you have already installed `Tizen Studio` and the required extensions, you ca
 	- Open `Tizen` and select `Tizen Project` as import source and click the `Next` button.
 3. Under `Select Directory / File` section:
 	- Select the `Archive file` option to import the project from the archive file and click the `Browse` button.
-	- Locate the `Moonlight.wgt` file and click the `Next` button.
+	- Find the downloaded file `Moonlight.wgt` (e.g. _which you can get from the [Release](https://github.com/ndriqimlahu/moonlight-tizen/releases/latest) tab_) and click the `Next` button.
 4. Under `Select Project` section:
 	- Select a Tizen TV profile `tv-samsung` and version `X.X` from the `Profile` and `Version` drop-down menus for the `Moonlight` project.
 	- Then select the check box for the `Moonlight` project to prepare it for import and click the `Finish` button.
