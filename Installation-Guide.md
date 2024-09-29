@@ -1,4 +1,4 @@
-# Tizen TV
+# Methods of installing Moonlight app on Tizen TV
 
 - [Installation using Tizen Studio](https://github.com/ndriqimlahu/moonlight-tizen/wiki/Installation-Guide#installation-using-tizen-studio)
 	- [Installing the Samsung TV SDK](https://github.com/ndriqimlahu/moonlight-tizen/wiki/Installation-Guide#installing-the-samsung-tv-sdk)
@@ -13,7 +13,7 @@
 
 ## Installation using Tizen Studio
 
-The following method is recommended for users with Samsung TV running Tizen OS starting from model year `2024 (Tizen 8.0) or later`.
+The following method works for everyone, but is more recommended for users with newer Samsung TVs running Tizen OS starting from model year `2024 (Tizen 8.0) or later`.
 
 ### Installing the Samsung TV SDK
 
@@ -129,7 +129,7 @@ If you need more details, check the [Launching Applications on the TV](https://d
 
 ## Installation using Docker image
 
-The following method is recommended for users with Samsung TV running Tizen OS starting from model year `2020 (Tizen 5.5) to 2023 (Tizen 7.0)`.
+The following method is recommended for users with older Samsung TVs running Tizen OS starting from model year `2020 (Tizen 5.5) to 2023 (Tizen 7.0)`.
 
 ### Installing the Windows Subsystem for Linux (WSL 2)
 
