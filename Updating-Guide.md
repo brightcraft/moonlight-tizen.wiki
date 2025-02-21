@@ -2,7 +2,6 @@
 
 - [Updating using Tizen Studio](https://github.com/ndriqimlahu/moonlight-tizen/wiki/Updating-Guide#updating-using-tizen-studio)
 	- [Deleting the old Moonlight app from Tizen Studio](https://github.com/ndriqimlahu/moonlight-tizen/wiki/Updating-Guide#deleting-the-old-moonlight-app-from-tizen-studio)
-	- [Importing and Signing an existing Certificate Profile](https://github.com/ndriqimlahu/moonlight-tizen/wiki/Updating-Guide#importing-and-signing-an-existing-certificate-profile)
 	- [Installing the new Moonlight app on TV using Tizen Studio](https://github.com/ndriqimlahu/moonlight-tizen/wiki/Updating-Guide#installing-the-new-moonlight-app-on-tv-using-tizen-studio)
 - [Updating using Docker image](https://github.com/ndriqimlahu/moonlight-tizen/wiki/Updating-Guide#updating-using-docker-image)
 	- [Deleting the old Moonlight app from Docker Desktop](https://github.com/ndriqimlahu/moonlight-tizen/wiki/Updating-Guide#deleting-the-old-moonlight-app-from-docker-desktop)
@@ -25,35 +24,8 @@ To avoid conflicts when importing the updated Tizen project into Tizen Studio by
 3. In the `Delete Resources` window:
 	- Check the `Delete project contents on disk` box and click the `OK` button to remove the Tizen project.
 4. Now you need to follow the [Importing the Moonlight app into Tizen Studio](https://github.com/ndriqimlahu/moonlight-tizen/wiki/Installation-Guide#importing-the-moonlight-app-into-tizen-studio) guide from the beginning to import the updated Tizen project to `Tizen Studio`.
-5. Also, make sure you have already enabled `Developer mode` and connected your TV to `Device Manager`, otherwise check the [Enabling Developer Mode and Connecting the TV to the Device Manager](https://github.com/ndriqimlahu/moonlight-tizen/wiki/Installation-Guide#enabling-developer-mode-and-connecting-the-tv-to-the-device-manager) guide from the beginning to enable `Developer mode` and connect your target device in `Device Manager`.
-
-### Importing and Signing an existing Certificate Profile
-
-After completing the previous steps, you need to import and sign the existing certificate profile in order to run the updated application on your Samsung TV.
-
->[!NOTE]
-> Before proceeding further with importing and signing the existing certificate profile, you must have already imported the Moonlight app, enabled developer mode, and connected your target TV device.
-
-1. In the `Tizen Studio` menu:
-	- Go to the `Tools` tab and select `Certificate Manager` to open the certificate wizard.
-	- You may be prompted to select a profile file for import, so you should click the `Cancel` button in the `Migration for Certificate Profile` dialog.
-2. In the `Certificate Manager` window:
-	- Click `+` in the `Certificate Profile` and select `Samsung` as certificate profile type.
-3. Under `Device Type` section:
-	- Select `TV` as the device type and click the `Next` button.
-4. Under `Certificate Profile` section:
-	- Select `Select an existing certificate profile` option, then select the `Moonlight` certificate profile and click the `Next` button.
-	- You may be prompted to remove the existing author certificate and create a new one, so you should click the `Yes` button.
-5. Under `Author Certificate` section:
-	- Select `Select an existing author certificate` option and click the `Next` button.
-	- Now you need to select the author certificate file `author.p12` in the `Author certificate file location` field (e.g. _C:\Users\USERNAME\SamsungCertificate\Moonlight\author.p12_), then enter `Mgs12345` in the `Password` field and click the `Next` button.
-6. Under `Distributor Certificate` section:
-	- Select `Select an existing distributor certificate` option. 
-	- Now you need to select the distributor certificate file `distributor.p12` in the `Certificate path` field (e.g. _C:\Users\USERNAME\SamsungCertificate\Moonlight\distributor.p12_), then enter `Mgs12345` in the `Password Confirm` field and click the `Finish` button.
-	- A new dialog will appear with the message telling you that your new certificate profile has been successfully created and set as active, so you need to click the `OK` button.
-7. After you have successfully imported and signed the `Moonlight` certificate profile, close the `Certificate Manager` by clicking the `Close` button.
-
-If you need more details, check the [Importing Existing Certificates](https://developer.samsung.com/galaxy-watch-tizen/getting-certificates/manage.html) guide by Samsung.
+5. Ensure you have already enabled `Developer mode` and connected your TV to `Device Manager`, otherwise check the [Enabling Developer Mode and Connecting the TV to the Device Manager](https://github.com/ndriqimlahu/moonlight-tizen/wiki/Installation-Guide#enabling-developer-mode-and-connecting-the-tv-to-the-device-manager) guide from the beginning to enable `Developer mode` and connect your target device in `Device Manager`.
+6. After that, check if you already have an existing certificate, otherwise you will need to follow the [Creating and Signing the Certificate Profile](https://github.com/ndriqimlahu/moonlight-tizen/wiki/Installation-Guide#creating-and-signing-the-certificate-profile) guide to create and sign a new certificate profile.
 
 ### Installing the new Moonlight app on TV using Tizen Studio
 
