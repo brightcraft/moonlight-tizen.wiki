@@ -13,7 +13,7 @@
 
 ## Installation using Tizen Studio
 
-The following method works for everyone, but is more recommended for users with newer Samsung TVs running Tizen OS starting from model year `2024 (Tizen 8.0) or later`.
+The following method works for everyone, but is most recommended for users with newer Samsung TVs running Tizen OS 8.0 or higher.
 
 ### Installing the Samsung TV SDK
 
@@ -120,8 +120,7 @@ If you have completed all the previous steps, then you can install the Moonlight
 
 1. Ensure you have enabled `Developer mode` and the TV is already connected using `Device Manager` before proceeding further.
 2. In the `Project Explorer` view:
-	- Click on the `Moonlight` project, then open the `config.xml` file and rename the `Icon` field from `./icons/icon128.png` to `icon.png` as the icon source.
-	- Next you need to right-click on the `Moonlight` project, then go to `Run As` and select `Tizen Web Application` as the launch mode.
+	- Right-click on the `Moonlight` project, then go to `Run As` and select `Tizen Web Application` as the launch mode.
 3. The installation process will start after a few seconds, so you should wait until it is finished. After that, close `Tizen Studio` by going to `File` tab and select `Exit` option.
 4. Now the `Moonlight` app will automatically open on the target device and can be found under `Recent Apps` on your Samsung TV.
 
@@ -129,7 +128,7 @@ If you need more details, check the [Launching Applications on the TV](https://d
 
 ## Installation using Docker image
 
-The following method is recommended for users with older Samsung TVs running Tizen OS starting from model year `2020 (Tizen 5.5) to 2023 (Tizen 7.0)`.
+The following method is recommended for users with older Samsung TVs running Tizen OS 5.5 to 7.0.
 
 ### Installing the Windows Subsystem for Linux (WSL 2)
 
