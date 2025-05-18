@@ -9,7 +9,7 @@
 
 ## Updating using Tizen Studio
 
-The following method works for everyone, but is more recommended for users with newer Samsung TVs running Tizen OS starting from model year `2024 (Tizen 8.0) or later`.
+The following method works for everyone, but is most recommended for users with newer Samsung TVs running Tizen OS 8.0 or higher.
 
 ### Deleting the old Moonlight app from Tizen Studio
 
@@ -35,7 +35,7 @@ If you have completed all the previous steps, then you can install the updated M
 
 ## Updating using Docker image
 
-The following method is recommended for users with older Samsung TVs running Tizen OS starting from model year `2020 (Tizen 5.5) to 2023 (Tizen 7.0)`.
+The following method is recommended for users with older Samsung TVs running Tizen OS 5.5 to 7.0.
 
 ### Deleting the old Moonlight app from Docker Desktop
 
