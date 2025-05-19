@@ -10,16 +10,19 @@
 	- [Installing the Windows Subsystem for Linux (WSL 2)](https://github.com/ndriqimlahu/moonlight-tizen/wiki/Installation-Guide#installing-the-windows-subsystem-for-linux-wsl-2)
 	- [Installing the Docker Desktop](https://github.com/ndriqimlahu/moonlight-tizen/wiki/Installation-Guide#installing-the-docker-desktop)
 	- [Installing the Moonlight app on TV using Docker image](https://github.com/ndriqimlahu/moonlight-tizen/wiki/Installation-Guide#installing-the-moonlight-app-on-tv-using-docker-image)
+- [Installation using USB drive](https://github.com/ndriqimlahu/moonlight-tizen/wiki/Installation-Guide#installation-using-usb-drive)
+	- [Installing the Moonlight app on TV using USB drive](https://github.com/ndriqimlahu/moonlight-tizen/wiki/Installation-Guide#installing-the-moonlight-app-on-tv-using-usb-drive)
 
 ## Installation using Tizen Studio
 
-The following method works for everyone, but is most recommended for users with newer Samsung TVs running Tizen OS 8.0 or higher.
+> [!WARNING]
+> This method works for everyone, but is most recommended for users with newer Samsung TVs running Tizen OS 8.0 or higher.
 
 ### Installing the Samsung TV SDK
 
 Samsung TV SDK is a set of tools for developing applications for Samsung TV, using Tizen. To work with Samsung TV SDK, you need to install `Tizen Studio IDE`, `Samsung TV Extensions` and `Samsung Certificate Extension` on your system.
 
->[!NOTE]
+> [!NOTE]
 > If you have already installed Samsung TV SDK on your Windows PC system, then you can skip the below steps.
 
 1. Download and run the [Tizen Studio](https://developer.tizen.org/development/tizen-studio/download) installer.
@@ -82,7 +85,7 @@ If you need more details, check the [TV Device](https://developer.samsung.com/sm
 
 After completing the previous steps, you need to create and sign the certificate profile in order to run the application on your Samsung TV. This step is essential for signing the application for development and distribution.
 
->[!NOTE]
+> [!NOTE]
 > Before proceeding further with creating and signing the certificate profile, you must have already imported the Moonlight app, enabled developer mode, and connected your target TV device.
 
 1. In the `Tizen Studio` menu:
@@ -115,7 +118,7 @@ If you need more details, check the [Creating Certificates](https://developer.sa
 
 If you have completed all the previous steps, then you can install the Moonlight app on the target device. This step is important to install and launch the application on the connected device.
 
->[!NOTE]
+> [!NOTE]
 > Before proceeding further with the installation of the Moonlight app, you must have already completed the previous steps, as well as created and signed your certificate profile.
 
 1. Ensure you have enabled `Developer mode` and the TV is already connected using `Device Manager` before proceeding further.
@@ -128,13 +131,14 @@ If you need more details, check the [Launching Applications on the TV](https://d
 
 ## Installation using Docker image
 
-The following method is recommended for users with older Samsung TVs running Tizen OS 5.5 to 7.0.
+> [!WARNING]
+> This method is recommended for users with older Samsung TVs running Tizen OS 5.5 to 7.0.
 
 ### Installing the Windows Subsystem for Linux (WSL 2)
 
 WSL 2 is the default distro type when installing a Linux distribution and uses virtualization technology to run a Linux kernel inside of a lightweight utility virtual machine (VM). This step is essential for running `Docker Desktop` because it enables executing Linux containers on Windows PC through the native WSL 2 Linux kernel.
 
->[!NOTE]
+> [!NOTE]
 > If you have already installed WSL 2 on your Windows PC system, then you can skip the below steps.
 
 1. Open the `Start` menu, type `Windows Features` in the search bar, and click `Turn Windows features on or off` from the search results, and the `Windows Features` window will open:
@@ -158,7 +162,7 @@ If you need more details, check the [Manual installation steps of WSL](https://l
 
 Docker Desktop is an easy-to-install application for your Mac, Windows or Linux environment that enables you to build and share containerized applications and microservices. This step is important to build or use the pre-built `Docker image` to install the application on the connected device.
 
->[!NOTE]
+> [!NOTE]
 > Before proceeding further with installing Docker Desktop as your preferred Linux distribution, you should already have WSL 2 installed on your Windows PC.
 
 1. Download and run the [Docker Desktop](https://docs.docker.com/desktop/install/windows-install/) installer.
@@ -176,7 +180,7 @@ If you need more details, check the [Install Docker Desktop on Windows](https://
 
 If you have completed all the previous steps, then you can install the Moonlight app on the target device. This step is important to install the application using the pre-built Docker image and launch it on the connected device.
 
->[!NOTE]
+> [!NOTE]
 > Before proceeding further with the installation of the Moonlight app, you must already have WSL 2 and Docker Desktop installed on your Windows PC.
 
 1. Enable the `Developer mode` on your Samsung TV:
