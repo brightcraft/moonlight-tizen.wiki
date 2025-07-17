@@ -252,7 +252,7 @@ This section guides you through installing the Moonlight app on your Samsung TV 
     ```
     root/
     └── userwidget/
-        ├── app.tmg
+        └── app.tmg
         └── widget.license
     ```
 4. Insert the USB drive into a USB port on your Samsung TV.
