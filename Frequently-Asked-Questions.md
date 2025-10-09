@@ -9,7 +9,7 @@
 - You will then be able to find all the necessary information about your TV's specifications and capabilities, which will help you set the right settings in the Moonlight app.
 
 ## What is the best streaming performance achievable in Moonlight?
-- Based on the latest TV video specifications, the high-end devices are powerful enough to push streaming up to `4K 120 FPS HDR` with stereo sound.
+- Based on the latest TV video specifications, the high-end devices are powerful enough to push streaming up to `4K 120 FPS HDR` with 7.1 surround sound.
 - Streaming performance may vary based on your host device, client device and network configuration. So, it is recommended that you adjust the streaming resolution, frame rate, bit rate, and other settings to achieve the desired performance.
 
 ## What video codecs are supported in Moonlight?
@@ -47,9 +47,15 @@
 
 ## How can I stop the streaming session in Moonlight?
 - Stopping the streaming session can be done in three ways as follows:
-    - If you are using the remote control, simply press the `Red` button.
+    - If you are using the remote control, simply press the `RED` button.
     - If you are using a keyboard, then simultaneously press the key combination: `CTRL` + `ALT` + `SHIFT` + `Q` or alternatively you can press the `F1` key.
     - If you are using a gamepad, then simultaneously press the button combination: `BACK` + `START` + `LB` + `RB`.
+
+## How can I display the performance statistics overlay in Moonlight?
+- Displaying the performance statistics overlay can be done in three ways as follows:
+    - If you are using the remote control, simply press the `YELLOW` button.
+    - If you are using a keyboard, then simultaneously press the key combination: `CTRL` + `ALT` + `SHIFT` + `S` or alternatively you can press the `F3` key.
+    - If you are using a gamepad, then simultaneously press the button combination: `SELECT` + `LB` + `RB` + `X`.
 
 ## How can I test the functionality of the gamepad controller on my TV?
 - To test the functionality of the gamepad controller on Samsung Smart TV, you can use the [GamepadChecker](https://developer.samsung.com/smarttv/accessory/gamepad.html) application.
