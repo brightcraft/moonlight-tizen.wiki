@@ -29,6 +29,10 @@
 ## How do I connect my Bluetooth gamepad controller to my TV?
 - Using your remote, follow these steps: `Settings` -> `Connection` -> `External Device Manager` -> `Input Device Manager` -> `Bluetooth Device List` -> `Pair your controller`.
 
+## How many controllers can I connect to my Samsung TV?
+- According to Samsung, a maximum of 4 controllers can be connected to the TV simultaneously, as confirmed in this [Samsung support reference](https://www.samsung.com/us/support/answer/ANS00090902/) under the **"Navigate Gaming Hub with a controller"** section.
+- If you need to use more than 4 controllers, you can connect additional gamepads directly to the host PC, but doing so may **increase input lag** while game streaming.
+
 ## Does the rumble feedback work for gamepad controllers in Moonlight?
 - Yes, Moonlight supports any wired Bluetooth or USB gamepad controller that has a built-in vibration rumble motor.
 
