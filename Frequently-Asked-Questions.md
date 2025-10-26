@@ -9,7 +9,7 @@
 - You will then be able to find all the necessary information about your TV's specifications and capabilities, which will help you set the right settings in the Moonlight app.
 
 ## What is the best streaming performance achievable in Moonlight?
-- Based on the latest TV video specifications, the high-end devices are powerful enough to push streaming up to `4K 120 FPS HDR` with 7.1 surround sound.
+- Based on the latest TV video specifications, the high-end devices are powerful enough to push streaming up to `4K 60 FPS HDR` with stereo sound.
 - Streaming performance may vary based on your host device, client device and network configuration. So, it is recommended that you adjust the streaming resolution, frame rate, bit rate, and other settings to achieve the desired performance.
 
 ## What video codecs are supported in Moonlight?
