@@ -237,7 +237,7 @@ If you have completed all the previous steps, then you can install the Moonlight
 ## Installation using USB drive
 
 > [!WARNING]
-> This method is the fastest and most accessible way to install the app. However, it is a temporary solution because the installed app will expire after 30 days. You will need to reinstall it using a new USB package generated from the latest pre-release version.
+> This method is the fastest way to install the application. However, it is considered a temporary solution because the installed app will expire after 30 days due to Samsung certificate restrictions. You will then need to reinstall it using a new USB package generated from the latest version.
 
 ### Installing the Moonlight app on TV using USB drive
 
@@ -246,7 +246,7 @@ This section guides you through installing the Moonlight app on your Samsung TV 
 > [!NOTE]
 > Before proceeding, ensure your USB drive is formatted as `FAT32` or `exFAT`, as these are the formats supported by Samsung TVs for app installation.
 
-1. Download the `MoonlightUSB.zip` file from the latest pre-release.
+1. Download the `MoonlightUSB.zip` file from the [latest version](https://github.com/ndriqimlahu/moonlight-tizen/releases?q=-usb&expanded=false) of the USB package.
 2. Extract the contents of the ZIP file to the root directory of your USB drive.
 3. Verify the folder structure on the USB drive is as follows:
     ```
