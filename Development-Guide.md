@@ -1,17 +1,17 @@
 # Methods for building the Moonlight app on Tizen TV
 
 - [Building using Docker image](https://github.com/ndriqimlahu/moonlight-tizen/wiki/Development-Guide#building-using-docker-image)
-	- [Building and Installing the Moonlight app on TV using the Docker image](https://github.com/ndriqimlahu/moonlight-tizen/wiki/Development-Guide#building-and-installing-the-moonlight-app-on-tv-using-the-docker-image)
-	- [Extract the Moonlight widget and USB package from the Docker container](https://github.com/ndriqimlahu/moonlight-tizen/wiki/Development-Guide#extract-the-moonlight-widget-and-usb-package-from-the-docker-container)
+	- [Building the Moonlight app using the Docker image](https://github.com/ndriqimlahu/moonlight-tizen/wiki/Development-Guide#building-the-moonlight-app-on-tv-using-the-docker-image)
+	- [Extracting installer files from the Docker container](https://github.com/ndriqimlahu/moonlight-tizen/wiki/Development-Guide#extracting-installer-files-from-the-docker-container)
 
 ## Building using Docker image
 
 > [!IMPORTANT]
-> The following method is the most recommended for all Samsung TV users, regardless of the Tizen OS version you are using.
+> The following method is the most recommended for all Samsung TV developers, regardless of which version of Tizen you use.
 
-### Building and Installing the Moonlight app on TV using the Docker image
+### Building the Moonlight app on TV using the Docker image
 
-This section guides you through compiling the Moonlight application source code within a controlled Docker environment and preparing it for deployment. Once you have forked or cloned the repository locally, you must first ensure you meet the necessary prerequisites before proceeding. Follow these steps to build the Docker image, install the application, and launch it on the connected device.
+This section guides you through compiling the Moonlight application source code within a controlled Docker environment and preparing it for deployment. Once you have forked and cloned the repository locally, you must first ensure you meet the necessary prerequisites before proceeding. Follow these steps to build the Docker image, install the application, and launch it on the connected device.
 
 > [!NOTE]
 > Before proceeding further with building the Moonlight app, you must have already installed WSL 2 and Docker Desktop on your system.
@@ -43,23 +43,26 @@ This section guides you through compiling the Moonlight application source code 
 	 sdb devices
 	 ```
  	> Note: Just to clarify Device ID will be the last column, something like `UE55AU7172UXXH`.
-	- Next, enter the following command to install the package:
+	- Next, enter the following commands to install the package and launch the application:
 	 ```
 	 tizen install -n Moonlight.wgt -t YOUR_DEVICE_ID
+	 ```
+	 ```
+	 tizen run -p MoonLightS.MoonlightWasm -t YOUR_DEVICE_ID
 	 ```
  	> Note: Replace `YOUR_DEVICE_ID` with `Device ID` of your TV.
 	- Next, enter the following command to exit the container:
 	 ```
 	 exit
 	 ```
- 	> Note: Moonlight should now be available under **Recent Apps** on your Samsung TV.
+ 	> Note: Now the Moonlight app will automatically open on the target device and can be available in **Recent Apps** on your Samsung TV.
 7. Optionally, enter the following command to remove the Docker image, unless you need it later:
 	 ```
 	 docker image rm moonlight-tizen
 	 ```
  	> Note: At the end you can enter the `exit` command to close the **Windows PowerShell** window.
 
-### Extract the Moonlight widget and USB package from the Docker container
+### Extracting installer files from the Docker container
 
 After successfully building the Docker image (as described in the previous section), you may need to access specific files generated during the build process. This section details how to extract the application widget and the USB package directly from the container's filesystem. Follow these steps to prepare these necessary artifacts for installation and deployment on your connected device.
 
