@@ -2,8 +2,10 @@
 
 ## [Updating Guide](https://github.com/ndriqimlahu/moonlight-tizen/wiki/Updating-Guide)
 
-## [Development Guide](https://github.com/ndriqimlahu/moonlight-tizen/wiki/Development-Guide)
-
 ## [Frequently Asked Questions](https://github.com/ndriqimlahu/moonlight-tizen/wiki/Frequently-Asked-Questions)
 
-## [Moonlight Documentation](https://github.com/moonlight-stream/moonlight-docs/wiki)
+## [Known Issues](https://github.com/ndriqimlahu/moonlight-tizen/wiki/Known-Issues)
+
+## [General Knowledge Base](https://github.com/moonlight-stream/moonlight-docs/wiki)
+
+## [Development Guide](https://github.com/ndriqimlahu/moonlight-tizen/wiki/Development-Guide)
