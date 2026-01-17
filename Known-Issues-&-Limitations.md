@@ -4,7 +4,7 @@ With Tizen 9.0, Samsung made changes to the **Game Mode pipeline** that render *
 
 ### Workaround
 
-To help prevent the streaming issues mentioned above while still benefiting from Game Mode, you can apply the [Game Mode metadata](https://developer.samsung.com/smarttv/develop/guides/cloud_gaming/cg_implement_webapp.html#Prerequisites), which attempts to enable the Game Mode at the platform level. After [importing the widget](https://github.com/ndriqimlahu/moonlight-tizen/wiki/Installation-Guide#importing-the-moonlight-app-into-tizen-studio) into **Tizen Studio**, open the `config.xml` file, switch to the **Source** tab, and add the following line inside the `<widget>` element (preferably alongside other metadata):
+To help prevent the streaming issues mentioned above while still benefiting from Game Mode, you can apply the [Game Mode metadata](https://developer.samsung.com/smarttv/develop/guides/cloud_gaming/cg_implement_webapp.html#Prerequisites), which attempts to enable the Game Mode at the platform level. After [importing the widget](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#importing-the-moonlight-app-into-tizen-studio) into **Tizen Studio**, open the `config.xml` file, switch to the **Source** tab, and add the following line inside the `<widget>` element (preferably alongside other metadata):
 ```xml
 <tizen:metadata key="http://samsung.com/tv/metadata/use.game.mode" value="true"/>
 ```
