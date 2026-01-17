@@ -1,17 +1,17 @@
 # Methods of installing Moonlight app on Tizen TV
 
-- [Installation using Tizen Studio](https://github.com/ndriqimlahu/moonlight-tizen/wiki/Installation-Guide#installation-using-tizen-studio)
-	- [Installing the Samsung TV SDK](https://github.com/ndriqimlahu/moonlight-tizen/wiki/Installation-Guide#installing-the-samsung-tv-sdk)
-	- [Importing the Moonlight app into Tizen Studio](https://github.com/ndriqimlahu/moonlight-tizen/wiki/Installation-Guide#importing-the-moonlight-app-into-tizen-studio)
-	- [Enabling Developer Mode and Connecting the TV to the Device Manager](https://github.com/ndriqimlahu/moonlight-tizen/wiki/Installation-Guide#enabling-developer-mode-and-connecting-the-tv-to-the-device-manager)
-	- [Creating and Signing the Certificate Profile](https://github.com/ndriqimlahu/moonlight-tizen/wiki/Installation-Guide#creating-and-signing-the-certificate-profile)
-	- [Installing the Moonlight app on TV using Tizen Studio](https://github.com/ndriqimlahu/moonlight-tizen/wiki/Installation-Guide#installing-the-moonlight-app-on-tv-using-tizen-studio)
-- [Installation using Docker image](https://github.com/ndriqimlahu/moonlight-tizen/wiki/Installation-Guide#installation-using-docker-image)
-	- [Installing the Windows Subsystem for Linux (WSL 2)](https://github.com/ndriqimlahu/moonlight-tizen/wiki/Installation-Guide#installing-the-windows-subsystem-for-linux-wsl-2)
-	- [Installing the Docker Desktop](https://github.com/ndriqimlahu/moonlight-tizen/wiki/Installation-Guide#installing-the-docker-desktop)
-	- [Installing the Moonlight app on TV using Docker image](https://github.com/ndriqimlahu/moonlight-tizen/wiki/Installation-Guide#installing-the-moonlight-app-on-tv-using-docker-image)
-- [Installation using USB drive](https://github.com/ndriqimlahu/moonlight-tizen/wiki/Installation-Guide#installation-using-usb-drive)
-	- [Installing the Moonlight app on TV using USB drive](https://github.com/ndriqimlahu/moonlight-tizen/wiki/Installation-Guide#installing-the-moonlight-app-on-tv-using-usb-drive)
+- [Installation using Tizen Studio](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installation-using-tizen-studio)
+	- [Installing the Samsung TV SDK](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installing-the-samsung-tv-sdk)
+	- [Importing the Moonlight app into Tizen Studio](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#importing-the-moonlight-app-into-tizen-studio)
+	- [Enabling Developer Mode and Connecting the TV to the Device Manager](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#enabling-developer-mode-and-connecting-the-tv-to-the-device-manager)
+	- [Creating and Signing the Certificate Profile](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#creating-and-signing-the-certificate-profile)
+	- [Installing the Moonlight app on TV using Tizen Studio](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installing-the-moonlight-app-on-tv-using-tizen-studio)
+- [Installation using Docker image](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installation-using-docker-image)
+	- [Installing the Windows Subsystem for Linux (WSL 2)](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installing-the-windows-subsystem-for-linux-wsl-2)
+	- [Installing the Docker Desktop](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installing-the-docker-desktop)
+	- [Installing the Moonlight app on TV using Docker image](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installing-the-moonlight-app-on-tv-using-docker-image)
+- [Installation using USB drive](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installation-using-usb-drive)
+	- [Installing the Moonlight app on TV using USB drive](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installing-the-moonlight-app-on-tv-using-usb-drive)
 
 ## Installation using Tizen Studio
 
@@ -197,12 +197,12 @@ If you have completed all the previous steps, then you can install the Moonlight
 3. Now, you need to run **Docker Desktop** and make sure to close any resource intensive applications.
 4. Open **Windows PowerShell** or a similar terminal depending on your OS, then enter the following command to pull the pre-built Docker image:
 	 ```
-	 docker pull ghcr.io/ndriqimlahu/moonlight-tizen:master
+	 docker pull ghcr.io/brightcraft/moonlight-tizen:master
 	 ```
 	- This operation may take a while, please be patient.
 5. After that, enter the following command to run and enter the container:
 	 ```
-	 docker run -it --rm ghcr.io/ndriqimlahu/moonlight-tizen:master
+	 docker run -it --rm ghcr.io/brightcraft/moonlight-tizen:master
 	 ```
 6. To proceed further, follow the steps below to install the application on your TV:
 	- Enter the following command to connect to your Samsung TV over **SDB** (Smart Development Bridge):
@@ -227,7 +227,7 @@ If you have completed all the previous steps, then you can install the Moonlight
  	> Note: Moonlight should now be available under **Recent Apps** on your Samsung TV.
 7. Finally, enter the following command to remove the Docker image, as it is no longer needed:
 	 ```
-	 docker image rm ghcr.io/ndriqimlahu/moonlight-tizen:master
+	 docker image rm ghcr.io/brightcraft/moonlight-tizen:master
 	 ```
  	> Note: At the end you can enter the `exit` command to close the **Windows PowerShell** window.
 8. (**Optional**) Disable the **Developer mode** on your Samsung TV:
