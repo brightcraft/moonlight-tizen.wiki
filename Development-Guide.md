@@ -1,8 +1,8 @@
 # Methods for building the Moonlight app on Tizen TV
 
-- [Building using Docker image](https://github.com/ndriqimlahu/moonlight-tizen/wiki/Development-Guide#building-using-docker-image)
-	- [Building the Moonlight app using the Docker image](https://github.com/ndriqimlahu/moonlight-tizen/wiki/Development-Guide#building-the-moonlight-app-on-tv-using-the-docker-image)
-	- [Extracting installer files from the Docker container](https://github.com/ndriqimlahu/moonlight-tizen/wiki/Development-Guide#extracting-installer-files-from-the-docker-container)
+- [Building using Docker image](https://github.com/brightcraft/moonlight-tizen/wiki/Development-Guide#building-using-docker-image)
+	- [Building the Moonlight app using the Docker image](https://github.com/brightcraft/moonlight-tizen/wiki/Development-Guide#building-the-moonlight-app-on-tv-using-the-docker-image)
+	- [Extracting installer files from the Docker container](https://github.com/brightcraft/moonlight-tizen/wiki/Development-Guide#extracting-installer-files-from-the-docker-container)
 
 ## Building using Docker image
 
@@ -16,7 +16,7 @@ This section guides you through compiling the Moonlight application source code 
 > [!NOTE]
 > Before proceeding further with building the Moonlight app, you must have already installed WSL 2 and Docker Desktop on your system.
 
-1. Enable the **Developer mode** and find the **TV IP Address** on your Samsung TV by following [these steps](https://github.com/ndriqimlahu/moonlight-tizen/wiki/Installation-Guide#installing-the-moonlight-app-on-tv-using-docker-image) from the installation guide.
+1. Enable the **Developer mode** and find the **TV IP Address** on your Samsung TV by following [these steps](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installing-the-moonlight-app-on-tv-using-docker-image) from the installation guide.
 2. Now, you need to run **Docker Desktop** and make sure to close any resource intensive applications.
 3. Open **Windows PowerShell** or a similar terminal depending on your OS, then change directory to the location where your repository is located:
 	 ```
@@ -76,4 +76,4 @@ After successfully building the Docker image (as described in the previous secti
  	- Find the `home` directory and select the `moonlight` folder.
  	- Here you can find `Moonlight.wgt` (app widget) and `MoonlightUSB.zip` (USB package).
  	- Right-click on the file you want to save locally, select the `Save` option, and choose the location where you want to save it.
-5. You can now proceed with the further steps to install the application as described in the [installation guide](https://github.com/ndriqimlahu/moonlight-tizen/wiki/Installation-Guide).
+5. You can now proceed with the further steps to install the application as described in the [installation guide](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide).
