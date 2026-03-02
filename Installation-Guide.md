@@ -1,22 +1,68 @@
 # Methods of installing Moonlight app on Tizen TV
 
+- [Installation using Jellyfin2Samsung](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installation-using-jellyfin2samsung) — (**MOST RECOMMENDED**)
+	- [Enabling Developer Mode on your TV](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide/#enabling-developer-mode-on-your-tv)
+	- [Installing Moonlight via Jellyfin2Samsung](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installing-moonlight-via-jellyfin2samsung)
 - [Installation using Tizen Studio](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installation-using-tizen-studio)
 	- [Installing the Samsung TV SDK](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installing-the-samsung-tv-sdk)
 	- [Importing the Moonlight app into Tizen Studio](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#importing-the-moonlight-app-into-tizen-studio)
 	- [Enabling Developer Mode and Connecting the TV to the Device Manager](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#enabling-developer-mode-and-connecting-the-tv-to-the-device-manager)
 	- [Creating and Signing the Certificate Profile](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#creating-and-signing-the-certificate-profile)
-	- [Installing the Moonlight app on TV using Tizen Studio](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installing-the-moonlight-app-on-tv-using-tizen-studio)
+	- [Installing the Moonlight via Tizen Studio](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installing-the-moonlight-via-tizen-studio)
 - [Installation using Docker image](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installation-using-docker-image)
 	- [Installing the Windows Subsystem for Linux (WSL 2)](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installing-the-windows-subsystem-for-linux-wsl-2)
 	- [Installing the Docker Desktop](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installing-the-docker-desktop)
-	- [Installing the Moonlight app on TV using Docker image](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installing-the-moonlight-app-on-tv-using-docker-image)
+	- [Installing the Moonlight via Docker image](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installing-the-moonlight-via-docker-image)
 - [Installation using USB drive](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installation-using-usb-drive) — (**NO LONGER AVAILABLE**)
-	- [Installing the Moonlight app on TV using USB drive](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installing-the-moonlight-app-on-tv-using-usb-drive)
+	- [Installing the Moonlight via USB drive](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installing-the-moonlight-via-usb-drive)
+
+## Installation using Jellyfin2Samsung
+
+> [!IMPORTANT]
+> The following method is highly recommended for most users and works for all Samsung TVs running Tizen OS 5.5 or higher.
+
+### Enabling Developer Mode on your TV
+
+Before using the installer, you must enable **Developer Mode** on your Samsung TV to allow the installation of Tizen apps.
+
+> [!NOTE]
+> If you have already enabled **Developer Mode** on your TV, then you can skip the following steps.
+
+1. Enable the **Developer Mode** on your Samsung TV:
+	- Ensure your Samsung TV and Host PC are on the same network.
+	- Go to the **Apps** panel and press `1 2 3 4 5` on the remote, then a dialog should popup.
+	- Set **Developer mode** to `On`, then enter your computer’s IP address in the `Host PC IP` field.
+	- Restart the TV by holding the power button, then go to the **Apps** panel.
+	- Depending on your model, a `DEVELOP MODE` will appear in the **Apps** panel at the top of the screen.
+
+If you need more details, check the [TV Device](https://developer.samsung.com/smarttv/develop/getting-started/using-sdk/tv-device.html) guide from Samsung’s official documentation.
+
+### Installing Moonlight via Jellyfin2Samsung
+
+Jellyfin2Samsung is a GUI-based tool that automates the process of signing and sideloading apps. It handles the complex certificate requirements (especially for Tizen 7+) so you don't have to use Tizen Studio or Docker.
+
+> [!NOTE]
+> Before proceeding further with the installation of the Moonlight app, ensure you have already completed the previous step.
+
+1. Download the latest **Jellyfin2Samsung** release from [here](https://github.com/Jellyfin2Samsung/Samsung-Jellyfin-Installer/releases/latest), extract the ZIP file, and run `Jellyfin2Samsung.exe`.
+2. Once the installer opens, wait a few seconds for it to scan your network and connect to your Samsung TV.
+3. Click the **Settings** (gear icon) within tool and verify:
+	- **Certificate** — Select **Jelly2Sams (default)** option (Recommended).
+	- **Local IP** — Select your active connection (**Ethernet** or **Wi-Fi**).
+	- Close the settings window by clicking the `X` at the top of the window.
+4. In the **Jellyfin2Samsung** window:
+	- In the **Release** field, select the **Tizen Community** option and choose the `Moonlight-Tizen.wgt` file.
+	> For a development build: In the **Release** field, select the **Custom WGT File** option and browse for your manually downloaded `.wgt` file.
+	- Click the **Download & Install** button and wait for the process to complete.
+	> On newer Tizen versions, you may be prompted to sign in with a [Samsung account](https://account.samsung.com) to complete the package signing.
+	- Once the dialog appears saying _"Moonlight has been successfully installed!"_, you can click **Close** button to close the dialog.
+	> You may now close the **Jellyfin2Samsung** window.
+5. Now the **Moonlight** app can be found under **Recent Apps** or the **Apps List** on your Samsung TV.
 
 ## Installation using Tizen Studio
 
 > [!IMPORTANT]
-> The following method works for everyone, but is most recommended for users with newer Samsung TVs running Tizen OS 8.0 or higher.
+> The following method is most recommended for users with newer Samsung TVs running Tizen OS 7.0 or higher.
 
 ### Installing the Samsung TV SDK
 
@@ -26,11 +72,11 @@ Samsung TV SDK is a set of tools for developing applications for Samsung TVs usi
 > If you have already installed the Samsung TV SDK on your system, then you can skip the following steps.
 
 1. Download and run the [Tizen Studio](https://developer.tizen.org/development/tizen-studio/download) installer.
-2. In the **_Installer_** window:
+2. In the **Installer** window:
 	- Accept the software license statement by clicking the `Accept` button.
 	- Set the SDK and data location (_leave as default_) and click the `Install` button to start installing the required packages and tools in the specified directory.
 	- Once the installation is complete, open the **Package Manager** by selecting the `Launch the Package Manager` checkbox and clicking the `Finish` button.
-3. In the **_Package Manager_** window:
+3. In the **Package Manager** window:
 	- Select the **Extension SDK** tab and find `TV Extensions-X.X` and `Samsung Certificate Extension` which are the required extensions.
 	- Click the `Install` button for both extensions and accept the software license statement by clicking the `Accept` button.
 	- After the extensions have been successfully installed, close the **Package Manager** by clicking the `X` at the top of the window.
@@ -42,14 +88,14 @@ If you need more details, check the [Installing TV SDK](https://developer.samsun
 
 If you have already installed **Tizen Studio** and the required extensions, you can continue to import the existing Tizen project into **Tizen Studio** by selecting the root directory or uploading an archive file.
 
-1. In the **_Tizen Studio_** menu:
+1. In the **Tizen Studio** menu:
 	- Go to the **File** tab and select **Import** to open the import wizard.
-2. In the **_Import_** window:
+2. In the **Import** window:
 	- Open **Tizen** and select **Tizen Project** as import source and click the `Next` button.
-3. Under **_Select Directory / File_** section:
+3. Under **Select Directory / File** section:
 	- Select the **Archive file** option to import the project from the archive file and click the `Browse` button.
 	- Locate the downloaded `Moonlight.wgt` file and click the `Next` button.
-4. Under **_Select Project_** section:
+4. Under **Select Project** section:
 	- Select the Tizen version `X.X` from the **Version** drop-down menu for the **Moonlight** project.
 	- Finally, select the checkbox for the **Moonlight** project to prepare it for import and click the `Finish` button.
 5. Now the selected **Moonlight** project has been imported into your workspace.
@@ -58,20 +104,21 @@ If you need more details, check the [Importing Web Applications](https://develop
 
 ### Enabling Developer Mode and Connecting the TV to the Device Manager
 
-After importing the **Moonlight** project, you need to enable **Developer mode** and connect your Samsung TV to your computer using **Device Manager**, which is a tool provided by **Tizen Studio**. So, this allows you to run and install the application on a TV device for development.
+After importing the **Moonlight** project, you need to enable **Developer Mode** and connect your Samsung TV to your computer using **Device Manager**, which is a tool provided by **Tizen Studio**. So, this allows you to run and install the application on a TV device for development.
 
-1. Enable the **_Developer mode_** on your Samsung TV:
+1. Enable the **Developer Mode** on your Samsung TV:
+	- Ensure your Samsung TV and Host PC are on the same network.
 	- Go to the **Apps** panel and press `1 2 3 4 5` on the remote, then a dialog should popup.
 	- Set **Developer mode** to `On`, then enter your computer’s IP address in the `Host PC IP` field.
 	- Restart the TV by holding the power button, then go to the **Apps** panel.
 	- Depending on your model, a `DEVELOP MODE` will appear in the **Apps** panel at the top of the screen.
-2. Find the **_TV IP Address_** on your Samsung TV:
+2. Find the **TV IP Address** on your Samsung TV:
 	- Go to the **Settings** panel, then go to the **General** section.
 	- Select the **Network** menu, then select **Network Status** and click the **IP Settings** button.
 	- Under the `IP Address` field, you can get the IP address of your TV (_store it somewhere because you’ll need it later_).
-3. In the **_Tizen Studio_** menu:
+3. In the **Tizen Studio** menu:
 	- Go to the **Tools** tab and select **Device Manager** to open the device manager.
-4. In the **_Device Manager_** window:
+4. In the **Device Manager** window:
 	- Select **Remote Device Manager** and click `+` to add a TV device.
 	- Under the **Add Device** window, enter `Samsung TV` in the **Name** field and enter the `TV IP address` of your Samsung TV in the **IP** field.
 	- Regarding the **Port** field, it is recommended to leave it untouched and continue by clicking the `Add` button.
@@ -87,23 +134,23 @@ After completing the previous steps, you need to create and sign the certificate
 > [!NOTE]
 > Before proceeding further with creating and signing the certificate profile, ensure you have already completed the previous steps.
 
-1. In the **_Tizen Studio_** menu:
+1. In the **Tizen Studio** menu:
 	- Go to the **Tools** tab and select **Certificate Manager** to open the certificate wizard.
 	- You may then be prompted to select a profile file for import, where you should click the `Cancel` button in the **Migration for Certificate Profile** dialog.
-2. In the **_Certificate Manager_** window:
+2. In the **Certificate Manager** window:
 	- Click `+` in the **Certificate Profile** and select `Samsung` as certificate profile type.
-3. Under **_Device Type_** section:
+3. Under **Device Type** section:
 	- Select `TV` as the device type and click the `Next` button.
-4. Under **_Certificate Profile_** section:
+4. Under **Certificate Profile** section:
 	- Enter `Moonlight` in the **Create a new certificate profile** field and click the `Next` button.
-5. Under **_Author Certificate_** section:
+5. Under **Author Certificate** section:
 	- Select **Create a new author certificate** option and click the `Next` button.
 	- Enter `Moonlight` in the **Author name** field and `Mgs12345` in both **Password** fields.
 	- Ensure the `Apply the same password for the distributor certificate` checkbox is selected and continue by clicking the `Next` button.
 	- You will be asked to sign in with your **Samsung Account**, so you need to click the `OK` button.
 	- After successful login, you can close the browser window and continue to the **Certificate Manager** window.
 	- Then, specify a backup directory for your certificate backup file in the **Backup path** field and click the `Next` button.
-6. Under **_Distributor Certificate_** section:
+6. Under **Distributor Certificate** section:
 	- Select **Create a new distributor certificate** option and click the `Next` button.
 	- Set the privilege level to `Public` and leave the **Password** fields untouched.
 	- Select the **Add individual DUIDs** option, then the **Device ID** (DUID) for the target device will be added automatically, because you have already connected the TV to **Device Manager**, so you need to continue by clicking the `Next` button.
@@ -113,15 +160,15 @@ After completing the previous steps, you need to create and sign the certificate
 
 If you need more details, check the [Creating Certificates](https://developer.samsung.com/smarttv/develop/getting-started/setting-up-sdk/creating-certificates.html) guide from Samsung’s official documentation.
 
-### Installing the Moonlight app on TV using Tizen Studio
+### Installing the Moonlight via Tizen Studio
 
 You can now proceed with installing the Moonlight app on your target device. This step is important to install and launch the application on the connected device.
 
 > [!NOTE]
 > Before proceeding further with the installation of the Moonlight app, ensure you have already completed the previous steps.
 
-1. Ensure you have enabled **Developer mode** and that the TV is already connected using **Device Manager** before proceeding with the installation.
-2. In the **_Project Explorer_** view:
+1. Ensure you have enabled **Developer Mode** and that the TV is already connected using **Device Manager** before proceeding with the installation.
+2. In the **Project Explorer** view:
 	- Right-click on the **Moonlight** project, then go to **Run As** and select `Tizen Web Application` as the launch mode.
 	- The installation process will start within a few seconds, then you need to wait until it is complete.
 3. Now the **Moonlight** app will automatically open on the target device and can be found under **Recent Apps** on your Samsung TV.
@@ -132,7 +179,7 @@ If you need more details, check the [Launching Applications on the TV](https://d
 ## Installation using Docker image
 
 > [!IMPORTANT]
-> The following method is recommended for users with older Samsung TVs running Tizen OS 5.5 to 7.0.
+> The following method is only recommended for users with older Samsung TVs running Tizen OS 5.5 to 6.5.
 
 ### Installing the Windows Subsystem for Linux (WSL 2)
 
@@ -166,7 +213,7 @@ Docker Desktop is an easy-to-install application for your Mac, Windows or Linux 
 > Before proceeding further with installing Docker Desktop, you must already have WSL 2 installed on your system.
 
 1. Download and run the [Docker Desktop](https://docs.docker.com/desktop/install/windows-install/) installer.
-2. In the **_Installer_** window:
+2. In the **Installer** window:
 	- Under **Configuration** section, select the `Use WSL 2 instead of Hyper-V` and `Add shortcut to desktop` options.
 	- Click the `OK` button and follow the instructions in the installation wizard to authorize the installer and continue.
 	- When the installation is complete, click the `Close and restart` button to complete the installation process by closing the installer and restarting the system.
@@ -177,19 +224,20 @@ Docker Desktop is an easy-to-install application for your Mac, Windows or Linux 
 
 If you need more details, check the [Install Docker Desktop on Windows](https://docs.docker.com/desktop/install/windows-install/) guide from Docker’s official documentation.
 
-### Installing the Moonlight app on TV using Docker image
+### Installing the Moonlight via Docker image
 
 You can now proceed with installing the Moonlight app on your target device. This step is important to install the application using the pre-built Docker image and launch it on the connected device.
 
 > [!NOTE]
 > Before proceeding further with the installation of the Moonlight app, ensure you have already completed the previous steps.
 
-1. Enable the **_Developer mode_** on your Samsung TV:
+1. Enable the **Developer Mode** on your Samsung TV:
+	- Ensure your Samsung TV and Host PC are on the same network.
 	- Go to the **Apps** panel and press `1 2 3 4 5` on the remote, then a dialog should popup.
 	- Set **Developer mode** to `On`, then enter your computer’s IP address in the `Host PC IP` field.
 	- Restart the TV by holding the power button, then go to the **Apps** panel.
 	- Depending on your model, a `DEVELOP MODE` will appear in the **Apps** panel at the top of the screen.
-2. Find the **_TV IP Address_** on your Samsung TV:
+2. Find the **TV IP Address** on your Samsung TV:
 	- Go to the **Settings** panel, then go to the **General** section.
 	- Select the **Network** menu, then select **Network Status** and click the **IP Settings** button.
 	- Under the `IP Address` field, you can get the IP address of your TV (_store it somewhere because you’ll need it later_).
@@ -229,7 +277,7 @@ You can now proceed with installing the Moonlight app on your target device. Thi
 	 docker image rm ghcr.io/brightcraft/moonlight-tizen:master
 	 ```
  	> Note: At the end you can enter the `exit` command to close the **Windows PowerShell** window.
-8. (**Optional**) Disable the **Developer mode** on your Samsung TV:
+8. (**Optional**) Disable the **Developer Mode** on your Samsung TV:
 	- Go to the **Apps** panel and press `1 2 3 4 5` on the remote, then a dialog should popup.
 	- Set **Developer mode** to `Off` and then click the `OK` button to close the dialog.
 	- Restart the TV by holding the power button, then go to the **Apps** panel.
@@ -242,7 +290,7 @@ You can now proceed with installing the Moonlight app on your target device. Thi
 > 
 > ~~The following method is the fastest way to install the application. However, it is considered a temporary solution because the installed application expires after 30 days due to Samsung certificate restrictions, which means you will have to reinstall it using a new USB package generated from the latest version.~~
 
-### Installing the Moonlight app on TV using USB drive
+### Installing the Moonlight via USB drive
 
 This section guides you through installing the Moonlight app on your Samsung TV using the generated USB package and launch it on the device.
 
