@@ -9,10 +9,10 @@
 	- [Enabling Developer Mode and Connecting the TV to the Device Manager](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#enabling-developer-mode-and-connecting-the-tv-to-the-device-manager)
 	- [Creating and Signing the Certificate Profile](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#creating-and-signing-the-certificate-profile)
 	- [Installing the Moonlight via Tizen Studio](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installing-the-moonlight-via-tizen-studio)
-- [Installation using Docker image](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installation-using-docker-image)
+- [Installation using Docker](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installation-using-docker)
 	- [Installing the Windows Subsystem for Linux (WSL 2)](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installing-the-windows-subsystem-for-linux-wsl-2)
 	- [Installing the Docker Desktop](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installing-the-docker-desktop)
-	- [Installing the Moonlight via Docker image](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installing-the-moonlight-via-docker-image)
+	- [Installing the Moonlight via Docker](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installing-the-moonlight-via-docker)
 - [Installation using USB drive](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installation-using-usb-drive) — (**NO LONGER AVAILABLE**)
 	- [Installing the Moonlight via USB drive](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installing-the-moonlight-via-usb-drive)
 
@@ -176,7 +176,7 @@ You can now proceed with installing the Moonlight app on your target device. Thi
 
 If you need more details, check the [Launching Applications on the TV](https://developer.samsung.com/smarttv/develop/getting-started/using-sdk/tv-device.html) guide from Samsung’s official documentation.
 
-## Installation using Docker image
+## Installation using Docker
 
 > [!IMPORTANT]
 > The following method is only recommended for users with older Samsung TVs running Tizen OS 5.5 to 6.5.
@@ -224,7 +224,7 @@ Docker Desktop is an easy-to-install application for your Mac, Windows or Linux 
 
 If you need more details, check the [Install Docker Desktop on Windows](https://docs.docker.com/desktop/install/windows-install/) guide from Docker’s official documentation.
 
-### Installing the Moonlight via Docker image
+### Installing the Moonlight via Docker
 
 You can now proceed with installing the Moonlight app on your target device. This step is important to install the application using the pre-built Docker image and launch it on the connected device.
 
