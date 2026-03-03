@@ -4,6 +4,8 @@
 	- [Building Moonlight via Docker](https://github.com/brightcraft/moonlight-tizen/wiki/Development-Guide#building-moonlight-via-docker)
 	- [Extracting installer files from the Docker container](https://github.com/brightcraft/moonlight-tizen/wiki/Development-Guide#extracting-installer-files-from-the-docker-container)
 
+---
+
 ## Building using Docker
 
 > [!IMPORTANT]
