@@ -1,15 +1,15 @@
 # Methods for building the Moonlight app on Tizen TV
 
-- [Building using Docker image](https://github.com/brightcraft/moonlight-tizen/wiki/Development-Guide#building-using-docker-image)
-	- [Building the Moonlight app using the Docker image](https://github.com/brightcraft/moonlight-tizen/wiki/Development-Guide#building-the-moonlight-app-on-tv-using-the-docker-image)
+- [Building using Docker](https://github.com/brightcraft/moonlight-tizen/wiki/Development-Guide#building-using-docker)
+	- [Building Moonlight via Docker](https://github.com/brightcraft/moonlight-tizen/wiki/Development-Guide#building-moonlight-via-docker)
 	- [Extracting installer files from the Docker container](https://github.com/brightcraft/moonlight-tizen/wiki/Development-Guide#extracting-installer-files-from-the-docker-container)
 
-## Building using Docker image
+## Building using Docker
 
 > [!IMPORTANT]
 > The following method is the most recommended for all Samsung TV developers, regardless of which version of Tizen you use.
 
-### Building the Moonlight app on TV using the Docker image
+### Building Moonlight via Docker
 
 This section guides you through compiling the Moonlight application source code within a controlled Docker environment and preparing it for deployment. Once you have forked and cloned the repository locally, you must first ensure you meet the necessary prerequisites before proceeding. Follow these steps to build the Docker image, install the application, and launch it on the connected device.
 
@@ -25,7 +25,7 @@ This section guides you through compiling the Moonlight application source code 
 	> Note: If you are using **Docker Desktop** on a **Mac** with a silicon chip (M1/M2 etc), then you should change the first line in the **Dockerfile** to `FROM --platform=linux/amd64 ubuntu:22.04 AS base` before building the application to ensure compatibility.
 4. Then, enter the following command to build the Docker image from the source folder:
 	 ```
-	 docker build -t moonlight-tizen . --no-cache
+	 docker build -t moonlight-tizen .
 	 ```
 	- This operation may take a while, please be patient.
 5. After that, enter the following command to run and enter the container:
@@ -43,7 +43,7 @@ This section guides you through compiling the Moonlight application source code 
 	 sdb devices
 	 ```
  	> Note: Just to clarify Device ID will be the last column, something like `UE55AU7172UXXH`.
-	- Next, enter the following commands to install the package and launch the application:
+	- Next, enter the following command to install the package and optionally launch the application:
 	 ```
 	 tizen install -n Moonlight.wgt -t YOUR_DEVICE_ID
 	 ```
@@ -55,7 +55,7 @@ This section guides you through compiling the Moonlight application source code 
 	 ```
 	 exit
 	 ```
- 	> Note: Now the Moonlight app will automatically open on the target device and can be available in **Recent Apps** on your Samsung TV.
+ 	> Note: Moonlight should now be available under **Recent Apps** on your Samsung TV.
 7. Optionally, enter the following command to remove the Docker image, unless you need it later:
 	 ```
 	 docker image rm moonlight-tizen
