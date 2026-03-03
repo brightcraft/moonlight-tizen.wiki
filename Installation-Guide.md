@@ -8,13 +8,13 @@
 	- [Importing the Moonlight app into Tizen Studio](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#importing-the-moonlight-app-into-tizen-studio)
 	- [Enabling Developer Mode and Connecting the TV to the Device Manager](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#enabling-developer-mode-and-connecting-the-tv-to-the-device-manager)
 	- [Creating and Signing the Certificate Profile](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#creating-and-signing-the-certificate-profile)
-	- [Installing the Moonlight via Tizen Studio](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installing-the-moonlight-via-tizen-studio)
+	- [Installing Moonlight via Tizen Studio](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installing-moonlight-via-tizen-studio)
 - [Installation using Docker](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installation-using-docker)
 	- [Installing the Windows Subsystem for Linux (WSL 2)](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installing-the-windows-subsystem-for-linux-wsl-2)
 	- [Installing the Docker Desktop](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installing-the-docker-desktop)
-	- [Installing the Moonlight via Docker](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installing-the-moonlight-via-docker)
-- [Installation using USB drive](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installation-using-usb-drive) — (**NO LONGER AVAILABLE**)
-	- [Installing the Moonlight via USB drive](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installing-the-moonlight-via-usb-drive)
+	- [Installing Moonlight via Docker](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installing-moonlight-via-docker)
+- [Installation using USB](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installation-using-usb) — (**NO LONGER AVAILABLE**)
+	- [Installing Moonlight via USB](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installing-moonlight-via-usb)
 
 ## Installation using Jellyfin2Samsung
 
@@ -47,7 +47,7 @@ Jellyfin2Samsung is a GUI-based tool that automates the process of signing and s
 1. Download the latest **Jellyfin2Samsung** release from [here](https://github.com/Jellyfin2Samsung/Samsung-Jellyfin-Installer/releases/latest), extract the ZIP file, and run `Jellyfin2Samsung.exe`.
 2. Once the installer opens, wait a few seconds for it to scan your network and connect to your Samsung TV.
 3. Click the **Settings** (gear icon) within tool and verify:
-	- **Certificate** — Select **Jelly2Sams (default)** option (Recommended).
+	- **Certificate** — Select **Jelly2Sams** option (Recommended).
 	- **Local IP** — Select your active connection (**Ethernet** or **Wi-Fi**).
 	- Close the settings window by clicking the `X` at the top of the window.
 4. In the **Jellyfin2Samsung** window:
@@ -160,7 +160,7 @@ After completing the previous steps, you need to create and sign the certificate
 
 If you need more details, check the [Creating Certificates](https://developer.samsung.com/smarttv/develop/getting-started/setting-up-sdk/creating-certificates.html) guide from Samsung’s official documentation.
 
-### Installing the Moonlight via Tizen Studio
+### Installing Moonlight via Tizen Studio
 
 You can now proceed with installing the Moonlight app on your target device. This step is important to install and launch the application on the connected device.
 
@@ -224,7 +224,7 @@ Docker Desktop is an easy-to-install application for your Mac, Windows or Linux 
 
 If you need more details, check the [Install Docker Desktop on Windows](https://docs.docker.com/desktop/install/windows-install/) guide from Docker’s official documentation.
 
-### Installing the Moonlight via Docker
+### Installing Moonlight via Docker
 
 You can now proceed with installing the Moonlight app on your target device. This step is important to install the application using the pre-built Docker image and launch it on the connected device.
 
@@ -283,14 +283,14 @@ You can now proceed with installing the Moonlight app on your target device. Thi
 	- Restart the TV by holding the power button, then go to the **Apps** panel.
 	- Depending on your model, a `DEVELOP MODE` will disappear from the **Apps** panel at the top of the screen.
 
-## Installation using USB drive
+## Installation using USB
 
 > [!IMPORTANT]
 > The following method is no longer available as the USB Demo packaging tool provided by Samsung has been discontinued and can no longer be accessed, resulting in the inability to create a USB package for future updates. Please check the other installation methods above if you want to continue installing the app on your device.
 > 
 > ~~The following method is the fastest way to install the application. However, it is considered a temporary solution because the installed application expires after 30 days due to Samsung certificate restrictions, which means you will have to reinstall it using a new USB package generated from the latest version.~~
 
-### Installing the Moonlight via USB drive
+### Installing Moonlight via USB
 
 This section guides you through installing the Moonlight app on your Samsung TV using the generated USB package and launch it on the device.
 
