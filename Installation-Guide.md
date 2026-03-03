@@ -16,6 +16,8 @@
 - [Installation using USB](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installation-using-usb) — (**NO LONGER AVAILABLE**)
 	- [Installing Moonlight via USB](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installing-moonlight-via-usb)
 
+---
+
 ## Installation using Jellyfin2Samsung
 
 > [!IMPORTANT]
@@ -58,6 +60,8 @@ Jellyfin2Samsung is a GUI-based tool that automates the process of signing and s
 	- Once the dialog appears saying _"Moonlight has been successfully installed!"_, you can click **Close** button to close the dialog.
 	> You may now close the **Jellyfin2Samsung** window.
 5. Now the **Moonlight** app can be found under **Recent Apps** or the **Apps List** on your Samsung TV.
+
+---
 
 ## Installation using Tizen Studio
 
@@ -176,6 +180,8 @@ You can now proceed with installing the Moonlight app on your target device. Thi
 
 If you need more details, check the [Launching Applications on the TV](https://developer.samsung.com/smarttv/develop/getting-started/using-sdk/tv-device.html) guide from Samsung’s official documentation.
 
+---
+
 ## Installation using Docker
 
 > [!IMPORTANT]
@@ -282,6 +288,8 @@ You can now proceed with installing the Moonlight app on your target device. Thi
 	- Set **Developer mode** to `Off` and then click the `OK` button to close the dialog.
 	- Restart the TV by holding the power button, then go to the **Apps** panel.
 	- Depending on your model, a `DEVELOP MODE` will disappear from the **Apps** panel at the top of the screen.
+
+---
 
 ## Installation using USB
 
