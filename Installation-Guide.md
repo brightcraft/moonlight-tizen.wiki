@@ -53,12 +53,9 @@ Jellyfin2Samsung is a GUI-based tool that automates the process of signing and s
 	- **Local IP** — Select your active connection (**Ethernet** or **Wi-Fi**).
 	- Close the settings window by clicking the `X` at the top of the window.
 4. In the **Jellyfin2Samsung** window:
-	- In the **Release** field, select the **Tizen Community** option and choose the `Moonlight-Tizen.wgt` file.
-	> For a development build: In the **Release** field, select the **Custom WGT File** option and browse for your manually downloaded `.wgt` file.
-	- Click the **Download & Install** button and wait for the process to complete.
-	> On newer Tizen versions, you may be prompted to sign in with a [Samsung account](https://account.samsung.com) to complete the package signing.
-	- Once the dialog appears saying _"Moonlight has been successfully installed!"_, you can click **Close** button to close the dialog.
-	> You may now close the **Jellyfin2Samsung** window.
+	- In the **Release** field, you can select the **Tizen Community** option and choose the `Moonlight-Tizen.wgt` file or alternatively you can select the **Custom WGT File** option and browse for the manually downloaded `.wgt` file.
+	- Click the **Download & Install** button and wait for the installation process to complete. **Note:** For newer Tizen versions, you will be prompted to sign in with a [Samsung account](https://account.samsung.com) to complete package signing before installation.
+	- After the dialog appears saying _"Moonlight has been successfully installed!"_, you can click the **Close** button to close the dialog, and then you can close the **Jellyfin2Samsung** window.
 5. Now the **Moonlight** app can be found under **Recent Apps** or the **Apps List** on your Samsung TV.
 
 ---
@@ -211,7 +208,7 @@ WSL 2 is the default distro type when installing a Linux distribution and uses v
 	 ```
 	 wsl --install
 	 ```
-	- You may be prompted to enter a username and password to create a default Unix user account, which is required to proceed further. Once you see that your username and password have been successfully set, you can close the **Windows PowerShell** window.
+	- You may then be prompted to enter a username and password to create a default Unix user account, which is required to proceed further. Once you see that your username and password have been successfully set, you can close the **Windows PowerShell** window.
 3. Now that you have successfully installed **WSL 2** on your system, you are ready to install **Docker Desktop** by following the next section.
 
 If you need more details, check out either the [Manual installation steps of WSL](https://learn.microsoft.com/en-us/windows/wsl/install-manual) or the [Install WSL](https://learn.microsoft.com/en-us/windows/wsl/install) guide from Microsoft’s official documentation.
@@ -227,7 +224,7 @@ Docker Desktop is an easy-to-install application for your Mac, Windows or Linux 
 2. In the **Installer** window:
 	- Under **Configuration** section, select the `Use WSL 2 instead of Hyper-V` and `Add shortcut to desktop` options.
 	- Click the `OK` button and follow the instructions in the installation wizard to authorize the installer and continue.
-	- When the installation is complete, click the `Close and restart` button to complete the installation process by closing the installer and restarting the system.
+	- When the installation is complete, click the `Close` button to complete the installation process by closing the installer and restarting the system.
 3. Open **Docker Desktop**:
 	- The first time, a new window will appear as **Docker Subscription Service Agreement**, where you need to click the `Accept` button to continue.
 	- After that you will be asked to create a Docker account, but since it is optional and not necessary, you can simply click the `Skip` button.
