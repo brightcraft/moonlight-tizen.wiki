@@ -194,20 +194,25 @@ WSL 2 is the default distro type when installing a Linux distribution and uses v
 > [!NOTE]
 > If you have already installed WSL 2 on your system, then you can skip the following steps.
 
-1. Open the **Start** menu, type **Windows Features** in the search bar, and click **Turn Windows features on or off** from the search results, and the **Windows Features** window will open:
-	- Find the `Windows Subsystem for Linux` and `Virtual Machine Platform` features and enable both by selecting their checkboxes.
-	- After enabling the required features, click the `OK` button and restart your system.
+1. Open the **Start** menu, type **Windows Features** in the search bar, and click **Turn Windows features on or off** from the search results:
+	- In the **Windows Features** window, find the `Windows Subsystem for Linux` and `Virtual Machine Platform` features and enable both by selecting their checkboxes.
+	- After enabling these required features, click the `OK` button and restart your system.
 2. Open the **Start** menu again, type **Windows PowerShell** in the search bar, and right-click **Windows PowerShell** from the search results and select **Run as administrator**.
 	- You may then be prompted by **User Account Control** (UAC), where you must click `Yes` to allow it to run with administrative privileges.
-3. In the **Windows PowerShell** window:
-	- Enter command `dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart` to enable **Windows Subsystem for Linux** feature, then restart your system.
-	- After that, enter command `dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart` to enable **Virtual Machine Platform** feature, then restart your system again.
-4. Now you need to download the latest **WSL 2** Linux kernel update package [here](https://wslstorestorage.blob.core.windows.net/wslblob/wsl_update_x64.msi):
-	- Double-click on `wsl_update_x64.msi` to run the installer, then you will be prompted for elevated permissions, where you must select `Yes` to approve this installation.
-	- Once the installation is complete, proceed to the next step by running **Windows PowerShell** with administrative privileges.
-	- After that, enter the command `wsl --set-default-version 2` to set **WSL 2** as the default version when installing a new Linux distribution.
-5. Alternatively, you can download **WSL 2** using the `wsl.exe --install` command which has more frequent updates, then you can update the **WSL 2** package using the following `wsl.exe --update` command in a **Windows PowerShell** window running as administrator.
-6. Once you have successfully installed **WSL 2** on your system, you can now install your favorite Linux distribution.
+	- In the **Windows PowerShell** window, enter the following command to enable the **Windows Subsystem for Linux** feature:
+	 ```
+	 dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart
+	 ```
+	- Continue by entering the following command to enable the **Virtual Machine Platform** feature:
+	 ```
+	 dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart
+	 ```
+	- After that, you need to download and install **WSL 2** using the following command:
+	 ```
+	 wsl --install
+	 ```
+	- You may be prompted to enter a username and password to create a default Unix user account, which is required to proceed further. Once you see that your username and password have been successfully set, you can close the **Windows PowerShell** window.
+3. Now that you have successfully installed **WSL 2** on your system, you are ready to install **Docker Desktop** by following the next section.
 
 If you need more details, check out either the [Manual installation steps of WSL](https://learn.microsoft.com/en-us/windows/wsl/install-manual) or the [Install WSL](https://learn.microsoft.com/en-us/windows/wsl/install) guide from Microsoft’s official documentation.
 
