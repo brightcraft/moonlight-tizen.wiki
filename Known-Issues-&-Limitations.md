@@ -1,10 +1,20 @@
-## Why is H.264 limited to 1080p on Samsung Tizen TVs?
+## H.264 Codec Limitations on Samsung Tizen TVs
 
 H.264 (AVC) on Samsung Tizen TVs is **generally limited to 1080p** because it is a **legacy and less-efficient codec** compared to H.265 (HEVC) or AV1. While the H.264 standard technically supports 4K at Level 5.1 and above, most Samsung TV hardware decoders are capped at **H.264 Level 4.1 or 4.2** to maximize efficiency. This limitation exists due to the high bitrate requirements of H.264 at higher resolutions such as 4K, which can exceed the **TV’s internal memory bandwidth** and cause **playback instability**. Consequently, manufacturers prioritize dedicated hardware resources for modern codecs that handle UHD data more efficiently.
 
 ### Alternative Solutions
 
 Switch from H.264 to a high-efficiency codec such as **HEVC** or **AV1** (requires a supported host GPU). These modern codecs are specifically designed to stream high-resolution content with much lower bitrates while remaining compatible with the TV’s dedicated hardware decoders.
+
+---
+
+## Video Stuttering or Frame Skipping While Streaming
+
+You may have encountered video stuttering or “clunky” frames while streaming, despite the FPS stats reporting the correct value. This happens due to a **display synchronization issue** at the Tizen system level, where TVs may fail to initialize the maximum display refresh rate, resulting in frame skipping. On the other hand, the Moonlight app simply renders within whatever refresh rate configuration the TV provides to the application. This behavior is tied to how Tizen OS handles refresh rates at the system/application level and is not something that can be controlled or caused by Moonlight itself.
+
+### Known Workarounds
+
+Based on user reports, the only reliable workaround is to **switch to an external HDMI source** (e.g., gaming console) before launching Moonlight. Powering on a device on the HDMI port appears to force the TV to reinitialize its display refresh rate, after which Moonlight runs smoothly. Be aware that simply switching to the HDMI input without powering on the console does not fix it, and the issue returns after the TV is powered off, since the state resets.
 
 ---
 
