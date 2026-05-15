@@ -1,6 +1,6 @@
 # Methods of installing Moonlight app on Tizen TV
 
-- [Installation using Jellyfin2Samsung](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installation-using-jellyfin2samsung) — (**MOST RECOMMENDED**)
+- [Installation using Jellyfin2Samsung](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installation-using-jellyfin2samsung)
 	- [Enabling Developer Mode on your TV](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide/#enabling-developer-mode-on-your-tv)
 	- [Installing Moonlight via Jellyfin2Samsung](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installing-moonlight-via-jellyfin2samsung)
 - [Installation using Tizen Studio](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installation-using-tizen-studio)
@@ -13,15 +13,14 @@
 	- [Installing the Windows Subsystem for Linux (WSL 2)](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installing-the-windows-subsystem-for-linux-wsl-2)
 	- [Installing the Docker Desktop](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installing-the-docker-desktop)
 	- [Installing Moonlight via Docker](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installing-moonlight-via-docker)
-- [Installation using USB](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installation-using-usb) — (**NO LONGER AVAILABLE**)
+- [Installation using USB](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installation-using-usb)
 	- [Installing Moonlight via USB](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installing-moonlight-via-usb)
 
 ---
 
 ## Installation using Jellyfin2Samsung
 
-> [!IMPORTANT]
-> The following method is highly recommended for most users and works for all Samsung TVs running Tizen OS 5.5 or higher.
+The following method is highly recommended for most users and is compatible with all Samsung TVs running Tizen OS 5.5 or higher. Overall, this installer tool is significantly faster, simpler, and frequently updated, making it the preferred method for a hassle-free setup.
 
 ### Enabling Developer Mode on your TV
 
@@ -30,40 +29,46 @@ Before using the installer, you must enable **Developer Mode** on your Samsung T
 > [!NOTE]
 > If you have already enabled **Developer Mode** on your TV, then you can skip the following steps.
 
-1. Enable the **Developer Mode** on your Samsung TV:
-	- Ensure your Samsung TV and Host PC are on the same network.
-	- Go to the **Apps** panel and press `1 2 3 4 5` on the remote, then a dialog should popup.
-	- Set **Developer mode** to `On`, then enter your computer’s IP address in the `Host PC IP` field.
-	- Restart the TV by holding the power button, then go to the **Apps** panel.
-	- Depending on your model, a `DEVELOP MODE` will appear in the **Apps** panel at the top of the screen.
+1. Before you try to enable **Developer Mode** on your Samsung TV, make sure that the Samsung TV and the Host PC are on the same network.
+2. Go to the **Apps** panel and press `1 2 3 4 5` on the remote, then a dialog should popup.
+3. Set **Developer mode** to `On`, then enter your computer’s IP address in the `Host PC IP` field.
+4. Restart the TV by holding the power button, then go to the **Apps** panel.
+5. Depending on your model, a `DEVELOP MODE` will appear in the **Apps** panel at the top of the screen.
 
 If you need more details, check the [TV Device](https://developer.samsung.com/smarttv/develop/getting-started/using-sdk/tv-device.html) guide from Samsung’s official documentation.
 
 ### Installing Moonlight via Jellyfin2Samsung
 
-Jellyfin2Samsung is a GUI-based tool that automates the process of signing and sideloading apps. It handles the complex certificate requirements (especially for Tizen 7+) so you don't have to use Tizen Studio or Docker.
+Jellyfin2Samsung is a GUI-based tool that automates the process of signing and sideloading apps. It handles complex certificate requirements (especially for Tizen 7+), allowing you to bypass Tizen Studio entirely.
 
 > [!NOTE]
 > Before proceeding further with the installation of the Moonlight app, ensure you have already completed the previous step.
 
-1. Download the latest **Jellyfin2Samsung** release from [here](https://github.com/Jellyfin2Samsung/Samsung-Jellyfin-Installer/releases/latest), extract the ZIP file, and run `Jellyfin2Samsung.exe`.
-2. Once the installer opens, wait a few seconds for it to scan your network and connect to your Samsung TV.
-3. Click the **Settings** (gear icon) within tool and verify:
-	- **Certificate** — Select **Jelly2Sams** option (Recommended).
+1. Download and run the latest **Jellyfin2Samsung** installer for your operating system:
+	- Windows: [Jellyfin2Samsung for Windows x64](https://github.com/Jellyfin2Samsung/Samsung-Jellyfin-Installer/releases/latest)
+	- macOS: [Jellyfin2Samsung for macOS x64](https://github.com/Jellyfin2Samsung/Samsung-Jellyfin-Installer/releases/latest)
+	- Linux: [Jellyfin2Samsung for Linux x64](https://github.com/Jellyfin2Samsung/Samsung-Jellyfin-Installer/releases/latest)
+2. Once the installation is complete, open the executable **Jellyfin2Samsung** tool.
+3. Wait a few seconds for the tool to scan your network and automatically connect to your Samsung TV.
+4. Click the **Settings** (gear icon) and verify the following configurations:
+	- **Certificate** — Select **Jelly2Sams** option.
 	- **Local IP** — Select your active connection (**Ethernet** or **Wi-Fi**).
-	- Close the settings window by clicking the `X` at the top of the window.
-4. In the **Jellyfin2Samsung** window:
-	- In the **Release** field, you can select the **Tizen Community** option and choose the `Moonlight-Tizen.wgt` file or alternatively you can select the **Custom WGT File** option and browse for the manually downloaded `.wgt` file.
-	- Click the **Download & Install** button and wait for the installation process to complete. **Note:** For newer Tizen versions, you will be prompted to sign in with a [Samsung account](https://account.samsung.com) to complete package signing before installation.
-	- After the dialog appears saying _"Moonlight has been successfully installed!"_, you can click the **Close** button to close the dialog, and then you can close the **Jellyfin2Samsung** window.
-5. Now the **Moonlight** app can be found under **Recent Apps** or the **Apps List** on your Samsung TV.
+	- Close the settings window by clicking the `X` in the top corner.
+5. In the **Release** field of the main window, select the **Tizen Community** option and choose `Moonlight-Tizen.wgt`. Alternatively, select the **Custom WGT File** option to manually browse for a downloaded `.wgt` file. This is recommended if you want to use a pre-release development build or ensure you have the latest update, as [Tizen Community Packages](https://github.com/PatrickSt1991/tizen-community-packages) may not always be perfectly synced with the repository’s latest release.
+6. Start the installation process:
+	- Click the **Download & Install** button and wait for the installation process to complete.
+	- **Important Note:** On newer Tizen versions, you will be prompted to sign in with your [Samsung account](https://account.samsung.com) complete the package-signing process.
+	- Once the _"Moonlight has been successfully installed!"_ confirmation appears, close the dialog and exit the **Jellyfin2Samsung** tool.
+6. Now the **Moonlight** app can be found under **Recent Apps** or the **Apps List** on your Samsung TV.
 
 ---
 
 ## Installation using Tizen Studio
 
+The following method is mainly recommended for advanced users with newer Samsung TVs running Tizen OS 7.0 or higher. For most users, using the [Jellyfin2Samsung](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installation-using-jellyfin2samsung) installer tool is a much simpler and faster installation method.
+
 > [!IMPORTANT]
-> The following method is most recommended for users with newer Samsung TVs running Tizen OS 7.0 or higher.
+> Tizen Studio has been deprecated by Samsung in favor of newer tooling such as the [VS Code extension](https://samsungtizenos.com/docs/sdk-tools/web/vscode/vscode-ext/overview). However, it remains functional and can still be used for building and installing Tizen applications. Tizen Studio should now be treated as a legacy tool, although still usable, but no longer actively maintained and potentially subject to removal in the future. If you want to explore or try out the newest VSC-based extension recommended by Samsung for Tizen development, check the [Prerequisites](https://samsungtizenos.com/docs/sdk-tools/web/vscode/vscode-ext/index-web-native) and [Installation](https://samsungtizenos.com/docs/sdk-tools/web/vscode/vscode-ext/Tizen/dotnet) guide from Samsung’s official documentation.
 
 ### Installing the Samsung TV SDK
 
@@ -72,7 +77,11 @@ Samsung TV SDK is a set of tools for developing applications for Samsung TVs usi
 > [!NOTE]
 > If you have already installed the Samsung TV SDK on your system, then you can skip the following steps.
 
-1. Download and run the [Tizen Studio](https://developer.tizen.org/development/tizen-studio/download) installer.
+1. Download and run the latest **Tizen Studio** installer for your operating system:
+	- Windows: [Tizen Studio IDE for Windows x64](https://download.tizen.org/sdk/Installer/tizen-studio_6.1/web-ide_Tizen_Studio_6.1_windows-64.exe)
+	- macOS: [Tizen Studio IDE for macOS x64](https://download.tizen.org/sdk/Installer/tizen-studio_6.1/web-ide_Tizen_Studio_6.1_macos-64.dmg)
+	- Linux: [Tizen Studio IDE for Ubuntu x64](https://download.tizen.org/sdk/Installer/tizen-studio_6.1/web-ide_Tizen_Studio_6.1_ubuntu-64.bin)
+	> For previous versions of Tizen Studio, older builds can be found in the official [archive](https://download.tizen.org/sdk/Installer/).
 2. In the **Installer** window:
 	- Accept the software license statement by clicking the `Accept` button.
 	- Set the SDK and data location (_leave as default_) and click the `Install` button to start installing the required packages and tools in the specified directory.
@@ -95,7 +104,7 @@ If you have already installed **Tizen Studio** and the required extensions, you 
 	- Open **Tizen** and select **Tizen Project** as import source and click the `Next` button.
 3. Under **Select Directory / File** section:
 	- Select the **Archive file** option to import the project from the archive file and click the `Browse` button.
-	- Locate the downloaded `Moonlight.wgt` file and click the `Next` button.
+	- Locate the downloaded `.wgt` file and click the `Next` button.
 4. Under **Select Project** section:
 	- Select the Tizen version `X.X` from the **Version** drop-down menu for the **Moonlight** project.
 	- Finally, select the checkbox for the **Moonlight** project to prepare it for import and click the `Finish` button.
@@ -181,8 +190,7 @@ If you need more details, check the [Launching Applications on the TV](https://d
 
 ## Installation using Docker
 
-> [!IMPORTANT]
-> The following method is only recommended for users with older Samsung TVs running Tizen OS 5.5 to 6.5.
+The following method is mainly recommended for advanced users with older Samsung TVs running Tizen OS 5.5 to 6.5. For most users, using the [Jellyfin2Samsung](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installation-using-jellyfin2samsung) installer tool is a much simpler and faster installation method.
 
 ### Installing the Windows Subsystem for Linux (WSL 2)
 
@@ -220,7 +228,10 @@ Docker Desktop is an easy-to-install application for your Mac, Windows or Linux 
 > [!NOTE]
 > Before proceeding further with installing Docker Desktop, you must already have WSL 2 installed on your system.
 
-1. Download and run the [Docker Desktop](https://docs.docker.com/desktop/install/windows-install/) installer.
+1. Download and run the latest **Docker Desktop** installer for your operating system:
+	- Windows: [Docker Desktop for Windows x86-64](https://docs.docker.com/desktop/setup/install/windows-install/)
+	- macOS: [Docker Desktop for Mac x86-64](https://docs.docker.com/desktop/setup/install/mac-install/)
+	- Linux: [Docker Desktop for Ubuntu x86-64](https://docs.docker.com/desktop/setup/install/linux/ubuntu/)
 2. In the **Installer** window:
 	- Under **Configuration** section, select the `Use WSL 2 instead of Hyper-V` and `Add shortcut to desktop` options.
 	- Click the `OK` button and follow the instructions in the installation wizard to authorize the installer and continue.
@@ -230,7 +241,7 @@ Docker Desktop is an easy-to-install application for your Mac, Windows or Linux 
 	- After that you will be asked to create a Docker account, but since it is optional and not necessary, you can simply click the `Skip` button.
 4. Now the **Docker Desktop** is successfully installed and configured on your system.
 
-If you need more details, check the [Install Docker Desktop on Windows](https://docs.docker.com/desktop/install/windows-install/) guide from Docker’s official documentation.
+If you need more details, check the [Get Docker](https://docs.docker.com/get-started/get-docker/) guide from Docker’s official documentation.
 
 ### Installing Moonlight via Docker
 
@@ -295,10 +306,10 @@ You can now proceed with installing the Moonlight app on your target device. Thi
 
 ## Installation using USB
 
+The following method was mainly recommended for new users with Samsung TVs running Tizen OS 5.5 or higher. It was ideal for those who weren’t tech-savvy and wanted to avoid the complex installation processes of Tizen Studio or Docker. However, it was only a temporary solution due to Samsung certificate restrictions, as the installed application would expire after 30 days. This meant users had to reinstall it using a newly generated USB package from the latest release.
+
 > [!IMPORTANT]
-> The following method is no longer available as the USB Demo packaging tool provided by Samsung has been discontinued and can no longer be accessed, resulting in the inability to create a USB package for future updates. Please check the other installation methods above if you want to continue installing the app on your device.
-> 
-> ~~The following method is the fastest way to install the application. However, it is considered a temporary solution because the installed application expires after 30 days due to Samsung certificate restrictions, which means you will have to reinstall it using a new USB package generated from the latest version.~~
+> USB installation method is no longer available as the USB Demo packaging tool provided by Samsung has been discontinued and can no longer be accessed, resulting in the inability to create a USB package for future updates. Please check the other installation methods above if you want to continue installing the app on your device.
 
 ### Installing Moonlight via USB
 
