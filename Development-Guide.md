@@ -8,8 +8,7 @@
 
 ## Building using Docker
 
-> [!IMPORTANT]
-> The following method is the most recommended for all Samsung TV developers, regardless of which version of Tizen you use.
+The following method is intended for all Tizen developers, regardless of the Samsung TV model or Tizen version.
 
 ### Building Moonlight via Docker
 
@@ -18,7 +17,7 @@ This section guides you through compiling the Moonlight application source code 
 > [!NOTE]
 > Before proceeding further with building the Moonlight app, you must have already installed WSL 2 and Docker Desktop on your system.
 
-1. Enable the **Developer mode** and find the **TV IP Address** on your Samsung TV by following [these steps](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installing-the-moonlight-app-on-tv-using-docker-image) from the installation guide.
+1. Enable the **Developer mode** and find the **TV IP Address** on your Samsung TV by following [these steps](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installing-moonlight-via-docker) from the installation guide.
 2. Now, you need to run **Docker Desktop** and make sure to close any resource intensive applications.
 3. Open **Windows PowerShell** or a similar terminal depending on your OS, then change directory to the location where your repository is located:
 	 ```
@@ -66,14 +65,14 @@ This section guides you through compiling the Moonlight application source code 
 
 ### Extracting installer files from the Docker container
 
-After successfully building the Docker image (as described in the previous section), you may need to access specific files generated during the build process. This section details how to extract the application widget and the USB package directly from the container's filesystem. Follow these steps to prepare these necessary artifacts for installation and deployment on your connected device.
+After successfully building the Docker image (as described in the previous section), you may need to access specific files generated during the build process. This section details how to extract the application widget and the USB package directly from the container’s filesystem. Follow these steps to prepare these necessary artifacts for installation and deployment on your connected device.
 
 > [!NOTE]
 > Before proceeding further with extracting the files, confirm that the built Docker image is present locally.
 
 1. After entering the command to run the Docker container, you need to open **Docker Desktop**.
 2. Navigate to the **Containers** tab in the left sidebar and click on the name of your running container.
-3. Select the **Files** tab, where you can browse the container's filesystem.
+3. Select the **Files** tab, where you can browse the container’s filesystem.
 4. Copy the application widget and USB package from the container by following these steps:
  	- Find the `home` directory and select the `moonlight` folder.
  	- Here you can find `Moonlight.wgt` (app widget) and `MoonlightUSB.zip` (USB package).
