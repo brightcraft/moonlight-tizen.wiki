@@ -38,11 +38,11 @@ To force Game Mode on affected Tizen TVs, download the variant `Moonlight-ForceG
 
 ##### Option 1B: Manual Game Mode Metadata Injection (Intended for Developers)
 
-To manually force Game Mode on the application widget, apply the **Game Mode metadata** as described in [Samsung’s documentation](https://developer.samsung.com/smarttv/develop/guides/cloud_gaming/cg_implement_webapp.html#Prerequisites). Inject this, after importing the Moonlight widget into **Tizen Studio**, open the `config.xml` file, switch to the **Source** tab, and add the following line inside the `<widget>` element (preferably alongside other metadata):
+To manually force Game Mode on the application widget, apply the **Game Mode metadata** as described in [Samsung’s documentation](https://developer.samsung.com/smarttv/develop/guides/cloud_gaming/cg_implement_webapp.html#Prerequisites). Inject the metadata after importing the Moonlight widget into **Tizen Studio**, open the `config.xml` file, switch to the **Source** tab, and add the following line inside the `<widget>` element (preferably alongside other metadata):
 ```xml
 <tizen:metadata key="http://samsung.com/tv/metadata/use.game.mode" value="true"/>
 ```
-> Save the changes and install the application using the [Tizen Studio](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installation-using-tizen-studio) installation method.
+> Save the changes, install the application using the [Tizen Studio](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installation-using-tizen-studio) installation method, and keep **Game Mode disabled** in Moonlight’s settings to use **Low Latency**.
 
 > [!WARNING]
 > Be aware that Game Mode metadata is considered experimental. Its behavior varies significantly depending on TV model and firmware version. While some users report success, others may still experience known issues such as unstable performance, black screens, resolution corruption above 1080p, screen artifacts/flickering/glitches, forced HDR activation, and other unknown issues.
