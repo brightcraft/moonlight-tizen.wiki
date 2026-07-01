@@ -28,7 +28,7 @@ This section guides you through compiling the Moonlight application source code 
 	 ```
 	 docker build -t moonlight-tizen .
 	 ```
-	- This operation may take a while, please be patient.
+	> Note: To build the Docker image without using any cached layers, append the `--no-cache` flag to the build command before the final period (e.g., `docker build -t moonlight-tizen --no-cache .`). Be aware that this operation may take a while, so please be patient!
 5. After that, enter the following command to run and enter the container:
 	 ```
 	 docker run -it --rm moonlight-tizen
