@@ -1,10 +1,6 @@
-# Key Features
+# Features available in the Moonlight app
 
-This page lists the wide range of currently available features in Moonlight Tizen, including game streaming, host management, controller support, and advanced streaming customization. While some features may depend on TV hardware capabilities, Tizen version, host configuration, or connected peripherals.
-
-- [Application Features](https://github.com/brightcraft/moonlight-tizen/wiki/Feature-Overview#application-features)
-- [Host Features](https://github.com/brightcraft/moonlight-tizen/wiki/Feature-Overview#host-features)
-- [Input Features](https://github.com/brightcraft/moonlight-tizen/wiki/Feature-Overview#input-features)
+This page lists the wide range of currently available features in Moonlight Tizen, including game streaming, host management, controller support, and advanced streaming customization. Feature availability and behavior may vary depending on TV hardware capabilities, Tizen version, host configuration, network environment, and connected peripherals.
 
 ---
 
@@ -60,4 +56,4 @@ This page lists the wide range of currently available features in Moonlight Tize
 
 ---
 
-...and many more features and improvements!
+...and many more features, improvements, and optimizations!
