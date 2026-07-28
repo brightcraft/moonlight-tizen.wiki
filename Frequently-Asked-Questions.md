@@ -128,21 +128,3 @@ For more information on additional input shortcuts and navigation while streamin
 Unfortunately, the Samsung Game Bar feature **cannot be accessed** while streaming games on Samsung TVs using Moonlight, as this is a Tizen platform limitation and not controlled by Moonlight or any other apps. On Samsung TVs, the Game Bar typically only appears when a physical game console is **connected via HDMI**, even if Game Mode is enabled. There is currently no workaround to enable the Game Bar during Moonlight streaming.
 
 ---
-
-## Why isn't this repository a fork like the others?
-
-This repository is now **independent**, but in **September 2023** it originally began as a [fork](https://web.archive.org/web/20231101171228/https://github.com/ndriqimlahu/moonlight-chrome-tizen) based on **KyroFrCode’s** repository (see the [About](https://github.com/brightcraft/moonlight-tizen#about) section for details on the full development history). At that time, very few developers were actively contributing, and most eventually stopped. When the [upstream repository](https://github.com/KyroFrCode/moonlight-chrome-tizen) became inactive, I remained the only fork still actively maintaining the project. For personal reasons, the work was later migrated to a **new standalone and private repository**, allowing development to continue independently and without reliance on any other fork.
-
-During that period, another fork — **OneLiberty’s** repository, began development from a local copy of my fork as a **starting point** in **November 2023**, incorporating parts of my work, including:
-- [Features and improvements carried over from my fork](https://github.com/OneLiberty/moonlight-chrome-tizen/commit/7e19783d9cbbf7b90067f25268bc006cbabe356c),
-- [The brand-new app logo designed by me](https://github.com/OneLiberty/moonlight-chrome-tizen/commit/d4841231fc1eb024c224d11da4178f0ab1930286),
-- [Refactored code and general enhancements](https://github.com/OneLiberty/moonlight-chrome-tizen/commit/a31b469d78ef0f1bf940ba291b44075e0bb1f415).
-> These are verifiable facts shown in the commit history and explain why that fork became popular and widely used in a short time. Therefore, my repository is **not a copy of any other fork** — in fact, it’s quite the opposite, as the links above demonstrate.
-
-Unfortunately, acknowledgment for my contributions in that fork was later removed, despite being the original source of many features and improvements:
-- [Later removal of acknowledgement for my contributions in the README file](https://github.com/OneLiberty/moonlight-chrome-tizen/commit/e361479fec30631a61540edfd40d54b49155d2d6#diff-b335630551682c19a781afebcf4d07bf978fb1f8ac04c6bf87428ed5106870f5).
-> This highlights the lack of proper acknowledgment for my contributions and is one of the reasons I decided that this repository would **never be a fork of anyone else**, ensuring full independence and transparency in development.
-
-While some features or ideas from other forks have occasionally been adapted to enhance the application for the benefit of the community, all major contributors to the project are properly credited in the [Acknowledgements](https://github.com/brightcraft/moonlight-tizen#acknowledgements) section. Despite this, the refactored core structure, bug fixes, improvements, features, and long-term evolution of this project are the result of continuous, independent development that began long before other forks appeared.
-
----
