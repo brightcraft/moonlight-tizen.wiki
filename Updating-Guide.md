@@ -1,7 +1,7 @@
 # Methods of updating Moonlight app on Tizen TV
 
 - [Updating using Apps2Samsung](https://github.com/brightcraft/moonlight-tizen/wiki/Updating-Guide#updating-using-apps2samsung)
-	- [Installing the new Moonlight app via Apps2Samsung](https://github.com/brightcraft/moonlight-tizen/wiki/Updating-Guide#installing-the-new-moonlight-app-via-docker)
+	- [Installing the new Moonlight app via Apps2Samsung](https://github.com/brightcraft/moonlight-tizen/wiki/Updating-Guide#installing-the-new-moonlight-app-via-apps2samsung)
 - [Updating using Tizen Studio](https://github.com/brightcraft/moonlight-tizen/wiki/Updating-Guide#updating-using-tizen-studio)
 	- [Deleting the outdated Moonlight app from Tizen Studio](https://github.com/brightcraft/moonlight-tizen/wiki/Updating-Guide#deleting-the-outdated-moonlight-app-from-tizen-studio)
 	- [Extending the Expiration of an existing Certificate Profile](https://github.com/brightcraft/moonlight-tizen/wiki/Updating-Guide#extending-the-expiration-of-an-existing-certificate-profile)
@@ -47,10 +47,10 @@ To avoid conflicts when importing the updated Moonlight project into Tizen Studi
 
 ### Extending the Expiration of an existing Certificate Profile
 
-If you have completed almost all of the previous steps, but the installation of the updated Moonlight app failed due to your certificate profile expiring, then you need to extend and sign the existing certificate profile in order to run the application on your Samsung TV.
+If you ran into an expired certificate while attempting to install the updated Moonlight app, you must extend and sign your existing certificate profile to successfully run the application on your Samsung TV. However, you can skip this section entirely if your installation completed successfully without any expiration errors.
 
 > [!NOTE]
-> Before proceeding further with extending the expiration of your existing certificate profile, you must have already imported the Moonlight app, enabled developer mode, and connected your target TV device.
+> Before proceeding, ensure you have already imported the Moonlight app, enabled developer mode, and successfully connected your target TV device.
 
 1. In the **_Tizen Studio_** menu:
 	- Go to the **Tools** tab and select **Certificate Manager** to open the certificate wizard.
