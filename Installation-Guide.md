@@ -329,15 +329,16 @@ This section guides you through installing the Moonlight app on your Samsung TV 
 > [!NOTE]
 > Before proceeding, ensure your USB drive is formatted as `FAT32` or `exFAT`, as these are the formats supported by Samsung TVs for app installation.
 
-1. Locate the downloaded `MoonlightUSB.zip` file from the latest USB package.
+1. Download the USB package from the release assets:
+    - **`MoonlightUSB.zip`** — The package required for USB installation on **Tizen 5.5 or higher**.
 2. Extract the contents of the ZIP file to the root directory of your USB drive.
-3. Verify the folder structure on the USB drive is as follows:
-    ```
-    root/
-    └── userwidget/
-        └── app.tmg
-        └── widget.license
-    ```
-4. Insert the USB drive into a USB port on your Samsung TV.
-5. Wait for the app to install automatically (this may take a moment).
-6. Once installed, the Moonlight app should appear under **Recent Apps** on your Samsung TV.
+    - Verify the folder structure on the USB drive is as follows:
+      ```
+      root/
+      └── userwidget/
+          └── app.tmg
+          └── widget.license
+      ```
+3. Insert the USB drive into a USB port on your Samsung TV.
+    > Note: Wait for the app to install automatically (this may take a moment).
+4. Once installed, the Moonlight app should appear under **Recent Apps** on your Samsung TV.
