@@ -1,12 +1,27 @@
 # Methods of updating Moonlight app on Tizen TV
 
+- [Updating using Apps2Samsung](https://github.com/brightcraft/moonlight-tizen/wiki/Updating-Guide#updating-using-apps2samsung)
+	- [Installing the new Moonlight app via Apps2Samsung](https://github.com/brightcraft/moonlight-tizen/wiki/Updating-Guide#installing-the-new-moonlight-app-via-docker)
 - [Updating using Tizen Studio](https://github.com/brightcraft/moonlight-tizen/wiki/Updating-Guide#updating-using-tizen-studio)
 	- [Deleting the outdated Moonlight app from Tizen Studio](https://github.com/brightcraft/moonlight-tizen/wiki/Updating-Guide#deleting-the-outdated-moonlight-app-from-tizen-studio)
 	- [Extending the Expiration of an existing Certificate Profile](https://github.com/brightcraft/moonlight-tizen/wiki/Updating-Guide#extending-the-expiration-of-an-existing-certificate-profile)
 	- [Installing the new Moonlight app via Tizen Studio](https://github.com/brightcraft/moonlight-tizen/wiki/Updating-Guide#installing-the-new-moonlight-app-via-tizen-studio)
 - [Updating using Docker](https://github.com/brightcraft/moonlight-tizen/wiki/Updating-Guide#updating-using-docker)
-	- [Deleting the old Docker image from Docker](https://github.com/brightcraft/moonlight-tizen/wiki/Updating-Guide#deleting-the-old-docker-image-from-docker)
-	- [Installing the new Moonlight via Docker](https://github.com/brightcraft/moonlight-tizen/wiki/Updating-Guide#installing-the-new-moonlight-via-docker)
+	- [Deleting the outdated Docker image from Docker](https://github.com/brightcraft/moonlight-tizen/wiki/Updating-Guide#deleting-the-outdated-docker-image-from-docker)
+	- [Installing the new Moonlight app via Docker](https://github.com/brightcraft/moonlight-tizen/wiki/Updating-Guide#installing-the-new-moonlight-app-via-docker)
+
+---
+
+## Updating using Apps2Samsung
+
+The following method is highly recommended for most users and is compatible with all Samsung TVs running Tizen OS 5.5 or higher.
+
+### Installing the new Moonlight app via Apps2Samsung
+
+If you have completed all the previous steps, then you can install the updated Moonlight app on the target device.
+
+- Before proceeding further, you should delete the existing Moonlight app that you already have installed on your Samsung TV to prevent any errors while installing the new updated Moonlight app.
+- Now you need to follow the [Installing Moonlight via Apps2Samsung](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installing-moonlight-via-apps2samsung) guide to successfully install the latest version of Moonlight app on your Samsung TV.
 
 ---
 
@@ -32,8 +47,7 @@ To avoid conflicts when importing the updated Moonlight project into Tizen Studi
 
 ### Extending the Expiration of an existing Certificate Profile
 
-If you have completed almost all the previous steps, but the installation of the updated application failed due to the expiration of your certificate profile, then you need to extend and sign the existing certificate profile in order to run the application on your Samsung TV.
-
+If you have completed almost all of the previous steps, but the installation of the updated Moonlight app failed due to your certificate profile expiring, then you need to extend and sign the existing certificate profile in order to run the application on your Samsung TV.
 
 > [!NOTE]
 > Before proceeding further with extending the expiration of your existing certificate profile, you must have already imported the Moonlight app, enabled developer mode, and connected your target TV device.
@@ -70,6 +84,7 @@ If you need more details, check the [Extending Certificate Expiry](https://devel
 
 If you have completed all the previous steps, then you can install the updated Moonlight app on the target device.
 
+- Before proceeding further, you should delete the existing Moonlight app that you already have installed on your Samsung TV to prevent any errors while installing the new updated Moonlight app.
 - Now you need to follow the [Installing Moonlight via Tizen Studio](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installing-moonlight-via-tizen-studio) guide to successfully install the latest version of Moonlight app on your Samsung TV.
 
 ---
@@ -78,12 +93,9 @@ If you have completed all the previous steps, then you can install the updated M
 
 The following method is mainly recommended for advanced users with older Samsung TVs running Tizen OS 5.5 to 6.5.
 
-### Deleting the old Docker image from Docker
+### Deleting the outdated Docker image from Docker
 
 To avoid conflicts when pulling the updated Docker image to Docker Desktop, then you should follow the below steps carefully.
-
-> [!NOTE]
-> Before proceeding further, you should delete the existing Moonlight app that you have already installed on your Samsung TV to prevent errors while installing the new updated Moonlight app.
 
 1. Run **Docker Desktop** and make sure to close any resource intensive applications.
 2. Then, open **Windows PowerShell** or a similar terminal depending on your OS.
@@ -93,8 +105,9 @@ To avoid conflicts when pulling the updated Docker image to Docker Desktop, then
 	 ```
 4. After that, you can enter the `exit` command to close the **Windows PowerShell** window.
 
-### Installing the new Moonlight via Docker
+### Installing the new Moonlight app via Docker
 
 If you have completed all the previous steps, then you can install the updated Moonlight app on the target device.
 
+- Before proceeding further, you should delete the existing Moonlight app that you already have installed on your Samsung TV to prevent any errors while installing the new updated Moonlight app.
 - Now you need to follow the [Installing Moonlight via Docker](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installing-moonlight-via-docker) guide to successfully install the latest version of Moonlight app on your Samsung TV.
