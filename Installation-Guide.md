@@ -30,11 +30,12 @@ Before using the installer, you must enable **Developer Mode** on your Samsung T
 > If you have already enabled **Developer Mode** on your TV, then you can skip the following steps.
 
 1. Before attempting to enable **Developer Mode**, ensure your Samsung TV and Host PC are connected to the exact same local network.
-2. Navigate to the **Apps** panel, select the **App Settings** panel and press `1 2 3 4 5` on your remote to trigger the developer menu.
-   > Note: If your remote lacks a physical number pad, use the `123` button to bring up the virtual on-screen keypad.
-3. Switch **Developer mode** to `On`, enter your computer’s local IP address in the `Host PC IP` field, and click **OK** button.
+2. Navigate to the **Apps** panel, select the **App Settings** panel and press `1 2 3 4 5` on your remote control to trigger the developer menu.
+   > Note: If your remote control lacks a physical number pad, use the `123` button to bring up the virtual on-screen keypad.
+3. Switch **Developer mode** to `ON`, enter your computer’s local IP address in the `Host PC IP` field, and click **OK** button.
    > Note: If your TV’s language is set to a `Right-to-Left (RTL)` language (e.g., Arabic or Hebrew), you must enter the IP address in reverse order.
-4. Fully restart your TV by holding the power button on your remote until you see the **Smart TV powered by Tizen** boot screen.
+4. Now you need to completely restart the TV by pressing and holding the power button for at least 5 seconds on the remote control.
+   > Note: If you can see the `Smart TV Powered by Tizen` boot screen, it means you have successfully restarted the TV and Developer Mode has taken effect.
 5. Navigate back to the **Apps** panel and depending on your TV model, a `DEVELOP MODE` tag will now be visible at the top of the screen.
 
 If you need more details, check the [TV Device](https://developer.samsung.com/smarttv/develop/getting-started/using-sdk/tv-device.html) guide from Samsung’s official documentation.
@@ -50,15 +51,17 @@ Apps2Samsung is a lightweight GUI-based tool that acts as a one-click installer 
 	- Windows: [Apps2Samsung for Windows x64](https://github.com/Apps2Samsung/Apps2Samsung/releases/latest)
 	- macOS: [Apps2Samsung for macOS x64](https://github.com/Apps2Samsung/Apps2Samsung/releases/latest)
 	- Linux: [Apps2Samsung for Linux x64](https://github.com/Apps2Samsung/Apps2Samsung/releases/latest)
+	- Android: [Apps2Samsung for Android](https://github.com/Apps2Samsung/Apps2Samsung/releases/latest)
 2. Once the installation is complete, open the executable **Apps2Samsung** tool.
 3. Wait a few seconds for the tool to scan your network and automatically connect to your Samsung TV.
 4. Click the **Settings** (gear icon) and verify the following configurations:
 	- **Certificate** — Select the default certificate (**Jelly2Sams**).
 	- **Local IP** — Select your active connection (**Ethernet**/**Wi-Fi**).
 	- Close the settings window by clicking the `X` in the top corner.
-5. In the **Release** field of the main window, you have two choices:
-	- **Standard Installation:** Select the **Moonlight-Tizen** option. This pulls the release from the [Tizen Community Packages](https://github.com/Apps2Samsung/tizen-community-packages) repository, which automatically syncs and mirrors the latest releases from our main repository.
-	- **Manual Installation:** Select the **Custom WGT File** option to browse for a downloaded `Moonlight.wgt` file. This is required if you want to install a pre-release build or ensure you have the latest update immediately, as the external **Tizen Community Packages** repository may not always be instantly synchronized with our latest releases.
+5. In the **Release** field of the main window, select the appropriate installation option:
+	- **Moonlight-Tizen** — The standard package recommended for most users running **Tizen 5.5 or higher** (corresponds to `Moonlight.wgt` in the release assets).
+	- **Moonlight-ForceGM-Tizen** — An experimental variant intended only for **Tizen 9.0** users. It includes the required Game Mode metadata to force Game Mode, although the results may vary depending on TV model and firmware version. See the [documentation](https://github.com/brightcraft/moonlight-tizen/wiki/Known-Issues-&-Limitations#streaming-issues-when-game-mode-is-enabled-tizen-90) for more details about using this variant and its limitations (corresponds to `Moonlight-ForceGM.wgt` in the release assets).
+	- **Custom WGT File** — Allows you to manually install a downloaded `.wgt` file. Use this option for pre-release builds or when you want to install the latest release before it becomes available through the [Tizen Community Packages](https://github.com/Apps2Samsung/tizen-community-packages) repository.
 6. Start the installation process:
 	- Click the **Download & Install** button and wait for the installation process to complete.
 	- **Important Note:** In newer Tizen versions (Tizen 7+), you will be prompted to sign in with your [Samsung account](https://account.samsung.com) to complete the package signing process.
@@ -100,19 +103,22 @@ If you need more details, check the [Installing TV SDK](https://developer.samsun
 
 ### Importing the Moonlight app into Tizen Studio
 
-If you have already installed **Tizen Studio** and the required extensions, you can continue to import the existing Tizen project into **Tizen Studio** by selecting the root directory or uploading an archive file.
+If you have already installed **Tizen Studio** and the required extensions, you can continue by importing the existing Moonlight project from a `.wgt` archive file.
 
-1. In the **Tizen Studio** menu:
+1. Download the appropriate package from the release assets:
+	- **`Moonlight.wgt`** — The standard package recommended for most users running **Tizen 5.5 or higher**.
+	- **`Moonlight-ForceGM.wgt`** — An experimental variant intended only for **Tizen 9.0** users. It includes the required Game Mode metadata to force Game Mode, although the results may vary depending on TV model and firmware version. See the [documentation](https://github.com/brightcraft/moonlight-tizen/wiki/Known-Issues-&-Limitations#streaming-issues-when-game-mode-is-enabled-tizen-90) for more details about using this variant and its limitations.
+2. In the **Tizen Studio** menu:
 	- Go to the **File** tab and select **Import** to open the import wizard.
-2. In the **Import** window:
+3. In the **Import** window:
 	- Open **Tizen** and select **Tizen Project** as import source and click the `Next` button.
-3. Under **Select Directory / File** section:
+4. Under **Select Directory / File** section:
 	- Select the **Archive file** option to import the project from the archive file and click the `Browse` button.
-	- Locate the downloaded `.wgt` file and click the `Next` button.
-4. Under **Select Project** section:
+	- Locate the selected **Moonlight** `.wgt` file and click the `Next` button.
+5. Under **Select Project** section:
 	- Select the Tizen version `X.X` from the **Version** drop-down menu for the **Moonlight** project.
 	- Finally, select the checkbox for the **Moonlight** project to prepare it for import and click the `Finish` button.
-5. Now the selected **Moonlight** project has been imported into your workspace.
+6. Now the selected **Moonlight** project has been imported into your workspace.
 
 If you need more details, check the [Importing Web Applications](https://developer.samsung.com/smarttv/develop/getting-started/creating-tv-applications/importing-tv-applications.html) guide from Samsung’s official documentation.
 
@@ -122,11 +128,12 @@ After importing the **Moonlight** project, you need to enable **Developer Mode**
 
 1. Enable the **Developer Mode** on your Samsung TV:
 	- Ensure your Samsung TV and Host PC are connected to the exact same local network.
-	- Navigate to the **Apps** panel, select the **App Settings** panel and press `1 2 3 4 5` on your remote to trigger the developer menu.
-	  > Note: If your remote lacks a physical number pad, use the `123` button to bring up the virtual on-screen keypad.
-	- Switch **Developer mode** to `On`, enter your computer’s local IP address in the `Host PC IP` field, and click **OK** button.
+	- Navigate to the **Apps** panel, select the **App Settings** panel and press `1 2 3 4 5` on your remote control to trigger the developer menu.
+	  > Note: If your remote control lacks a physical number pad, use the `123` button to bring up the virtual on-screen keypad.
+	- Switch **Developer mode** to `ON`, enter your computer’s local IP address in the `Host PC IP` field, and click **OK** button.
 	  > Note: If your TV’s language is set to a `Right-to-Left (RTL)` language (e.g., Arabic or Hebrew), you must enter the IP address in reverse order.
-	- Fully restart your TV by holding the power button on your remote until you see the **Smart TV powered by Tizen** boot screen.
+	- Now you need to completely restart the TV by pressing and holding the power button for at least 5 seconds on the remote control.
+	  > Note: If you can see the `Smart TV Powered by Tizen` boot screen, it means you have successfully restarted the TV and Developer Mode has taken effect.
 	- Navigate back to the **Apps** panel and depending on your TV model, a `DEVELOP MODE` tag will now be visible at the top of the screen.
 2. Find the **TV IP Address** on your Samsung TV:
 	- Go to the **Settings** panel, then go to the **General** section.
@@ -258,11 +265,12 @@ You can now proceed with installing the Moonlight app on your target device. Thi
 
 1. Enable the **Developer Mode** on your Samsung TV:
 	- Ensure your Samsung TV and Host PC are connected to the exact same local network.
-	- Navigate to the **Apps** panel, select the **App Settings** panel and press `1 2 3 4 5` on your remote to trigger the developer menu.
-	  > Note: If your remote lacks a physical number pad, use the `123` button to bring up the virtual on-screen keypad.
-	- Switch **Developer mode** to `On`, enter your computer’s local IP address in the `Host PC IP` field, and click **OK** button.
+	- Navigate to the **Apps** panel, select the **App Settings** panel and press `1 2 3 4 5` on your remote control to trigger the developer menu.
+	  > Note: If your remote control lacks a physical number pad, use the `123` button to bring up the virtual on-screen keypad.
+	- Switch **Developer mode** to `ON`, enter your computer’s local IP address in the `Host PC IP` field, and click **OK** button.
 	  > Note: If your TV’s language is set to a `Right-to-Left (RTL)` language (e.g., Arabic or Hebrew), you must enter the IP address in reverse order.
-	- Fully restart your TV by holding the power button on your remote until you see the **Smart TV powered by Tizen** boot screen.
+	- Now you need to completely restart the TV by pressing and holding the power button for at least 5 seconds on the remote control.
+	  > Note: If you can see the `Smart TV Powered by Tizen` boot screen, it means you have successfully restarted the TV and Developer Mode has taken effect.
 	- Navigate back to the **Apps** panel and depending on your TV model, a `DEVELOP MODE` tag will now be visible at the top of the screen.
 2. Find the **TV IP Address** on your Samsung TV:
 	- Go to the **Settings** panel, then go to the **General** section.
