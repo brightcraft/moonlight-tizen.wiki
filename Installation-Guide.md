@@ -59,8 +59,8 @@ Apps2Samsung is a lightweight GUI-based tool that acts as a one-click installer 
 	- **Local IP** — Select your active connection (**Ethernet**/**Wi-Fi**).
 	- Close the settings window by clicking the `X` in the top corner.
 5. In the **Release** field of the main window, select the appropriate installation option:
-	- **Moonlight-Tizen** — The standard package recommended for most users running **Tizen 5.5 or higher** (corresponds to `Moonlight.wgt` in the release assets).
-	- **Moonlight-ForceGM-Tizen** — An experimental variant intended only for **Tizen 9.0** users. It includes the required Game Mode metadata to force Game Mode, although the results may vary depending on TV model and firmware version. See the [documentation](https://github.com/brightcraft/moonlight-tizen/wiki/Known-Issues-&-Limitations#streaming-issues-when-game-mode-is-enabled-tizen-90) for more details about using this variant and its limitations (corresponds to `Moonlight-ForceGM.wgt` in the release assets).
+	- **Moonlight-Tizen** — The standard package recommended for most users running **Tizen 5.5 or higher** (equivalent to `Moonlight.wgt` from the release assets).
+	- **Moonlight-ForceGM-Tizen** — An experimental variant intended only for **Tizen 9.0** users. It includes the required Game Mode metadata to force Game Mode, although the results may vary depending on TV model and firmware version. See the [documentation](https://github.com/brightcraft/moonlight-tizen/wiki/Known-Issues-&-Limitations#streaming-issues-when-game-mode-is-enabled-tizen-90) for more details about using this variant and its limitations (equivalent to `Moonlight-ForceGM.wgt` from the release assets).
 	- **Custom WGT File** — Allows you to manually install a downloaded `.wgt` file. Use this option for pre-release builds or when you want to install the latest release before it becomes available through the [Tizen Community Packages](https://github.com/Apps2Samsung/tizen-community-packages) repository.
 6. Start the installation process:
 	- Click the **Download & Install** button and wait for the installation process to complete.
