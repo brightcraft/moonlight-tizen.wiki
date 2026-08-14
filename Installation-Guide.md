@@ -60,7 +60,7 @@ Apps2Samsung is a lightweight GUI-based tool that acts as a one-click installer 
 	- Close the settings window by clicking the `X` in the top corner.
 5. In the **Release** field of the main window, select the appropriate installation option:
 	- **Moonlight-Tizen** — The standard package recommended for most users running **Tizen 5.5 or higher** (equivalent to `Moonlight.wgt` from the release assets).
-	- **Moonlight-ForceGM-Tizen** — An experimental variant intended only for **Tizen 9.0** users. It includes the required Game Mode metadata to force Game Mode, although the results may vary depending on TV model and firmware version. See the [documentation](https://github.com/brightcraft/moonlight-tizen/wiki/Known-Issues-&-Limitations#streaming-issues-when-game-mode-is-enabled-tizen-90) for more details about using this variant and its limitations (equivalent to `Moonlight-ForceGM.wgt` from the release assets).
+	- **Moonlight-ForceGM-Tizen** — An experimental variant intended only for users running **Tizen 9.0 or higher**. It includes the required Game Mode metadata to force Game Mode, although the results may vary depending on TV model and firmware version. See the [documentation](https://github.com/brightcraft/moonlight-tizen/wiki/Known-Issues-&-Limitations#streaming-issues-related-to-game-mode-tizen-90) for more details about using this variant and its limitations (equivalent to `Moonlight-ForceGM.wgt` from the release assets).
 	- **Custom WGT File** — Allows you to manually install a downloaded `.wgt` file. Use this option for pre-release builds or when you want to install the latest release before it becomes available through the [Tizen Community Packages](https://github.com/Apps2Samsung/tizen-community-packages) repository.
 6. Start the installation process:
 	- Click the **Download & Install** button and wait for the installation process to complete.
@@ -107,7 +107,7 @@ If you have already installed **Tizen Studio** and the required extensions, you 
 
 1. Download the appropriate package from the release assets:
 	- **`Moonlight.wgt`** — The standard package recommended for most users running **Tizen 5.5 or higher**.
-	- **`Moonlight-ForceGM.wgt`** — An experimental variant intended only for **Tizen 9.0** users. It includes the required Game Mode metadata to force Game Mode, although the results may vary depending on TV model and firmware version. See the [documentation](https://github.com/brightcraft/moonlight-tizen/wiki/Known-Issues-&-Limitations#streaming-issues-when-game-mode-is-enabled-tizen-90) for more details about using this variant and its limitations.
+	- **`Moonlight-ForceGM.wgt`** — An experimental variant intended only for users running **Tizen 9.0 or higher**. It includes the required Game Mode metadata to force Game Mode, although the results may vary depending on TV model and firmware version. See the [documentation](https://github.com/brightcraft/moonlight-tizen/wiki/Known-Issues-&-Limitations#streaming-issues-related-to-game-mode-tizen-90) for more details about using this variant and its limitations.
 2. In the **Tizen Studio** menu:
 	- Go to the **File** tab and select **Import** to open the import wizard.
 3. In the **Import** window:
