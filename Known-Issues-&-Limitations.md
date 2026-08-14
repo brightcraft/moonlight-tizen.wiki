@@ -18,9 +18,9 @@ Based on user reports, the only reliable workaround is to **switch to an externa
 
 ---
 
-## Streaming Issues When Game Mode Is Enabled (Tizen 9.0)
+## Streaming Issues Related to Game Mode (Tizen 9.0+)
 
-With Tizen 9.0, Samsung introduced platform-level changes to the **Game Mode pipeline** that can negatively affect **WASM-based internal applications**, such as Moonlight. As a result, the TV fails to properly activate Game Mode during streaming, even when **Game Mode (Ultra Low Latency)** is enabled in Moonlight’s settings. These changes can lead to various streaming issues, including video freezing on the first rendered frame, black screens, corrupted output at higher resolutions, instability at higher frame rates or bitrates, codec initialization failures, choppy or crackling audio, and other unpredictable behavior.
+Starting with Tizen 9.0, Samsung introduced platform-level changes to the **Game Mode pipeline** that can negatively affect **WASM-based internal applications**, such as Moonlight. As a result, the TV fails to properly activate Game Mode during streaming, even when **Game Mode (Ultra Low Latency)** is enabled in Moonlight’s settings. These changes can lead to various streaming issues, including video freezing on the first rendered frame, black screens, corrupted output at higher resolutions, instability at higher frame rates or bitrates, codec initialization failures, choppy or crackling audio, and other unpredictable behavior.
 
 **Important Note:** These issues are **not caused by Moonlight**, but are the result of **breaking changes** introduced by the Samsung Tizen platform.
 
@@ -30,19 +30,7 @@ Due to inconsistent behavior of Game Mode across TV models and firmware versions
 
 #### Option 1: Game Mode Metadata + Low Latency Mode (Experimental Combination)
 
-The following option attempts to enable Game Mode at the application-level using Game Mode metadata, which can provide the lowest possible latency when it works correctly. It can be applied either by using the prebuilt ForceGM variant (Option 1A) or by manually injecting the metadata (Option 1B), with both approaches relying on the same underlying mechanism and sharing the same limitations.
-
-##### Option 1A: Use Prebuilt Force Game Mode Variant (Available in Release Assets)
-
-To force Game Mode on affected Tizen TVs, download the variant `Moonlight-ForceGM.wgt` from the latest release and install it using the [Apps2Samsung](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installation-using-apps2samsung) installation method. This build package already includes the required Game Mode metadata, allowing the Tizen platform to attempt enabling Game Mode and prioritize low-latency optimization for Moonlight. Once installed, keep **Game Mode disabled** in Moonlight’s settings to utilize **Low Latency**. This combination allows Game Mode to activate properly (depending on the TV model) and avoids streaming issues that occur when using **Ultra Low Latency**.
-
-##### Option 1B: Manual Game Mode Metadata Injection (Intended for Developers)
-
-To manually force Game Mode on the application widget, apply the **Game Mode metadata** as described in [Samsung’s documentation](https://developer.samsung.com/smarttv/develop/guides/cloud_gaming/cg_implement_webapp.html#Prerequisites). Inject the metadata after importing the Moonlight widget into **Tizen Studio**, open the `config.xml` file, switch to the **Source** tab, and add the following line inside the `<widget>` element (preferably alongside other metadata):
-```xml
-<tizen:metadata key="http://samsung.com/tv/metadata/use.game.mode" value="true"/>
-```
-> Save the changes, install the application using the [Tizen Studio](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installation-using-tizen-studio) installation method, and keep **Game Mode disabled** in Moonlight’s settings to use **Low Latency**.
+To force Game Mode on affected Tizen TVs, install the `Moonlight-ForceGM.wgt` variant from the latest release. This build package already includes the required Game Mode metadata, allowing the Tizen platform to attempt enabling Game Mode and prioritize low-latency optimization for Moonlight. Once installed, keep **Game Mode disabled** in Moonlight’s settings to utilize **Low Latency**. This combination allows Game Mode to activate properly (depending on the TV model) and avoids streaming issues that occur when using **Ultra Low Latency**.
 
 > [!WARNING]
 > Be aware that Game Mode metadata is considered experimental. Its behavior varies significantly depending on TV model and firmware version. While some users report success, others may still experience known issues such as unstable performance, black screens, resolution corruption above 1080p, screen artifacts/flickering/glitches, forced HDR activation, and other unknown issues.
