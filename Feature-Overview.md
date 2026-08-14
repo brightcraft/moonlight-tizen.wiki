@@ -1,6 +1,6 @@
 # Features available in the Moonlight app
 
-This page lists the wide range of currently available features in Moonlight Tizen, including game streaming, host management, controller support, and advanced streaming customization. Feature availability and behavior may vary depending on TV hardware capabilities, Tizen version, host configuration, network environment, and connected peripherals.
+This page provides an overview of the features currently available in Moonlight Tizen. Availability and behavior may vary depending on TV hardware capabilities, Tizen version, host configuration, network environment, and connected peripherals.
 
 ---
 
@@ -10,6 +10,7 @@ This page lists the wide range of currently available features in Moonlight Tize
 - Modern UI and UX with a clean interface and smooth navigation.
 - Dedicated settings page organized into categories and options.
 - Multi-language interface with automatic language detection.
+- Smart Hub Preview support for displaying and launching games.
 
 ---
 
