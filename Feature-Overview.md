@@ -45,6 +45,7 @@ This page provides an overview of the features currently available in Moonlight 
 - H.264, HEVC, and AV1 codec support (requires a supported host GPU).
 - Choose between limited or full color range for more details in dark and bright areas.
 - Switch between Ultra Low Latency (Game Mode) and Low Latency (Video Enhancements).
+- Choose between EMSS and Web Audio audio backends for audio playback.
 - Display connection warnings and real-time stream information through overlays.
 
 ---
