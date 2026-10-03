@@ -8,6 +8,8 @@
 
 ## [Known Issues & Limitations](https://github.com/brightcraft/moonlight-tizen/wiki/Known-Issues-&-Limitations)
 
+## [Troubleshooting Guide](https://github.com/brightcraft/moonlight-tizen/wiki/Troubleshooting-Guide)
+
 ## [General Knowledge Base](https://github.com/moonlight-stream/moonlight-docs/wiki)
 
 ## [Development Guide](https://github.com/brightcraft/moonlight-tizen/wiki/Development-Guide)
