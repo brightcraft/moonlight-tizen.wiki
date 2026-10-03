@@ -1,6 +1,37 @@
-## H.264 Codec Limitations on Samsung Tizen TVs
+## Common Streaming Issues over Wired Ethernet Connection
 
-H.264 (AVC) on Samsung Tizen TVs is **generally limited to 1080p** because it is a **legacy and less-efficient codec** compared to H.265 (HEVC) or AV1. While the H.264 standard technically supports 4K at Level 5.1 and above, most Samsung TV hardware decoders are capped at **H.264 Level 4.1 or 4.2** to maximize efficiency. This limitation exists due to the high bitrate requirements of H.264 at higher resolutions such as 4K, which can exceed the **TV’s internal memory bandwidth** and cause **playback instability**.
+When streaming over wired Ethernet, video data sent by your host PC is not always transmitted at a perfectly constant rate. Larger video frames, particularly keyframes, can temporarily generate significantly more network traffic. While the host PC may be connected through a Gigabit or faster Ethernet connection, many Tizen TVs have a built-in **Ethernet port limited to 100 Mbps**. This difference in link speeds can cause temporary traffic bursts that exceed the capacity of the TV’s Ethernet connection, potentially resulting in packet loss. When this happens, Moonlight may experience an unstable connection, black screen, freezing, or frequent frame drops. These kinds of issues can be particularly noticeable at higher resolutions or bitrates, where larger amounts of video data need to be transmitted.
+
+If the same stream works normally over 5 GHz Wi-Fi on the same TV, the issue is likely related to the wired network connection **rather than Moonlight itself**. A Wi-Fi connection can provide higher throughput than the TV’s 100 Mbps Ethernet interface, depending on the TV and network conditions, allowing the stream to remain stable even when the wired connection does not.
+
+### Available Solutions
+
+#### Option 1: Force the Host PC Network Card to 100 Mbps (Easiest Solution)
+
+On Windows, open the Ethernet adapter’s properties and navigate to **Configure → Advanced → Speed & Duplex**. Change **Auto Negotiation** to **100 Mbps Full Duplex**, click **OK**, and restart your stream.
+
+Setting the host PC’s Ethernet adapter to **100 Mbps Full Duplex** can help eliminate the speed mismatch between the PC and the TV. When using this solution, keep the Moonlight bitrate below approximately **80 Mbps** to leave sufficient bandwidth for network overhead.
+
+#### Option 2: Enable Flow Control on a Managed Switch (Long-Term Workaround)
+
+If you have a **managed switch** that supports Ethernet flow control, enabling **Flow Control** on the port connected to your TV may help the switch better handle traffic bursts between the faster host connection and the TV’s 100 Mbps connection.
+
+1. Log into your switch’s administration interface.
+2. Find **Flow Control**, which may be located under *Port Settings*, *QoS*, or a similar section.
+3. Enable **Flow Control** on the port connected to the TV.
+4. Save the configuration and restart your stream.
+
+After enabling **Flow Control**, you can return the host PC’s Ethernet adapter to **Auto Negotiation** and test streaming again at your desired bitrate.
+
+#### Option 3: Use 5 GHz Wi-Fi Connection (Alternative Solution)
+
+Using a reliable **5 GHz Wi-Fi connection** can avoid the limitations of the TV’s 100 Mbps Ethernet interface and may provide a more stable streaming experience, particularly when using higher resolutions or bitrates.
+
+---
+
+## H.264 Codec Limitations on Tizen TVs
+
+H.264 (AVC) on Tizen TVs is **generally limited to 1080p**, because it is a **legacy and less-efficient codec** compared to H.265 (HEVC) or AV1. While the H.264 standard technically supports 4K at Level 5.1 and above, most Samsung TV hardware decoders are capped at **H.264 Level 4.1 or 4.2** to maximize efficiency. This limitation exists due to the high bitrate requirements of H.264 at higher resolutions such as 4K, which can exceed the **TV’s internal memory bandwidth** and cause **playback instability**.
 
 ### Alternative Solutions
 
