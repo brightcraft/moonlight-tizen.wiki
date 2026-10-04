@@ -72,5 +72,3 @@ If the Game Mode metadata causes instability, install the standard `Moonlight.wg
 
 > [!TIP]
 > To further reduce latency in this mode, it’s highly recommended to open your TV’s **Picture Settings** menu and disable any post-processing features such as **Picture Clarity**, **Contrast Enhancer**, and other similar video enhancements.
-
----
