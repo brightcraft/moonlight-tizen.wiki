@@ -1,8 +1,6 @@
-# Features available in Moonlight Tizen
+# Features Available in Moonlight Tizen
 
 This page provides an overview of the features currently available in Moonlight Tizen. Availability and behavior may vary depending on TV hardware capabilities, Tizen version, host configuration, network environment, and connected peripherals.
-
----
 
 ## Key Features
 
