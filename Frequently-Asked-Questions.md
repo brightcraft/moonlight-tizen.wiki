@@ -1,130 +1,270 @@
 ## How do I add Moonlight to the home screen for quick access?
 
-After installing Moonlight, highlight the app icon, then press and hold the **Enter/Select/OK** button on your remote control.
+After installing Moonlight, highlight the app icon, then press and hold the **Enter/Select/OK** button on your remote control:
+
 - Select `Add to Home` from the menu and use the cursor to move the app to your preferred position in the home screen launcher row.
 
 ---
 
-## How can I view system information in Moonlight?
+## How can I view system information in Moonlight Tizen?
 
-Inside the Moonlight app, open `Settings` → `About` → `System information` using your remote.
-- This field shows details about your TV model, Moonlight version, and other necessary system information.
+Inside the Moonlight app, open `Settings` → `About` → `System information` using your remote control:
+
+- This section shows details about your TV model, Moonlight version, and other system information that may be useful when troubleshooting or reporting an issue.
 
 ---
 
 ## How can I find my TV’s specifications and video capabilities?
 
 To check your TV’s supported **resolution**, **frame rate**, **bitrate**, **codecs**, and other video capabilities, refer to Samsung’s official documentation:
-- [TV Model Groups](https://developer.samsung.com/smarttv/develop/specifications/tv-model-groups.html): helps you identify your TV’s model year and series;
-- [Video Specifications](https://developer.samsung.com/smarttv/develop/specifications/media-specifications/2020-tv-video-specifications.html): shows supported media formats and limitations;
+- [TV Model Groups](https://developer.samsung.com/smarttv/develop/specifications/tv-model-groups.html): helps you identify your TV’s model year and series.
+- [Video Specifications](https://developer.samsung.com/smarttv/develop/specifications/media-specifications/2020-tv-video-specifications.html): shows supported media formats and limitations.
 
-Once you know your TV’s capabilities, this will help you choose the right video settings in the Moonlight app.
-
----
-
-## What streaming performance can I expect on the Tizen client?
-
-Streaming performance depends on your **host PC hardware**, **TV model capabilities**, and **network configuration**. For best results, start with lower settings and gradually increase them until you reach the performance level that works best for your setup.
-
-General compatibility:
-- Most Samsung TVs can reliably stream up to **4K 60 FPS HDR** with **Stereo audio**, which represents the highest widely compatible configuration across supported models.
-
-Advanced capabilities:
-- Some higher-end TV models may allow you to **experiment** with higher settings such as **4K 120 FPS HDR** with **7.1 surround sound**, but these configurations are **not officially supported** on all TVs and may vary depending on hardware and software limitations.
-
-Performance considerations:
-- Video resolutions higher than what your PC can efficiently encode may increase host processing latency or result in a blank or distorted screen.
-- Video frame rates beyond your TV’s capabilities may cause lag, stuttering, freezing, or a blank screen on unsupported TV panels.
-- Video bitrates that exceed what your TV or network can handle may interrupt video or audio playback and increase network latency.
-- Audio configurations beyond Stereo may not work and can result in distorted, crackling, or nearly silent audio output.
-- Video codecs that your PC cannot encode efficiently may cause a black screen or severe stuttering; using a compatible codec is required.
+Knowing your TV’s capabilities can help you choose appropriate video settings in Moonlight.
 
 ---
 
-## Which video codecs are supported in Moonlight?
+## What is the difference between standard Moonlight and the ForceGM variant?
+
+There are two Moonlight Tizen variants available:
+
+- `Moonlight.wgt` is the standard build and is recommended for most users.
+- `Moonlight-ForceGM.wgt` is a specialized variant that includes additional **Game Mode metadata** to force-enable Game Mode at the application level.
+
+The **ForceGM** variant is primarily intended for **Tizen 9.0 and newer**, where changes introduced by Samsung prevent the standard Game Mode behavior from working correctly. When using the **ForceGM** variant, **Game Mode** is already force-enabled through the application’s metadata. The **Game Mode** setting inside Moonlight’s settings should therefore remain **disabled**, as the setting controls the latency mode used by the decoder and does not affect the **Game Mode metadata** state itself.
+
+---
+
+## What streaming performance can I expect on Moonlight Tizen?
+
+Streaming performance depends on your **host PC hardware**, **TV model capabilities**, and **network configuration**. The maximum stable configuration can vary significantly between TV models and host systems.
+
+Most Samsung TVs can reliably stream up to **4K 60 FPS HDR with Stereo audio**, which represents a broadly compatible configuration across supported models. Some higher-end TV models may allow you to **experiment** with higher settings, such as **4K 120 FPS HDR with 7.1 Surround Sound**, but these configurations are not officially supported across all TV models.
+
+For this reason, start with settings that are known to be supported by your TV and gradually increase the **resolution**, **frame rate**, **bitrate**, and other settings until you find a configuration that works reliably with your setup.
+
+---
+
+## Why does streaming performance vary between Samsung TVs?
+
+Samsung TVs can differ in their **Tizen version**, hardware capabilities, supported video decoding formats, display capabilities, and network interfaces.
+
+As a result, a streaming configuration that works correctly on one Samsung TV may not work reliably on another model. Always check the specifications and capabilities of your specific TV when choosing higher resolutions, frame rates, bitrates, codecs, or audio configurations.
+
+---
+
+## What video codecs are supported on Moonlight Tizen?
 
 Moonlight supports the following video codecs:
+
 - **H.264**,
-- **HEVC** (H.265 – Main, Main10),
-- **AV1** (Main, Main10) – requires **Sunshine** and a supported host GPU.
+- **HEVC** (H.265, Main and Main10),
+- **AV1** (Main and Main10), which requires **Sunshine** and a supported host GPU.
 
-HDR streaming requirements:
-- Your device must be **HDR10-capable** – alternatively, you can install the [Virtual Display Driver](https://github.com/VirtualDrivers/Virtual-Display-Driver) that supports HDR.
+The actual codecs and profiles available to you depend on your TV’s decoding capabilities and the encoding capabilities of the host PC.
+
+---
+
+## What are the requirements for HDR streaming?
+
+HDR streaming requires support from the entire streaming setup, including the host PC, game, video encoder, and TV.
+
+The following requirements apply:
+
+- Your device must be **HDR10-capable**.
+   - Alternatively, you can use a **Virtual Display Driver** if your host PC does not have an HDR-capable display connected.
 - Your GPU must be capable of encoding **HEVC Main10** or **AV1 Main10**.
-- The game must support and have **HDR10-enabled**.
-- For games using **DXGI/OS HDR**, an **HDR-capable display** must be connected to your host PC.
+- The game must support **HDR10** and have HDR enabled.
+- For games using **DXGI/OS HDR**, an **HDR-capable display** must be connected to the host PC.
 
 ---
 
-## Which input devices are supported in Moonlight?
+## Why does streaming at 120 FPS not appear smoother in Moonlight Tizen?
 
-Moonlight supports **Bluetooth or USB-wired** keyboard, mouse, and gamepad input. However, there are some things you should know:
-- Using a keyboard while streaming may sometimes interfere with Tizen OS or cause unexpected behaviors. Keyboard and mouse input are mostly suitable for **basic operations** and **casual games**.
-- A gamepad is **highly recommended**, especially for **single-player and multiplayer games**, as it provides better compatibility and a more consistent couch gaming experience.
+Tizen has a platform limitation that can **cap application rendering at around 60 FPS**, even when the TV panel itself supports **120 Hz**. This affects Tizen applications, such as cloud gaming services and web apps including Moonlight, due to limitations in how applications handle video decoding and rendering.
+
+For this reason, streaming above **60 FPS is considered experimental** in Moonlight Tizen and may not provide a noticeable improvement in smoothness compared to 60 FPS.
+
+If you want to experiment with higher frame rates, you can try:
+
+- Disabling **Game Mode** in Moonlight’s settings, although this may introduce slightly higher input latency.
+- Enabling **Picture Clarity** (motion interpolation) in the TV settings, which may improve the perceived smoothness of 120 FPS streaming.
+
+For the most reliable streaming experience, **60 FPS is recommended**.
 
 ---
 
-## What gamepad controllers are supported on Samsung TV?
+## Why is Game Mode grayed out on Tizen 5.5?
 
-Samsung TVs support most modern and popular gamepad controllers, primarily those intended for console gaming. Compatibility is best with controllers that use standard input protocols and are officially supported by Samsung, while other controllers may work but are not guaranteed to function correctly.
+Game Mode (Ultra Low Latency) is not available on **Tizen 5.5** due to platform limitations and lack of support in the **Tizen WASM Player**. The setting is therefore **disabled and cannot be enabled** on this platform.
+
+Even if you could enable it in Moonlight, the setting would have no effect, as the decoder would force a fallback to the standard **Low Latency** mode instead to maintain streaming stability.
+
+As a result, streaming on Tizen 5.5 may have **slightly higher input latency** compared to supported Tizen versions. To minimize additional latency, disable TV-side post-processing features such as **Picture Clarity**, **Contrast Enhancer**, and other picture enhancements in the TV's **Picture Settings**.
+
+---
+
+## Does Moonlight Tizen support Surround Sound?
+
+Partially. Moonlight supports **5.1 and 7.1 Surround Sound** using Linear PCM, but Samsung TVs currently have limitations on **multichannel audio output** from applications running on Tizen OS.
+
+Even when **5.1 or 7.1** options are selected in Moonlight, the TV may only output **2-channel Stereo PCM**, as multichannel audio may fail to initialize properly during streaming. Attempting to use multichannel audio on Samsung TVs during streaming may result in **distorted**, **metallic**, or **no audio**.
+
+As a result, **Surround Sound** may not be supported by your TV model and is not guaranteed to work due to **Tizen platform limitations**. For this reason, **Stereo** audio is currently the most reliable configuration.
+
+---
+
+## Does Moonlight Tizen support Spatial Audio?
+
+No. Spatial audio is **not supported** in Moonlight Tizen. Spatial-audio technologies such as **Windows Sonic** and **Dolby Atmos**, as well as encoded formats such as **Dolby Digital** and **DTS**, are not supported by Moonlight, and Sunshine does not output these formats either.
+
+This limitation is separate from **5.1 or 7.1 Surround Sound**, which uses multichannel PCM audio and depends on the audio configuration supported by Moonlight, Sunshine, the Samsung TV, and the connected audio equipment.
+
+---
+
+## What input devices are supported on Moonlight Tizen?
+
+Moonlight supports **Bluetooth and USB-wired** keyboards, mice, and gamepads.
+
+- Keyboard and mouse input may sometimes interact with Tizen OS or cause unexpected behavior. They are generally more suitable for **basic operations** and **casual games**.
+- A **gamepad is recommended** for gaming, particularly for single-player and multiplayer games, as it generally provides better compatibility and a more consistent experience.
+
+---
+
+## Which gamepad controllers are officially supported on Samsung TVs?
+
+Samsung TVs support a range of **modern and popular gamepad controllers**, primarily those designed for console gaming. Compatibility is generally best with controllers that use **standard input protocols** and are officially supported by Samsung.
 
 Natively supported controllers include:
+
 - **Microsoft:** Xbox Series X/S, Xbox One, Xbox 360, Xbox Elite Wireless Series 2, and Xbox Adaptive controllers.
 - **PlayStation:** DualShock 4 and DualSense controllers.
 - **Other:** PDP REPLAY Midnight Blue, Amazon Luna Wireless, NVIDIA Shield Wireless, Logitech F310/F510/F710, PowerA MOGA XP5-X Plus Bluetooth, Joytron CYVOX DX, and SteelSeries controllers.
-> Note: For the full and up-to-date list of officially supported controllers, refer to Samsung’s official website [here](https://www.samsung.com/us/tvs/gaming-hub/controllers/).
 
-Recommendation for best compatibility:
-- **Xbox Wireless Controller** (Xbox Series X/S or Xbox One) is widely considered **the best option** for Moonlight on Tizen OS due to its broad compatibility, use of the XInput standard, and reliable performance. Many users in the Moonlight community have reported that other controllers experience occasional input lag, different button mapping, and disconnection issues, while Xbox controllers typically offer a **_plug and play_** experience.
+Other controllers may also work, but they are **not guaranteed to function correctly** if they are not officially supported by Samsung.
 
-Note about unsupported controllers:
-- Since Samsung TVs do not include drivers for many third-party controllers, using an unsupported controller **may result in unexpected behavior**, such as the controller not being detected, unresponsive buttons, incorrect button mapping, or other input issues. Because Tizen OS primarily expects standard input protocols like **XInput** (used by Xbox controllers), using one of the officially **supported controllers** is strongly recommended for the best compatibility and overall experience.
+For the full and up-to-date list of officially supported controllers, refer to Samsung’s official [controller compatibility list](https://www.samsung.com/us/tvs/gaming-hub/controllers/).
+
+---
+
+## What happens if I use an unsupported gamepad controller on Samsung TV?
+
+Since Samsung TVs do not include drivers for many third-party controllers, using an **unsupported controller** may result in unexpected behavior, such as the **controller not being detected**, **unresponsive buttons**, **incorrect button mapping**, or **other input issues**.
+
+Because Tizen OS primarily expects standard input protocols such as **XInput**, which is used by Xbox controllers, using one of the officially **supported controllers** is strongly recommended for the best compatibility and overall experience.
+
+---
+
+## Which gamepad controllers are most recommended for Moonlight Tizen?
+
+**Xbox Wireless Controllers**, including Xbox Series X/S and Xbox One controllers, are considered the **best choice** for Moonlight on Tizen due to their broad compatibility, use of the **XInput** standard, and generally reliable input behavior. They also provide a **plug-and-play experience** in most setups, with minimal configuration required.
+
+Although Samsung officially supports a range of other gamepad controllers, being on Samsung’s supported list does not necessarily guarantee the same level of compatibility with Moonlight. Some supported controllers have been reported to experience issues such as **controller not being detected**, **connection/disconnection issues**, **input lag**, **incorrect button mapping**, and **other input issues**.
+
+For the most consistent experience with Moonlight Tizen, **Xbox Wireless Controllers are recommended**. Other controllers may still work correctly depending on the **controller model**, **connection method**, and **Samsung TV model**.
 
 ---
 
 ## How do I connect a gamepad controller to my Samsung TV?
 
-Connecting a gamepad to your Samsung TV can be done using either a wired USB connection or a Bluetooth connection, depending on your controller type and preference.
+You can connect a gamepad using either a wired USB connection or Bluetooth, depending on the controller.
 
-You can connect your controller in two ways:
-- **USB-wired:** Simply plug your controller into the TV’s USB port. Most standard USB gamepads are detected automatically.
-- **Bluetooth:** To pair your Bluetooth controller, use your TV remote and go to: `Settings` → `Connection` → `External Device Manager` → `Input Device Manager` → `Bluetooth Device List` → `Pair your controller`. For newer Tizen versions, you can also follow Samsung’s official pairing guide [here](https://www.youtube.com/watch?v=DLpbWxkZSCA).
+**USB-wired**:
+- Connect the controller to a USB port on the TV. Most standard USB gamepads are detected automatically.
 
-There are also some connection limitations to keep in mind:
-- Samsung TVs support **up to 4 controllers** connected at the same time. If you need to use more than 4, you can connect additional controllers **directly to the host PC**, but this may introduce **higher input latency** during game streaming.
+**Bluetooth**:
+- Using the TV remote, open `Settings` → `Connection` → `External Device Manager` → `Input Device Manager` → `Bluetooth Device List`.
+- Select the option to pair a new controller and follow the on-screen instructions.
 
-You can also test your controller’s functionality:
-- Samsung provides a **Gamepad Checker** app that lets you test and verify all gamepad buttons, sticks, and inputs. Refer to Samsung’s official [documentation](https://developer.samsung.com/smarttv/accessory/gamepad.html), agree to the terms and conditions, and follow the instructions in the [Testing Gamepad Functionality](https://developer.samsung.com/smarttv/accessory/gamepad.html#Testing-Gamepad-Functionality) section to download and install the app on your Samsung TV.
-
----
-
-## Which gamepad features are supported in Moonlight?
-
-Moonlight provides several useful features that enhance gamepad compatibility and customization on Samsung TVs, including:
-- **Rumble (Vibration) Feedback:** Moonlight supports rumble on any Bluetooth or USB-wired controller that includes a vibration motor. You can enable or disable this feature by going to: `Settings` → `Input Settings` → `Rumble feedback`.
-- **Mouse Emulation:** Moonlight allows you to control the mouse pointer using your gamepad. You can enable or disable this feature by going to: `Settings` → `Input Settings` → `Mouse emulation`. Once enabled, you can toggle the mouse emulation state during a streaming session by pressing and holding the `START` button for at least 1 second.
-- **Swap Face Buttons (ABXY):** If your controller uses a non-standard face button layout (e.g., Nintendo-style) or you’re experiencing incorrect mappings, Moonlight lets you flip the buttons for correct in-game behavior. These options are available under: `Settings` → `Input Settings` → `Flip A/B face buttons` and `Flip X/Y face buttons`.
+For newer Tizen versions, you can also follow Samsung’s official [controller pairing guide](https://www.youtube.com/watch?v=DLpbWxkZSCA).
 
 ---
 
-## What input shortcuts are available in Moonlight?
+## How many gamepads can I connect to my Samsung TV?
 
-Moonlight offers several input shortcuts to control streaming sessions and quickly access streaming features, including:
-- **Stop Streaming Session** — Stop the streaming session using one of the following methods:
-    - Remote control: Press the `RED` button.
-    - Keyboard: Press `CTRL` + `ALT` + `SHIFT` + `Q` or alternatively `F1`.
-    - Gamepad: Press `BACK` + `START` + `LB` + `RB` simultaneously.
-- **Performance Stats Overlay** — Display the performance statistics overlay using one of the following methods:
-    - Remote control: Press the `YELLOW` button.
-    - Keyboard: Press `CTRL` + `ALT` + `SHIFT` + `S` or alternatively `F3`.
-    - Gamepad: Press `SELECT` + `LB` + `RB` + `X` simultaneously.
+Samsung TVs support **up to 4 controllers** connected simultaneously.
 
-For more information on additional input shortcuts and navigation while streaming, you can check the **Navigation Guide** dialog in Moonlight by going to: `Settings` → `About` → `Navigation guide`.
+If you need to use more than 4 controllers, additional controllers can be connected directly to the host PC. However, this may introduce **higher input latency** during game streaming.
 
 ---
 
-## Can I access the Samsung Game Bar while streaming in Moonlight?
+## How can I test whether my gamepad works correctly on my Samsung TV?
 
-Unfortunately, the Samsung Game Bar feature **cannot be accessed** while streaming games on Samsung TVs using Moonlight, as this is a Tizen platform limitation and not controlled by Moonlight or any other apps. On Samsung TVs, the Game Bar typically only appears when a physical game console is **connected via HDMI**, even if Game Mode is enabled. There is currently no workaround to enable the Game Bar during Moonlight streaming.
+Samsung provides a **Gamepad Checker** application that can be used to test and verify gamepad buttons, analog sticks, and other inputs.
+
+Refer to Samsung’s official [Gamepad documentation](https://developer.samsung.com/smarttv/accessory/gamepad.html), agree to the terms and conditions, and follow the instructions in the **Testing Gamepad Functionality** section to download and install the application on your Samsung TV.
+
+---
+
+## How can I enable or disable rumble for a gamepad?
+
+Moonlight supports **rumble (vibration) feedback** on Bluetooth and USB-wired controllers that include a vibration motor.
+
+To enable or disable rumble feedback globally:
+
+- Open `Settings` → `Input Settings`.
+- Enable or disable **Rumble feedback**.
+
+The availability and behavior of rumble may also depend on the **controller model**, **connection method**, and host game.
+
+---
+
+## How can I enable or disable mouse emulation with a gamepad?
+
+Moonlight allows you to use a gamepad to **control the mouse pointer**, which can be useful for games or applications that require mouse input.
+
+To enable or disable mouse emulation globally:
+
+- Open `Settings` → `Input Settings`.
+- Enable or disable **Mouse emulation**.
+
+When **Mouse emulation** is enabled in the settings, you can activate or deactivate it during a streaming session by **pressing and holding the `START` button for at least 1 second**. If **Mouse emulation** is disabled in the settings, the `START` button shortcut will have no effect during streaming.
+
+---
+
+## Can I use gyro or motion controls with a gamepad?
+
+No. Gyroscope and motion controls are **not supported** in Moonlight Tizen due to a **Tizen platform limitation**. Tizen OS does not expose gyroscope or motion-sensor data from standard gamepads through the **Gamepad API**. Since Moonlight runs as a Tizen Web App, it can only access the input data provided by this API.
+
+As a result, gyro and motion controls cannot currently be implemented by Moonlight Tizen unless the Tizen platform provides access to this sensor data.
+
+---
+
+## Does Moonlight Tizen support auto-rotate and vertical orientation?
+
+No. Moonlight Tizen does not support **auto-rotate** or **vertical (9:16) orientation**. The app targets Samsung TVs, which use a native **16:9 landscape** display orientation, and supported streaming resolutions are based on that aspect ratio.
+
+If the physical display is rotated to portrait (e.g., Samsung Monitor), Tizen preserves the original video aspect ratio, resulting in a **horizontal image with black bars**. For the best experience, use the display in **landscape orientation** when streaming with Moonlight.
+
+---
+
+## How can I stop a streaming session?
+
+You can stop an active streaming session using any of the following methods:
+
+- **Remote control:** Press the `RED` button.
+- **Keyboard:** Press `CTRL` + `ALT` + `SHIFT` + `Q`, or alternatively `F1`.
+- **Gamepad:** Press `BACK` + `START` + `LB` + `RB` simultaneously.
+
+---
+
+## How can I display performance statistics while streaming?
+
+Moonlight provides a **performance statistics overlay** that can help you monitor the streaming session and identify potential performance issues.
+
+You can use any of the following methods to enable or disable the performance statistics setting:
+
+- **Settings:** Go to `Settings` → `Advanced Settings` → **Performance statistics**.
+- **Remote control:** During an active streaming session, press the `YELLOW` button.
+- **Keyboard:** During an active streaming session, press `CTRL` + `ALT` + `SHIFT` + `S`, or alternatively `F3`.
+- **Gamepad:** During an active streaming session, press `SELECT` + `LB` + `RB` + `X` simultaneously.
+
+---
+
+## Can I display the Samsung Game Bar while streaming on Moonlight Tizen?
+
+No. The Samsung Game Bar **cannot be displayed or accessed** while streaming games through Moonlight, even when Game Mode is enabled, due to a **Tizen platform limitation**. It is generally available when a physical game console is connected via HDMI.
+
+There is currently **no workaround** to enable the Game Bar during Moonlight streaming.
 
 ---
