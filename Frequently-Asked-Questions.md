@@ -100,7 +100,7 @@ Game Mode (Ultra Low Latency) is not available on **Tizen 5.5** due to platform 
 
 Even if you could enable it in Moonlight, the setting would have no effect, as the decoder would force a fallback to the standard **Low Latency** mode instead to maintain streaming stability.
 
-As a result, streaming on Tizen 5.5 may have **slightly higher input latency** compared to supported Tizen versions. To minimize additional latency, disable TV-side post-processing features such as **Picture Clarity**, **Contrast Enhancer**, and other picture enhancements in the TV's **Picture Settings**.
+As a result, streaming on Tizen 5.5 may have **slightly higher input latency** compared to supported Tizen versions. To minimize additional latency, disable TV-side post-processing features such as **Picture Clarity**, **Contrast Enhancer**, and other picture enhancements in the TV’s **Picture Settings**.
 
 ---
 
@@ -266,5 +266,13 @@ You can use any of the following methods to enable or disable the performance st
 No. The Samsung Game Bar **cannot be displayed or accessed** while streaming games through Moonlight, even when Game Mode is enabled, due to a **Tizen platform limitation**. It is generally available when a physical game console is connected via HDMI.
 
 There is currently **no workaround** to enable the Game Bar during Moonlight streaming.
+
+---
+
+### Will Moonlight Tizen be available on the Samsung App Store?
+
+No. Moonlight Tizen will **not be available** through the Samsung App Store. Samsung’s TV app distribution process has **strict review guidelines and technical requirements** for application packaging, certification, and platform compliance. There is also already an existing Moonlight app available through the Samsung App Store (US region) from another developer, which may prevent or complicate publishing another Moonlight app under the same name.
+
+Because of these distribution and platform requirements, Moonlight Tizen is provided through manual installation methods instead.
 
 ---
