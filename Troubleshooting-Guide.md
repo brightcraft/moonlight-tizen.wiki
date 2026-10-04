@@ -33,7 +33,7 @@ If you are **unable to pair Moonlight Tizen with the host PC**:
 
 - Make sure **Sunshine is running** on the host PC and is accessible from the TV.
 - Verify that the host PC and Samsung TV are connected to the **same local network**.
-- Check that the host PC's **firewall** allows Sunshine through the network.
+- Check that the host PC’s **firewall** allows Sunshine through the network.
 - Make sure the **pairing PIN** is entered correctly when prompted by Sunshine.
 - If the host was previously paired, open **Sunshine** and remove any existing or leftover pairing for the affected client.
 - Try removing the host PC from Moonlight and starting a **new pairing**.
@@ -192,9 +192,9 @@ If the controller is detected but the buttons do not behave as expected:
 If **Wake-on-LAN** fails to wake the host PC or the host appears with an incorrect or zero MAC address:
 
 - Make sure **Wake-on-LAN is enabled and properly configured** on the host PC.
-- Verify that the host PC's **Ethernet adapter** supports and has Wake-on-LAN enabled.
+- Verify that the host PC’s **Ethernet adapter** supports and has Wake-on-LAN enabled.
 - Make sure the host PC is connected via **Ethernet** and remains connected to power when shut down.
-- Check that the host PC's **BIOS/UEFI** settings allow Wake-on-LAN.
+- Check that the host PC’s **BIOS/UEFI** settings allow Wake-on-LAN.
 - Disable **Fast Startup** in Windows, as it may prevent Wake-on-LAN from working correctly.
 - Open **Sunshine** and remove any existing or leftover pairing for the affected Moonlight client.
 - Try reinstalling the **latest version of Moonlight Tizen** and pair the Moonlight client with the host PC again.
@@ -202,5 +202,3 @@ If **Wake-on-LAN** fails to wake the host PC or the host appears with an incorre
 
 > [!TIP]
 > For detailed Wake-on-LAN setup instructions, see the [WOL (Wake On LAN)](https://github.com/moonlight-stream/moonlight-docs/wiki/WOL-(Wake-On-LAN)) setup guide.
-
----
