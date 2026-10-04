@@ -1,4 +1,4 @@
-# Installation Methods for Moonlight Tizen
+# Update Methods for Moonlight Tizen
 
 - [Updating using Apps2Samsung](https://github.com/brightcraft/moonlight-tizen/wiki/Updating-Guide#updating-using-apps2samsung)
 	- [Installing the new Moonlight app via Apps2Samsung](https://github.com/brightcraft/moonlight-tizen/wiki/Updating-Guide#installing-the-new-moonlight-app-via-apps2samsung)
