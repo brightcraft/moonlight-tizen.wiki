@@ -1,8 +1,6 @@
-# Quick Start with Moonlight Game Streaming
+# Quick Start with Moonlight Tizen
 
 This guide walks you through the essential steps to start streaming games from your **Windows PC to a Samsung TV** using Moonlight Tizen.
-
----
 
 ## 1. Check the Requirements
 
