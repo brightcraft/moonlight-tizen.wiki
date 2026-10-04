@@ -1,4 +1,4 @@
-# Methods of installing Moonlight app on Tizen TV
+# Installation Methods for Moonlight Tizen
 
 - [Installation using Apps2Samsung](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installation-using-apps2samsung)
 	- [Enabling Developer Mode on your TV](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide/#enabling-developer-mode-on-your-tv)
