@@ -269,10 +269,8 @@ There is currently **no workaround** to enable the Game Bar during Moonlight str
 
 ---
 
-### Will Moonlight Tizen be available on the Samsung App Store?
+## Will Moonlight Tizen be available on the Samsung App Store?
 
 No. Moonlight Tizen will **not be available** through the Samsung App Store. Samsung’s TV app distribution process has **strict review guidelines and technical requirements** for application packaging, certification, and platform compliance. There is also already an existing Moonlight app available through the Samsung App Store (US region) from another developer, which may prevent or complicate publishing another Moonlight app under the same name.
 
 Because of these distribution and platform requirements, Moonlight Tizen is provided through manual installation methods instead.
-
----
