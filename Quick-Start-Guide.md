@@ -100,5 +100,3 @@ Change **one setting at a time** and test the stream after each change to identi
 If you encounter problems during setup or streaming, check the [Troubleshooting Guide](https://github.com/brightcraft/moonlight-tizen/wiki/Troubleshooting-Guide) before changing settings.
 
 For general configuration questions, supported hardware, controllers, codecs, HDR, audio, and other topics, see the [Frequently Asked Questions](https://github.com/brightcraft/moonlight-tizen/wiki/Frequently-Asked-Questions).
-
----
