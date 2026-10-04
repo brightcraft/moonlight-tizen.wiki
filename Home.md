@@ -1,3 +1,5 @@
+## [Quick Start Guide](https://github.com/brightcraft/moonlight-tizen/wiki/Quick-Start-Guide)
+
 ## [Installation Guide](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide)
 
 ## [Updating Guide](https://github.com/brightcraft/moonlight-tizen/wiki/Updating-Guide)
