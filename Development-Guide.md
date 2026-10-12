@@ -132,18 +132,17 @@ Apps2Samsung provides a convenient way to launch Moonlight in debug mode and ins
 > Before proceeding further with debugging the Moonlight app, you must have already installed and configured Apps2Samsung on your system.
 
 1. Open **Apps2Samsung** tool and connect to your Samsung TV as usual.
-2. Click **Show installed apps** option to view the applications installed on the TV.
-	- Find **Moonlight** app in the list and click its **Debug** icon (`</>`).
- 	- Apps2Samsung will stop Moonlight if it is already running, restart it in debug mode, and establish a tunnel from the TV’s debugging port to your local machine at `localhost:9222`.
+2. Click **Show installed apps** option to view the applications installed on the TV:
+ 	- Find the **Moonlight** app in the list and click its **Debug** button to open the **Debug console** window.
+ 	- **Apps2Samsung** will stop **Moonlight** if it is already running, restart it in debug mode, and establish a tunnel from the TV’s debugging port to your local machine at `http://127.0.0.1:9222`.
 	- A progress bar will appear at the top to indicate that the tunnel is active, and the applications list will be dimmed.
-	- Your default browser should open the `chrome://inspect` or `edge://inspect` page, depending on the browser.
-	- On the browser inspection page, click the **Configure...** button and verify that `localhost:9222` and **Moonlight Game Streaming** are listed in the **Remote Target** section.
 3. Start inspecting the **Moonlight** app and collecting logs:
-	- Click the **inspect** option below the application target to open **DevTools**, then select the **Console** tab to view real-time logs.
-	- To collect logs for an issue, keep the **Console** open while reproducing the problem. When you have captured the relevant output, right-click the console and select **Save As** to save it to a file.
-	- Developers can use the same console to inspect errors, investigate application behavior, and test implemented changes. They can also use other **Web Inspector** tools to inspect JavaScript execution, examine application resources, and investigate runtime issues.
+	- In the **Debug console** window, click the **Open in browser** button at the top to open the full TV web inspector (DevTools) in your default browser. Once it opens, you need to select the **Console** tab to view the logs in real-time.
+	- To collect logs for an issue, keep the **Console** open while reproducing the problem. When you have captured the relevant output, right-click the console view and select **Save As** to save it as a file (e.g., `MoonlightTizen-GENERATED_TIMESTAMP.log`).
+	- Developers can use the same console to inspect errors, investigate application behavior, and test implemented changes. They can also use other **Web Inspector** tools to inspect elements, examine application resources, and investigate runtime issues.
 4. Stop inspecting the **Moonlight** app after collecting logs:
-	- To end the debugging session, click the red **Stop** button in the **Apps2Samsung** window to close the debugging tunnel.
+	- To end the debugging session, close the **DevTools** window to close the web inspector and its debugging tunnel.
+	- You can now close the open windows: **Debug console**, **Installed apps**, and the **Apps2Samsung** tool.
 	- If you are collecting logs to report a problem, attach the saved log file to the relevant issue.
 
 ### Debugging Moonlight via Tizen Studio
@@ -156,15 +155,15 @@ Tizen Studio provides an integrated development environment for deploying and de
 1. Ensure you have already imported the Tizen project and connected it to your Samsung TV by following the relevant steps.
 2. Open **Tizen Studio** and in the **Project Explorer** view:
 	- Right-click on the **Moonlight** project, then go to **Debug As** and select `Tizen Web Application` as the launch mode.
-	- The installation process will start within a few seconds, then you need to wait until it is complete.
-	- Once the application is installed, it will run and the **Web Inspector** should open automatically in your default browser.
- 	- Tizen Studio will stop Moonlight if it is already running, restart it in debug mode, and establish a tunnel from the TV’s debugging port to your local machine.
+	- The build and installation process will start within a few seconds, then you need to wait until it is complete.
+ 	- **Tizen Studio** will stop **Moonlight** if it is already running, restart it in debug mode, and establish a tunnel from the TV’s debugging port to your local machine at `http://127.0.0.1:GENERATED_PORT`.
 3. Start inspecting the **Moonlight** app and collecting logs:
-	- When the **Web Inspector** opens, select the **Console** tab to view real-time logs.
-	- To collect logs for an issue, keep the **Console** open while reproducing the problem. When you have captured the relevant output, right-click the console and select **Save As** to save it to a file.
-	- Developers can use the same console to inspect errors, investigate application behavior, and test implemented changes. They can also use other **Web Inspector** tools to inspect JavaScript execution, examine application resources, and investigate runtime issues.
+	- When the full TV web inspector (DevTools) opens in your default browser, you need to select the **Console** tab to view the logs in real-time.
+	- To collect logs for an issue, keep the **Console** open while reproducing the problem. When you have captured the relevant output, right-click the console view and select **Save As** to save it as a file (e.g., `MoonlightTizen-GENERATED_TIMESTAMP.log`).
+	- Developers can use the same console to inspect errors, investigate application behavior, and test implemented changes. They can also use other **Web Inspector** tools to inspect elements, examine application resources, and investigate runtime issues.
 4. Stop inspecting the **Moonlight** app after collecting logs:
-	- To end the debugging session, close the **Web Inspector** window to close the debugging tunnel.
+	- To end the debugging session, close the **DevTools** window to close the web inspector and its debugging tunnel.
+	- You can now close the open **Tizen Studio** window.
 	- If you are collecting logs to report a problem, attach the saved log file to the relevant issue.
 
 ### Debugging Moonlight via Docker
@@ -179,14 +178,15 @@ Docker is used to build Moonlight in the project’s development environment. If
 	 ```bash
 	 sdb shell 0 debug "MoonLightS.MoonlightWasm"
 	 ```
-	- Docker will stop Moonlight if it is already running, restart it in debug mode, and establish a tunnel from the TV’s debugging port to your local machine.
-	- Use the debugging address and port provided by the active terminal, then open your default browser and type `http://YOUR_TV_IP:PORT`, replacing `YOUR_TV_IP` with the IP address of your TV and `PORT` with the generated port.
+	- **SDB** from the Docker container will stop **Moonlight** if it is already running, restart it in debug mode, and establish a tunnel from the TV’s debugging port to your local machine at `http://YOUR_TV_IP:GENERATED_PORT`.
+	- Use the debugging address and port provided by the active terminal, then open your default browser and type `http://YOUR_TV_IP:GENERATED_PORT`, replacing `YOUR_TV_IP` with the IP address of your TV and `GENERATED_PORT` with the port generated by SDB.
 3. Start inspecting the **Moonlight** app and collecting logs:
-	- When the **Web Inspector** or **DevTools** opens, select the **Console** tab to view real-time logs.
-	- To collect logs for an issue, keep the **Console** open while reproducing the problem. When you have captured the relevant output, right-click the console and select **Save As** to save it to a file.
-	- Developers can use the same console to inspect errors, investigate application behavior, and test implemented changes. They can also use other **Web Inspector** tools to inspect JavaScript execution, examine application resources, and investigate runtime issues.
+	- When the full TV web inspector (DevTools) opens in your default browser, you need to select the **Console** tab to view the logs in real-time.
+	- To collect logs for an issue, keep the **Console** open while reproducing the problem. When you have captured the relevant output, right-click the console view and select **Save As** to save it as a file (e.g., `MoonlightTizen-GENERATED_TIMESTAMP.log`).
+	- Developers can use the same console to inspect errors, investigate application behavior, and test implemented changes. They can also use other **Web Inspector** tools to inspect elements, examine application resources, and investigate runtime issues.
 4. Stop inspecting the **Moonlight** app after collecting logs:
-	- To end the debugging session, close the **Web Inspector** or **DevTools** window to close the debugging tunnel.
+	- To end the debugging session, close the **DevTools** window to close the web inspector and its debugging tunnel.
+	- You can now close the open **Windows PowerShell** window or whichever terminal you are using, depending on your OS.
 	- If you are collecting logs to report a problem, attach the saved log file to the relevant issue.
 
 ---
