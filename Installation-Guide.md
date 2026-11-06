@@ -32,13 +32,13 @@ Before using the installer, you must enable **Developer Mode** on your Samsung T
 1. Before attempting to enable **Developer Mode**, ensure your Samsung TV and Host PC are connected to the exact same local network.
 2. Navigate to the **Apps** panel, select the **App Settings** panel and press `1 2 3 4 5` on your remote control to trigger the developer menu.
    > Note: If your remote control lacks a physical number pad, use the `123` button to bring up the virtual on-screen keypad.
-3. Switch **Developer mode** to `ON`, enter your computer’s local IP address in the `Host PC IP` field, and click **OK** button.
-   > Note: If your TV’s language is set to a `Right-to-Left (RTL)` language (e.g., Arabic or Hebrew), you must enter the IP address in reverse order.
+3. Switch **Developer mode** to `ON`, enter your computer's local IP address in the `Host PC IP` field, and click **OK** button.
+   > Note: If your TV's language is set to a `Right-to-Left (RTL)` language (e.g., Arabic or Hebrew), you must enter the IP address in reverse order.
 4. Now you need to completely restart the TV by pressing and holding the power button for at least 5 seconds on the remote control.
    > Note: If you can see the `Smart TV Powered by Tizen` boot screen, it means you have successfully restarted the TV and Developer Mode has taken effect.
 5. Navigate back to the **Apps** panel and depending on your TV model, a `DEVELOP MODE` tag will now be visible at the top of the screen.
 
-If you need more details, check the [TV Device](https://developer.samsung.com/smarttv/develop/getting-started/using-sdk/tv-device.html) guide from Samsung’s official documentation.
+If you need more details, check the [TV Device](https://developer.samsung.com/smarttv/develop/getting-started/using-sdk/tv-device.html) guide from Samsung's official documentation.
 
 ### Installing Moonlight via Apps2Samsung
 
@@ -75,7 +75,7 @@ Apps2Samsung is a lightweight GUI-based tool that acts as a one-click installer 
 The following method is mainly recommended for advanced users with newer Samsung TVs running Tizen OS 7.0 or higher. For most users, using the [Apps2Samsung](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installation-using-apps2samsung) installer tool is a much simpler and faster installation method.
 
 > [!IMPORTANT]
-> Tizen Studio has been deprecated by Samsung in favor of newer tooling such as the [VS Code extension](https://samsungtizenos.com/docs/sdk-tools/web/vscode/vscode-ext/overview). However, it remains functional and can still be used for building and installing Tizen applications. Tizen Studio should now be treated as a legacy tool, although still usable, but no longer actively maintained and potentially subject to removal in the future. If you want to explore or try out the newest VSC-based extension recommended by Samsung for Tizen development, check the [Prerequisites](https://samsungtizenos.com/docs/sdk-tools/web/vscode/vscode-ext/index-web-native) and [Installation](https://samsungtizenos.com/docs/sdk-tools/web/vscode/vscode-ext/Tizen/dotnet) guide from Samsung’s official documentation.
+> Tizen Studio has been deprecated by Samsung in favor of newer tooling such as the [VS Code extension](https://samsungtizenos.com/docs/sdk-tools/web/vscode/vscode-ext/overview). However, it remains functional and can still be used for building and installing Tizen applications. Tizen Studio should now be treated as a legacy tool, although still usable, but no longer actively maintained and potentially subject to removal in the future. If you want to explore or try out the newest VSC-based extension recommended by Samsung for Tizen development, check the [Prerequisites](https://samsungtizenos.com/docs/sdk-tools/web/vscode/vscode-ext/index-web-native) and [Installation](https://samsungtizenos.com/docs/sdk-tools/web/vscode/vscode-ext/Tizen/dotnet) guide from Samsung's official documentation.
 
 ### Installing the Samsung TV SDK
 
@@ -99,7 +99,7 @@ Samsung TV SDK is a set of tools for developing applications for Samsung TVs usi
 	- After the extensions have been successfully installed, close the **Package Manager** by clicking the `X` at the top of the window.
 4. If you want to proceed with further steps, then open **Tizen Studio** by selecting the `Launch the Tizen Studio` checkbox and clicking the `OK` button. You may then be prompted to select a directory as the workspace (_leave as default_) and continue to open **Tizen Studio** by selecting the `Use this as the default and do not ask again` checkbox and clicking the `Launch` button.
 
-If you need more details, check the [Installing TV SDK](https://developer.samsung.com/smarttv/develop/getting-started/setting-up-sdk/installing-tv-sdk.html) guide from Samsung’s official documentation.
+If you need more details, check the [Installing TV SDK](https://developer.samsung.com/smarttv/develop/getting-started/setting-up-sdk/installing-tv-sdk.html) guide from Samsung's official documentation.
 
 ### Importing the Moonlight app into Tizen Studio
 
@@ -120,7 +120,7 @@ If you have already installed **Tizen Studio** and the required extensions, you 
 	- Finally, select the checkbox for the **Moonlight** project to prepare it for import and click the `Finish` button.
 6. Now the selected **Moonlight** project has been imported into your workspace.
 
-If you need more details, check the [Importing Web Applications](https://developer.samsung.com/smarttv/develop/getting-started/creating-tv-applications/importing-tv-applications.html) guide from Samsung’s official documentation.
+If you need more details, check the [Importing Web Applications](https://developer.samsung.com/smarttv/develop/getting-started/creating-tv-applications/importing-tv-applications.html) guide from Samsung's official documentation.
 
 ### Enabling Developer Mode and Connecting the TV to the Device Manager
 
@@ -130,15 +130,15 @@ After importing the **Moonlight** project, you need to enable **Developer Mode**
 	- Ensure your Samsung TV and Host PC are connected to the exact same local network.
 	- Navigate to the **Apps** panel, select the **App Settings** panel and press `1 2 3 4 5` on your remote control to trigger the developer menu.
 	  > Note: If your remote control lacks a physical number pad, use the `123` button to bring up the virtual on-screen keypad.
-	- Switch **Developer mode** to `ON`, enter your computer’s local IP address in the `Host PC IP` field, and click **OK** button.
-	  > Note: If your TV’s language is set to a `Right-to-Left (RTL)` language (e.g., Arabic or Hebrew), you must enter the IP address in reverse order.
+	- Switch **Developer mode** to `ON`, enter your computer's local IP address in the `Host PC IP` field, and click **OK** button.
+	  > Note: If your TV's language is set to a `Right-to-Left (RTL)` language (e.g., Arabic or Hebrew), you must enter the IP address in reverse order.
 	- Now you need to completely restart the TV by pressing and holding the power button for at least 5 seconds on the remote control.
 	  > Note: If you can see the `Smart TV Powered by Tizen` boot screen, it means you have successfully restarted the TV and Developer Mode has taken effect.
 	- Navigate back to the **Apps** panel and depending on your TV model, a `DEVELOP MODE` tag will now be visible at the top of the screen.
 2. Find the **TV IP Address** on your Samsung TV:
 	- Go to the **Settings** panel, then go to the **General** section.
 	- Select the **Network** menu, then select **Network Status** and click the **IP Settings** button.
-	- Under the `IP Address` field, you can get the IP address of your TV (_store it somewhere because you’ll need it later_).
+	- Under the `IP Address` field, you can get the IP address of your TV (_store it somewhere because you'll need it later_).
 3. In the **Tizen Studio** menu:
 	- Go to the **Tools** tab and select **Device Manager** to open the device manager.
 4. In the **Device Manager** window:
@@ -148,7 +148,7 @@ After importing the **Moonlight** project, you need to enable **Developer Mode**
 	- Under the **Remote Device Manager** window, select the TV from the list and switch the connection to `On` and click the `Close` button.
 5. Once you have successfully connected the TV to **Device Manager**, close it by clicking the `X` at the top of the window.
 
-If you need more details, check the [TV Device](https://developer.samsung.com/smarttv/develop/getting-started/using-sdk/tv-device.html) guide from Samsung’s official documentation.
+If you need more details, check the [TV Device](https://developer.samsung.com/smarttv/develop/getting-started/using-sdk/tv-device.html) guide from Samsung's official documentation.
 
 ### Creating and Signing the Certificate Profile
 
@@ -181,7 +181,7 @@ After completing the previous steps, you need to create and sign the certificate
 	- A new dialog will appear with a message informing you that your new certificate profile has been successfully created and set as active, so you should click the `OK` button.
 7. Once you have successfully added and signed the **Moonlight** certificate profile, close the **Certificate Manager** by clicking the `Close` button.
 
-If you need more details, check the [Creating Certificates](https://developer.samsung.com/smarttv/develop/getting-started/setting-up-sdk/creating-certificates.html) guide from Samsung’s official documentation.
+If you need more details, check the [Creating Certificates](https://developer.samsung.com/smarttv/develop/getting-started/setting-up-sdk/creating-certificates.html) guide from Samsung's official documentation.
 
 ### Installing Moonlight via Tizen Studio
 
@@ -197,7 +197,7 @@ You can now proceed with installing the Moonlight app on your target device. Thi
 3. Now the **Moonlight** app will automatically open on the target device and can be found under **Recent Apps** on your Samsung TV.
 4. After that, you can close **Tizen Studio** by going to the **File** tab and selecting the **Exit** option.
 
-If you need more details, check the [Launching Applications on the TV](https://developer.samsung.com/smarttv/develop/getting-started/using-sdk/tv-device.html) guide from Samsung’s official documentation.
+If you need more details, check the [Launching Applications on the TV](https://developer.samsung.com/smarttv/develop/getting-started/using-sdk/tv-device.html) guide from Samsung's official documentation.
 
 ---
 
@@ -232,7 +232,7 @@ WSL 2 is the default distro type when installing a Linux distribution and uses v
 	- You may then be prompted to enter a username and password to create a default Unix user account, which is required to proceed further. Once you see that your username and password have been successfully set, you can close the **Windows PowerShell** window.
 3. Now that you have successfully installed **WSL 2** on your system, you are ready to install **Docker Desktop** by following the next section.
 
-If you need more details, check out either the [Manual installation steps of WSL](https://learn.microsoft.com/en-us/windows/wsl/install-manual) or the [Install WSL](https://learn.microsoft.com/en-us/windows/wsl/install) guide from Microsoft’s official documentation.
+If you need more details, check out either the [Manual installation steps of WSL](https://learn.microsoft.com/en-us/windows/wsl/install-manual) or the [Install WSL](https://learn.microsoft.com/en-us/windows/wsl/install) guide from Microsoft's official documentation.
 
 ### Installing the Docker Desktop
 
@@ -254,7 +254,7 @@ Docker Desktop is an easy-to-install application for your Mac, Windows or Linux 
 	- After that you will be asked to create a Docker account, but since it is optional and not necessary, you can simply click the `Skip` button.
 4. Now the **Docker Desktop** is successfully installed and configured on your system.
 
-If you need more details, check the [Get Docker](https://docs.docker.com/get-started/get-docker/) guide from Docker’s official documentation.
+If you need more details, check the [Get Docker](https://docs.docker.com/get-started/get-docker/) guide from Docker's official documentation.
 
 ### Installing Moonlight via Docker
 
@@ -267,15 +267,15 @@ You can now proceed with installing the Moonlight app on your target device. Thi
 	- Ensure your Samsung TV and Host PC are connected to the exact same local network.
 	- Navigate to the **Apps** panel, select the **App Settings** panel and press `1 2 3 4 5` on your remote control to trigger the developer menu.
 	  > Note: If your remote control lacks a physical number pad, use the `123` button to bring up the virtual on-screen keypad.
-	- Switch **Developer mode** to `ON`, enter your computer’s local IP address in the `Host PC IP` field, and click **OK** button.
-	  > Note: If your TV’s language is set to a `Right-to-Left (RTL)` language (e.g., Arabic or Hebrew), you must enter the IP address in reverse order.
+	- Switch **Developer mode** to `ON`, enter your computer's local IP address in the `Host PC IP` field, and click **OK** button.
+	  > Note: If your TV's language is set to a `Right-to-Left (RTL)` language (e.g., Arabic or Hebrew), you must enter the IP address in reverse order.
 	- Now you need to completely restart the TV by pressing and holding the power button for at least 5 seconds on the remote control.
 	  > Note: If you can see the `Smart TV Powered by Tizen` boot screen, it means you have successfully restarted the TV and Developer Mode has taken effect.
 	- Navigate back to the **Apps** panel and depending on your TV model, a `DEVELOP MODE` tag will now be visible at the top of the screen.
 2. Find the **TV IP Address** on your Samsung TV:
 	- Go to the **Settings** panel, then go to the **General** section.
 	- Select the **Network** menu, then select **Network Status** and click the **IP Settings** button.
-	- Under the `IP Address` field, you can get the IP address of your TV (_store it somewhere because you’ll need it later_).
+	- Under the `IP Address` field, you can get the IP address of your TV (_store it somewhere because you'll need it later_).
 3. Now, you need to run **Docker Desktop** and make sure to close any resource intensive applications.
 4. Open **Windows PowerShell** or a similar terminal depending on your OS, then enter the following command to pull the pre-built Docker image:
 	 ```
@@ -317,7 +317,7 @@ You can now proceed with installing the Moonlight app on your target device. Thi
 
 ## Installation using USB
 
-The following method was mainly recommended for new users with Samsung TVs running Tizen OS 5.5 or higher. It was ideal for those who weren’t tech-savvy and wanted to avoid the complex installation processes of Tizen Studio or Docker. However, it was only a temporary solution due to Samsung certificate restrictions, as the installed application would expire after 30 days. This meant users had to reinstall it using a newly generated USB package from the latest release.
+The following method was mainly recommended for new users with Samsung TVs running Tizen OS 5.5 or higher. It was ideal for those who weren't tech-savvy and wanted to avoid the complex installation processes of Tizen Studio or Docker. However, it was only a temporary solution due to Samsung certificate restrictions, as the installed application would expire after 30 days. This meant users had to reinstall it using a newly generated USB package from the latest release.
 
 > [!IMPORTANT]
 > USB installation method is no longer available as the USB Demo packaging tool provided by Samsung has been discontinued and can no longer be accessed, resulting in the inability to create a USB package for future updates. Please check the other installation methods above if you want to continue installing the app on your device.
@@ -342,3 +342,7 @@ This section guides you through installing the Moonlight app on your Samsung TV 
 3. Insert the USB drive into a USB port on your Samsung TV.
     > Note: Wait for the app to install automatically (this may take a moment).
 4. Once installed, the Moonlight app should appear under **Recent Apps** on your Samsung TV.
+
+---
+
+_This documentation is written by [BrightCraft](https://github.com/brightcraft/moonlight-tizen) with great effort and dedication, providing detailed guidance, tips, and support to help users and developers use the Moonlight Tizen effectively._
