@@ -51,7 +51,7 @@ If your host PC does not appear automatically:
 - Make sure **Sunshine is running** on the host PC.
 - Make sure the TV and PC are connected to the **same local network**.
 - Check that your firewall allows Sunshine through the network.
-- Select **Add Host** and enter the host PC’s **IPv4 address, IPv6 address, or hostname**.
+- Select **Add Host** and enter the host PC's **IPv4 address, IPv6 address, or hostname**.
 - Specify a **custom port** when adding the host if Sunshine is configured to use a non-default port.
 - Click **Continue** to proceed with the pairing process, and the host will be added to Moonlight once pairing is completed.
 
@@ -61,7 +61,7 @@ If your host PC does not appear automatically:
 
 If you plan to use a gamepad, connect it to your Samsung TV before starting a streaming session.
 
-For information about **supported controllers**, recommended models, connection methods, compatibility, and known limitations, see the [FAQ](https://github.com/brightcraft/moonlight-tizen/wiki/Frequently-Asked-Questions).
+For information about **supported controllers**, recommended models, connection methods, compatibility, and known limitations, see the [FAQ](https://github.com/brightcraft/moonlight-tizen/wiki/Frequently-Asked-Questions) entry.
 
 ---
 
@@ -77,7 +77,7 @@ Once you have confirmed that streaming works correctly, you can proceed to adjus
 
 ## 7. Adjust the Moonlight Settings
 
-Open Moonlight’s **Settings** and adjust the streaming configuration according to your TV, host PC, and network capabilities.
+Open Moonlight's **Settings** and adjust the streaming configuration according to your TV, host PC, and network capabilities.
 
 You can adjust settings such as:
 
@@ -89,12 +89,16 @@ You can adjust settings such as:
 - **HDR**, if supported by the TV, host PC, game, and selected codec.
 - **Other settings** are also available for further customization.
 
-Change **one setting at a time** and test the stream after each change to identify which configuration provides the best results for your setup. Moonlight’s **performance statistics overlay** can help identify problems related to **network latency**, **frame drops**, **decoding performance**, and other streaming issues. For instructions on displaying the performance statistics, see the [FAQ](https://github.com/brightcraft/moonlight-tizen/wiki/Frequently-Asked-Questions#how-can-i-display-performance-statistics-while-streaming).
+Change **one setting at a time** and test the stream after each change to identify which configuration provides the best results for your setup. Moonlight's **performance statistics overlay** can help identify problems related to **network latency**, **frame drops**, **decoding performance**, and other streaming issues. For instructions on displaying the performance statistics, see the [FAQ](https://github.com/brightcraft/moonlight-tizen/wiki/Frequently-Asked-Questions#how-can-i-display-performance-statistics-while-streaming) entry.
 
 ---
 
 ## 8. If Something Does Not Work
 
-If you encounter problems during setup or streaming, check the [Troubleshooting Guide](https://github.com/brightcraft/moonlight-tizen/wiki/Troubleshooting-Guide) before changing settings.
+If you encounter problems during setup or streaming, check the [Troubleshooting Guide](https://github.com/brightcraft/moonlight-tizen/wiki/Troubleshooting-Guide) and/or [Known Issues & Limitations](https://github.com/brightcraft/moonlight-tizen/wiki/Known-Issues-&-Limitations) pages before changing settings.
 
-For general configuration questions, supported hardware, controllers, codecs, HDR, audio, and other topics, see the [Frequently Asked Questions](https://github.com/brightcraft/moonlight-tizen/wiki/Frequently-Asked-Questions).
+For general configuration questions, supported hardware, controllers, codecs, HDR, audio, and other topics, see the [Frequently Asked Questions](https://github.com/brightcraft/moonlight-tizen/wiki/Frequently-Asked-Questions) page.
+
+---
+
+_This documentation is written by [BrightCraft](https://github.com/brightcraft/moonlight-tizen) with great effort and dedication, providing detailed guidance, tips, and support to help users use the Moonlight Tizen effectively._
