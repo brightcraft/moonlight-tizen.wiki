@@ -111,3 +111,7 @@ If you have completed all the previous steps, then you can install the updated M
 
 - Before proceeding further, you should delete the existing Moonlight app that you already have installed on your Samsung TV to prevent any errors while installing the new updated Moonlight app.
 - Now you need to follow the [Installing Moonlight via Docker](https://github.com/brightcraft/moonlight-tizen/wiki/Installation-Guide#installing-moonlight-via-docker) guide to successfully install the latest version of Moonlight app on your Samsung TV.
+
+---
+
+_This documentation is written by [BrightCraft](https://github.com/brightcraft/moonlight-tizen) with great effort and dedication, providing detailed guidance, tips, and support to help users and developers use the Moonlight Tizen effectively._
