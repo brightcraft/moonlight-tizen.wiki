@@ -67,14 +67,14 @@ This section guides you through compiling the Moonlight application source code 
 
 ### Extracting the Moonlight package from Docker
 
-After successfully building the Docker image (as described in the previous section), you may need to extract the application widget directly from the container’s filesystem. Follow the steps below to obtain the package file needed for installation and deployment on your connected device.
+After successfully building the Docker image (as described in the previous section), you may need to extract the application widget directly from the container's filesystem. Follow the steps below to obtain the package file needed for installation and deployment on your connected device.
 
 > [!NOTE]
 > Before proceeding further with extracting the files, confirm that the built Docker image is present locally.
 
 1. After entering the command to run the Docker container, you need to open **Docker Desktop**.
 2. Navigate to the **Containers** tab in the left sidebar and click on the name of your running container.
-3. Select the **Files** tab, where you can browse the container’s filesystem.
+3. Select the **Files** tab, where you can browse the container's filesystem.
 4. Copy the application widget from the container by following these steps:
  	- Find the `home` directory, select the `moonlight` folder, and here you can find `Moonlight.wgt` file.
  	- Right-click on the file you want to save locally, select the `Save` option, and choose the location where you want to save it.
@@ -116,7 +116,7 @@ In addition to building and installing Moonlight, you can use the Tizen CLI and 
   sdb shell 0 vd_appuninstall MoonLightS.MoonlightWasm
   ```
 
-If you need more details, check the [Tizen CLI commands](https://developer.samsung.com/smarttv/develop/getting-started/using-sdk/command-line-interface.html) and [SDB commands](https://samsungtizenos.com/docs/sdk-tools/web/vscode/baseline-sdk/common-tools/smart-development-bridge) guides from Samsung’s official documentation.
+If you need more details, check the [Tizen CLI commands](https://developer.samsung.com/smarttv/develop/getting-started/using-sdk/command-line-interface.html) and [SDB commands](https://samsungtizenos.com/docs/sdk-tools/web/vscode/baseline-sdk/common-tools/smart-development-bridge) guides from Samsung's official documentation.
 
 ---
 
@@ -134,7 +134,7 @@ Apps2Samsung provides a convenient way to launch Moonlight in debug mode and ins
 1. Open **Apps2Samsung** tool and connect to your Samsung TV as usual.
 2. Click **Show installed apps** option to view the applications installed on the TV:
  	- Find the **Moonlight** app in the list and click its **Debug** button to open the **Debug console** window.
- 	- **Apps2Samsung** will stop **Moonlight** if it is already running, restart it in debug mode, and establish a tunnel from the TV’s debugging port to your local machine at `http://127.0.0.1:9222`.
+ 	- **Apps2Samsung** will stop **Moonlight** if it is already running, restart it in debug mode, and establish a tunnel from the TV's debugging port to your local machine at `http://127.0.0.1:9222`.
 	- A progress bar will appear at the top to indicate that the tunnel is active, and the applications list will be dimmed.
 3. Start inspecting the **Moonlight** app and collecting logs:
 	- In the **Debug console** window, click the **Open in browser** button at the top to open the full TV web inspector (DevTools) in your default browser. Once it opens, you need to select the **Console** tab to view the logs in real-time.
@@ -156,7 +156,7 @@ Tizen Studio provides an integrated development environment for deploying and de
 2. Open **Tizen Studio** and in the **Project Explorer** view:
 	- Right-click on the **Moonlight** project, then go to **Debug As** and select `Tizen Web Application` as the launch mode.
 	- The build and installation process will start within a few seconds, then you need to wait until it is complete.
- 	- **Tizen Studio** will stop **Moonlight** if it is already running, restart it in debug mode, and establish a tunnel from the TV’s debugging port to your local machine at `http://127.0.0.1:GENERATED_PORT`.
+ 	- **Tizen Studio** will stop **Moonlight** if it is already running, restart it in debug mode, and establish a tunnel from the TV's debugging port to your local machine at `http://127.0.0.1:GENERATED_PORT`.
 3. Start inspecting the **Moonlight** app and collecting logs:
 	- When the full TV web inspector (DevTools) opens in your default browser, you need to select the **Console** tab to view the logs in real-time.
 	- To collect logs for an issue, keep the **Console** open while reproducing the problem. When you have captured the relevant output, right-click the console view and select **Save As** to save it as a file (e.g., `MoonlightTizen-GENERATED_TIMESTAMP.log`).
@@ -168,7 +168,7 @@ Tizen Studio provides an integrated development environment for deploying and de
 
 ### Debugging Moonlight via Docker
 
-Docker is used to build Moonlight in the project’s development environment. If you build and install Moonlight using Docker, you can also launch the application in debug mode and inspect its runtime logs through the Web Inspector. This method is intended for developers who have built and installed Moonlight using Docker and want to investigate application without switching to Tizen Studio’s project deployment.
+Docker is used to build Moonlight in the project's development environment. If you build and install Moonlight using Docker, you can also launch the application in debug mode and inspect its runtime logs through the Web Inspector. This method is intended for developers who have built and installed Moonlight using Docker and want to investigate application without switching to Tizen Studio's project deployment.
 
 > [!NOTE]
 > Before proceeding further with debugging the Moonlight app, you must have already installed and configured Docker on your system.
@@ -178,7 +178,7 @@ Docker is used to build Moonlight in the project’s development environment. If
 	 ```bash
 	 sdb shell 0 debug "MoonLightS.MoonlightWasm"
 	 ```
-	- **SDB** from the Docker container will stop **Moonlight** if it is already running, restart it in debug mode, and establish a tunnel from the TV’s debugging port to your local machine at `http://YOUR_TV_IP:GENERATED_PORT`.
+	- **SDB** from the Docker container will stop **Moonlight** if it is already running, restart it in debug mode, and establish a tunnel from the TV's debugging port to your local machine at `http://YOUR_TV_IP:GENERATED_PORT`.
 	- Use the debugging address and port provided by the active terminal, then open your default browser and type `http://YOUR_TV_IP:GENERATED_PORT`, replacing `YOUR_TV_IP` with the IP address of your TV and `GENERATED_PORT` with the port generated by SDB.
 3. Start inspecting the **Moonlight** app and collecting logs:
 	- When the full TV web inspector (DevTools) opens in your default browser, you need to select the **Console** tab to view the logs in real-time.
