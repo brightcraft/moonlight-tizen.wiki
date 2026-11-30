@@ -8,9 +8,9 @@ After installing Moonlight, highlight the app icon, then press and hold the **En
 
 ## How can I view system information in Moonlight Tizen?
 
-Inside the Moonlight app, open `Settings` → `About` → `System information` using your remote control:
+Inside the Moonlight app, navigate to `Settings` → `About` → **System information** using your remote control:
 
-- This section shows details about your TV model, Moonlight version, and other system information that may be useful when troubleshooting or reporting an issue.
+- This section shows details about your TV model, Tizen version, Moonlight version, and other system information that may be useful when troubleshooting or reporting an issue.
 
 ---
 
@@ -110,7 +110,9 @@ Partially. Moonlight supports **5.1 and 7.1 Surround Sound** using Linear PCM, b
 
 Even when **5.1 or 7.1** options are selected in Moonlight, the TV may only output **2-channel Stereo PCM**, as multichannel audio may fail to initialize properly during streaming. Attempting to use multichannel audio on Samsung TVs during streaming may result in **distorted**, **metallic**, or **no audio**.
 
-As a result, **Surround Sound** may not be supported by your TV model and is not guaranteed to work due to **Tizen platform limitations**. For this reason, **Stereo** audio is currently the most reliable configuration.
+An alternative is to route the host PC's audio directly to a separate audio system, such as a soundbar, using an HDMI connection or an HDMI-over-Ethernet extender. This bypasses Moonlight's audio output through the TV. In this setup, surround sound depends on the host PC, soundbar, and HDMI connection supporting multichannel audio.
+
+As a result, **Surround Sound** is not guaranteed to work through Moonlight's native audio output due to **Tizen platform limitations**. Routing audio directly from the host PC to a separate audio system is an alternative, provided the connected equipment supports multichannel audio. For this reason, **Stereo** audio is currently the most reliable configuration when using Moonlight's audio output.
 
 ---
 
@@ -119,6 +121,28 @@ As a result, **Surround Sound** may not be supported by your TV model and is not
 No. Spatial audio is **not supported** in Moonlight Tizen. Spatial-audio technologies such as **Windows Sonic** and **Dolby Atmos**, as well as encoded formats such as **Dolby Digital** and **DTS**, are not supported by Moonlight, and Sunshine does not output these formats either.
 
 This limitation is separate from **5.1 or 7.1 Surround Sound**, which uses multichannel PCM audio and depends on the audio configuration supported by Moonlight, Sunshine, the Samsung TV, and the connected audio equipment.
+
+---
+
+## How can I play the host PC's audio output during streaming?
+
+If you want to hear the host PC's audio through both your TV and the host's audio output device simultaneously, enable **Play audio on host** from the `Audio Settings` category. This allows audio to play locally on the host PC while still being transmitted to your TV through Moonlight.
+
+If you want audio to play **only through the host PC**, without playback on your TV, you must also disable Moonlight's audio output by setting **Audio Backend** to **Disabled** from the `Audio Settings` category.
+
+---
+
+## How can I disable the TV's audio output during streaming?
+
+If you have a separate audio setup and want to route the host PC's audio through another device, such as a soundbar connected through an HDMI-over-Ethernet extender, you can disable Moonlight's audio output to prevent audio from also playing through your TV. This is also useful if you simply want to disable audio playback on the TV entirely during streaming.
+
+To do so, navigate to `Settings` → `Audio Settings` → `Audio backend` and select **Disabled** option.
+
+---
+
+## How can I avoid audio issues on Wolf and Punktfunk-style hosts?
+
+Wolf and Punktfunk-style hosts may encrypt GameStream audio using AES-CBC without advertising that encryption, which can cause audio distortion or other audio issues during streaming. To resolve this, navigate to `Settings` → `Audio Settings` → **Decrypt host audio** and enable it. This allows Moonlight to decrypt the host's audio stream correctly.
 
 ---
 
@@ -173,7 +197,7 @@ You can connect a gamepad using either a wired USB connection or Bluetooth, depe
 - Connect the controller to a USB port on the TV. Most standard USB gamepads are detected automatically.
 
 **Bluetooth**:
-- Using the TV remote, open `Settings` → `Connection` → `External Device Manager` → `Input Device Manager` → `Bluetooth Device List`.
+- Using the TV remote, open `Settings` → `Connection` → `External Device Manager` → `Input Device Manager` → **Bluetooth Device List**.
 - Select the option to pair a new controller and follow the on-screen instructions.
 
 For newer Tizen versions, you can also follow Samsung’s official [controller pairing guide](https://www.youtube.com/watch?v=DLpbWxkZSCA).
@@ -200,12 +224,9 @@ Refer to Samsung’s official [Gamepad documentation](https://developer.samsung.
 
 Moonlight supports **rumble (vibration) feedback** on Bluetooth and USB-wired controllers that include a vibration motor.
 
-To enable or disable rumble feedback globally:
+To enable or disable rumble feedback globally, navigate to `Settings` → `Input Settings` and enable or disable the **Rumble feedback**.
 
-- Open `Settings` → `Input Settings`.
-- Enable or disable **Rumble feedback**.
-
-The availability and behavior of rumble may also depend on the **controller model**, **connection method**, and host game.
+The availability and behavior of rumble may also depend on the **controller model**, **connection method**, and **streaming game**.
 
 ---
 
@@ -213,10 +234,7 @@ The availability and behavior of rumble may also depend on the **controller mode
 
 Moonlight allows you to use a gamepad to **control the mouse pointer**, which can be useful for games or applications that require mouse input.
 
-To enable or disable mouse emulation globally:
-
-- Open `Settings` → `Input Settings`.
-- Enable or disable **Mouse emulation**.
+To enable or disable mouse emulation globally, navigate to `Settings` → `Input Settings` and enable or disable the **Mouse emulation**.
 
 When **Mouse emulation** is enabled in the settings, you can activate or deactivate it during a streaming session by **pressing and holding the `START` button for at least 1 second**. If **Mouse emulation** is disabled in the settings, the `START` button shortcut will have no effect during streaming.
 
@@ -238,13 +256,25 @@ If the physical display is rotated to portrait (e.g., Samsung Monitor), Tizen pr
 
 ---
 
+## How can I display the stream menu?
+
+During an active streaming session, press the `PLAY/PAUSE` key on your remote control to open the stream menu. It provides several options, including sending keyboard shortcuts (`WIN`, `ALT + TAB`, `ALT + F4`, and `F11`), toggling performance statistics, and disconnecting the streaming session.
+
+---
+
 ## How can I stop a streaming session?
 
 You can stop an active streaming session using any of the following methods:
 
-- **Remote control:** Press the `RED` button.
-- **Keyboard:** Press `CTRL` + `ALT` + `SHIFT` + `Q`, or alternatively `F1`.
-- **Gamepad:** Press `BACK` + `START` + `LB` + `RB` simultaneously.
+- **Remote control:** Press the `PLAY/PAUSE` key and select the `DISCONNECT` button or alternatively press the `RED` key.
+- **Keyboard:** Simultaneously press the `CTRL` + `ALT` + `SHIFT` + `Q` key combination or alternatively press the `F1` key.
+- **Gamepad:** Simultaneously press the `BACK` + `START` + `LB` + `RB` button combination.
+
+---
+
+## How can I automatically quit the app when streaming ends?
+
+If you want the running app or game on the host PC to close automatically when you end a streaming session, navigate to `Settings` → `Host Settings` → **Quit app on host** and enable it.
 
 ---
 
@@ -254,10 +284,10 @@ Moonlight provides a **performance statistics overlay** that can help you monito
 
 You can use any of the following methods to enable or disable the performance statistics setting:
 
-- **Settings:** Go to `Settings` → `Advanced Settings` → **Performance statistics**.
-- **Remote control:** During an active streaming session, press the `YELLOW` button.
-- **Keyboard:** During an active streaming session, press `CTRL` + `ALT` + `SHIFT` + `S`, or alternatively `F3`.
-- **Gamepad:** During an active streaming session, press `SELECT` + `LB` + `RB` + `X` simultaneously.
+- **In-app:** Go to `Settings` → `Advanced Settings` → **Performance statistics** and enable it.
+- **Remote control:** During an active streaming session, press the `PLAY/PAUSE` key and select the `TOGGLE PERFORMANCE STATS` button or alternatively press the `YELLOW` key.
+- **Keyboard:** During an active streaming session, simultaneously press the `CTRL` + `ALT` + `SHIFT` + `S` key combination or alternatively press the `F3` key.
+- **Gamepad:** During an active streaming session, simultaneously press the `SELECT` + `LB` + `RB` + `X` button combination.
 
 ---
 
@@ -274,3 +304,7 @@ There is currently **no workaround** to enable the Game Bar during Moonlight str
 No. Moonlight Tizen will **not be available** through the Samsung App Store. Samsung’s TV app distribution process has **strict review guidelines and technical requirements** for application packaging, certification, and platform compliance. There is also already an existing Moonlight app available through the Samsung App Store (US region) from another developer, which may prevent or complicate publishing another Moonlight app under the same name.
 
 Because of these distribution and platform requirements, Moonlight Tizen is provided through manual installation methods instead.
+
+---
+
+_This documentation is written by [BrightCraft](https://github.com/brightcraft/moonlight-tizen) with great effort and dedication, providing detailed guidance, tips, and support to help users use the Moonlight Tizen effectively._
