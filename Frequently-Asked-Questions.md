@@ -307,4 +307,19 @@ Because of these distribution and platform requirements, Moonlight Tizen is prov
 
 ---
 
+## How do I disable Developer Mode on my Samsung TV?
+
+Disabling Developer Mode on a Samsung TV is straightforward, but be aware that once it is disabled, you will no longer be able to sideload or update Moonlight Tizen on your TV until you enable Developer Mode again.
+
+If you still want to proceed, follow the steps below:
+
+- Navigate to the **Apps** panel, select the **App Settings** panel and press `1 2 3 4 5` on your remote control to trigger the developer menu.
+   > Note: If your remote control lacks a physical number pad, use the `123` button to bring up the virtual on-screen keypad.
+- Switch **Developer mode** to `OFF` and then click the `OK` button to close the dialog.
+- Now you need to completely restart the TV by pressing and holding the power button for at least 5 seconds on the remote control.
+   > Note: If you can see the `Smart TV Powered by Tizen` boot screen, it means you have successfully restarted the TV and Developer Mode has taken effect.
+- Navigate back to the **Apps** panel and depending on your TV model, a `DEVELOP MODE` tag will disappear from the top of the screen.
+
+---
+
 _This documentation is written by [BrightCraft](https://github.com/brightcraft/moonlight-tizen) with great effort and dedication, providing detailed guidance, tips, and support to help users use the Moonlight Tizen effectively._
