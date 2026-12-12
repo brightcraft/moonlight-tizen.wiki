@@ -8,8 +8,11 @@ This page provides an overview of the features currently available in Moonlight 
 - Modern UI and UX with a clean interface and smooth navigation.
 - Dedicated settings page organized into categories and options.
 - Multi-language interface with automatic language detection.
+- Built-in navigation guide and support resources to help users with common issues.
 - Smart Hub Preview support for displaying and launching games.
 - Customize the interface appearance by switching between light and dark themes.
+- Reset all settings to their original values with a single action whenever needed.
+- Check for new updates manually or automatically when the application starts.
 
 ---
 
@@ -53,6 +56,7 @@ This page provides an overview of the features currently available in Moonlight 
 - Unlock frame rate options up to 120 FPS (requires a compatible TV with a high refresh rate panel).
 - Increase video bitrate up to 150 Mbps (requires TV hardware with higher bitrate support).
 - H.264, HEVC, and AV1 codec support (requires a supported host GPU).
+- Dynamically select codec profile levels based on the configured resolution and frame rate.
 - Choose between limited or full color range for more details in dark and bright areas.
 - Frame pacing to delay frames that arrive too early and help balance video latency.
 - Switch between Ultra Low Latency (Game Mode) and Low Latency (Video Enhancements).
